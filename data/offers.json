@@ -1,0 +1,4432 @@
+{
+ "generated": "2026-12-19",
+ "note": "Verified 2026-12-13/14 against official vendor pages where possible. est_value_usd = estimated monthly-equivalent value for gamification/display only; one-time grants amortized. Barriers/region as stated on official pages; 'not stated' does not guarantee worldwide availability.",
+ "offers": [
+  {
+   "vendor": "OpenRouter",
+   "quota": "50 requests/day on :free models; 1,000/day after $10 lifetime purchases",
+   "category": "permanent_free",
+   "categories": [
+    "text",
+    "coding"
+   ],
+   "est_value_usd": 15,
+   "url": "https://openrouter.ai/models?max_price=0",
+   "source_url": "https://openrouter.ai/models?max_price=0",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "api",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "Anthropic-compatible (Claude Code direct) + OpenAI-compatible",
+    "tools": "Claude Code, Cursor and other coding agents",
+    "free_tier_note": "Free :free models: 50 requests/day (1,000/day after $10 lifetime purchases) — light coding only",
+    "source_url": "https://openrouter.ai/docs/quickstart",
+    "verified_date": "2026-12-15"
+   },
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "aggregator",
+    "models": "Open-weight :free models",
+    "specialties": [
+     "budget"
+    ],
+    "signup": "global_not_stated",
+    "verified_date": "2026-12-18",
+    "china_llm": false,
+    "specialty_class": "open_host"
+   },
+   "description_zh": ":free 模型 50 次请求/天；累计购买满 $10 后 1,000 次/天",
+   "description_zh_tw": ":free 模型 50 次請求/天；累計購買滿 $10 後 1,000 次/天"
+  },
+  {
+   "vendor": "Groq",
+   "quota": "Free tier: up to 1,000 requests/day, 200K tokens/day (model dependent)",
+   "category": "permanent_free",
+   "categories": [
+    "text",
+    "coding",
+    "audio"
+   ],
+   "models": [
+    "Qwen",
+    "Llama",
+    "GPT-OSS"
+   ],
+   "est_value_usd": 30,
+   "url": "https://console.groq.com/keys",
+   "source_url": "https://console.groq.com/docs/rate-limits",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "OpenAI-compatible",
+    "tools": "Cursor/Cline-style tools with custom OpenAI endpoint (Claude Code needs a router)",
+    "free_tier_note": "Free main models: 30 RPM, 1,000 requests/day, 8K TPM, 200K tokens/day — TPM is tight for agents",
+    "source_url": "https://console.groq.com/docs/openai",
+    "verified_date": "2026-12-15"
+   },
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "host",
+    "models": "Open-weight models (Llama, Qwen, GPT-OSS class)",
+    "specialties": [
+     "budget",
+     "coding"
+    ],
+    "signup": "global_not_stated",
+    "verified_date": "2026-12-18",
+    "china_llm": false,
+    "specialty_class": "open_host"
+   },
+   "description_zh": "免费额度：最高 1,000 次请求/天、200K tokens/天（依模型而定）",
+   "description_zh_tw": "免費額度：最高 1,000 次請求/天、200K tokens/天（依模型而定）"
+  },
+  {
+   "vendor": "Cloudflare Workers AI",
+   "quota": "10,000 Neurons/day free allocation",
+   "category": "permanent_free",
+   "categories": [
+    "text",
+    "image",
+    "audio",
+    "embedding",
+    "coding"
+   ],
+   "est_value_usd": 10,
+   "url": "https://dash.cloudflare.com/",
+   "source_url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "OpenAI-compatible",
+    "tools": "Cursor/Cline-style tools with custom OpenAI endpoint",
+    "free_tier_note": "10,000 Neurons/day free allocation",
+    "source_url": "https://developers.cloudflare.com/workers-ai/configuration/open-ai-compatibility",
+    "verified_date": "2026-12-15"
+   },
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "host",
+    "models": "Open-weight models on Workers AI",
+    "specialties": [
+     "budget"
+    ],
+    "signup": "global_not_stated",
+    "verified_date": "2026-12-18",
+    "china_llm": false,
+    "specialty_class": "open_host"
+   },
+   "description_zh": "免费额度 10,000 Neurons/天",
+   "description_zh_tw": "免費額度 10,000 Neurons/天"
+  },
+  {
+   "vendor": "SambaNova",
+   "quota": "Free tier (no payment method linked): 20 RPM, 20 requests/day and 200K tokens/day per model (gpt-oss-120b, gemma-4-31B-it); preview models, not for production",
+   "category": "permanent_free",
+   "categories": [
+    "text",
+    "coding"
+   ],
+   "models": [
+    "Gemma",
+    "GPT-OSS"
+   ],
+   "est_value_usd": 20,
+   "url": "https://cloud.sambanova.ai/",
+   "source_url": "https://docs.sambanova.ai/docs/en/models/rate-limits.md",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-16",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "Anthropic-compatible Messages API",
+    "tools": "Claude Code direct per official guide (ANTHROPIC_BASE_URL=https://api.sambanova.ai)",
+    "free_tier_note": "Free tier 20 requests/day per model — smoke tests only, not enough for real coding sessions",
+    "source_url": "https://docs.sambanova.ai/docs/en/integrations/claude-code",
+    "verified_date": "2026-12-16"
+   },
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "host",
+    "models": "Open-weight models (gpt-oss, Gemma)",
+    "specialties": [
+     "budget"
+    ],
+    "signup": "global_not_stated",
+    "verified_date": "2026-12-18",
+    "china_llm": false,
+    "specialty_class": "open_host"
+   },
+   "description_zh": "免费额度（未绑定付款方式）：每模型 20 RPM、20 次请求/天、200K tokens/天（gpt-oss-120b、gemma-4-31B-it）；预览模型，不可用于生产环境",
+   "description_zh_tw": "免費額度（未綁定付款方式）：每模型 20 RPM、20 次請求/天、200K tokens/天（gpt-oss-120b、gemma-4-31B-it）；預覽模型，不可用於正式環境"
+  },
+  {
+   "vendor": "Google Gemini",
+   "quota": "Free tier via AI Studio incl. Gemini 4 Hydrogen, 3.8/3.6 Flash and 3.5 Flash-Lite (Carbon/Neon/Argon not free); per-model limits in console. Plus the new Gemini agent rolling out free from 2026-12-14 to eligible users in the US, Canada, Australia and South Korea",
+   "category": "permanent_free",
+   "categories": [
+    "text",
+    "image",
+    "video",
+    "audio",
+    "coding",
+    "embedding"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "est_value_usd": 40,
+   "url": "https://aistudio.google.com/rate-limit",
+   "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-16",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "OpenAI-compatible (beta)",
+    "tools": "Cursor/Cline-style tools with custom OpenAI endpoint",
+    "free_tier_note": "Free-tier per-model limits shown in AI Studio console",
+    "source_url": "https://ai.google.dev/gemini-api/docs/openai",
+    "verified_date": "2026-12-15"
+   },
+   "description_zh": "AI Studio 免费额度，含 Gemini 4 Hydrogen、3.8/3.6 Flash、3.5 Flash-Lite（Carbon/Neon/Argon 不免费）；各模型限额见控制台。另：新 Gemini agent 自 2026-12-14 起向美国、加拿大、澳大利亚、韩国符合条件的用户免费推出",
+   "description_zh_tw": "AI Studio 免費額度，含 Gemini 4 Hydrogen、3.8/3.6 Flash、3.5 Flash-Lite（Carbon/Neon/Argon 不免費）；各模型限額見主控台。另：新 Gemini agent 自 2026-12-14 起向美國、加拿大、澳洲、韓國符合條件的用戶免費推出"
+  },
+  {
+   "vendor": "Mistral",
+   "quota": "Experiment plan free; limits in console",
+   "category": "permanent_free",
+   "categories": [
+    "text",
+    "coding",
+    "embedding",
+    "image"
+   ],
+   "models": [
+    "Mistral"
+   ],
+   "est_value_usd": 15,
+   "url": "https://console.mistral.ai/",
+   "source_url": "https://console.mistral.ai/",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "console",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "OpenAI-compatible",
+    "tools": "Cursor/Cline-style tools with custom OpenAI endpoint; Codestral for code",
+    "free_tier_note": "Experiment plan free; limits in console",
+    "source_url": "https://docs.mistral.ai/resources/migration-guides",
+    "verified_date": "2026-12-15"
+   },
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "model_api",
+    "models": "Mistral open-weight models",
+    "specialties": [
+     "budget",
+     "multimodal"
+    ],
+    "signup": "global_not_stated",
+    "verified_date": "2026-12-18",
+    "china_llm": false,
+    "specialty_class": "open_model"
+   },
+   "description_zh": "Experiment 计划免费；限额见控制台",
+   "description_zh_tw": "Experiment 方案免費；限額見主控台"
+  },
+  {
+   "vendor": "NVIDIA NIM",
+   "quota": "Free developer credits / trial access; amount in console",
+   "category": "one_time_trial",
+   "categories": [
+    "text",
+    "image",
+    "audio",
+    "embedding",
+    "coding"
+   ],
+   "est_value_usd": 25,
+   "url": "https://build.nvidia.com/",
+   "source_url": "https://build.nvidia.com/",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "console",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "OpenAI-compatible",
+    "tools": "Cursor/Cline-style tools with custom OpenAI endpoint",
+    "free_tier_note": "Free developer credits/trial; amount in console",
+    "source_url": "https://build.nvidia.com/llms.txt",
+    "verified_date": "2026-12-15"
+   },
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "host",
+    "models": "Open-weight model microservices",
+    "specialties": [
+     "budget"
+    ],
+    "signup": "global_not_stated",
+    "verified_date": "2026-12-18",
+    "china_llm": false,
+    "specialty_class": "open_host"
+   },
+   "description_zh": "免费开发者额度/试用权限；金额见控制台",
+   "description_zh_tw": "免費開發者額度/試用權限；金額見主控台"
+  },
+  {
+   "vendor": "Cohere",
+   "quota": "Trial API key: 20 requests/min, 1,000 calls/month",
+   "category": "permanent_free",
+   "categories": [
+    "text",
+    "embedding",
+    "search",
+    "coding"
+   ],
+   "est_value_usd": 10,
+   "url": "https://dashboard.cohere.com/",
+   "source_url": "https://dashboard.cohere.com/",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "console",
+   "status": "active",
+   "verified_date": "2026-12-17",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "OpenAI-compatible (official Compatibility API)",
+    "tools": "Cursor/Cline-style tools with custom OpenAI endpoint (Claude Code needs a router)",
+    "free_tier_note": "Trial key: 20 requests/min, 1,000 calls/month — light coding only",
+    "source_url": "https://docs.cohere.com/docs/compatibility-api",
+    "verified_date": "2026-12-17"
+   },
+   "description_zh": "试用 API key：20 次请求/分钟、1,000 次调用/月",
+   "description_zh_tw": "試用 API key：20 次請求/分鐘、1,000 次呼叫/月"
+  },
+  {
+   "vendor": "Cerebras",
+   "quota": "$5 trial credit, card required, expires in 30 days (permanent free tier ended)",
+   "category": "one_time_trial",
+   "categories": [
+    "text",
+    "coding"
+   ],
+   "est_value_usd": 5,
+   "url": "https://cloud.cerebras.ai/",
+   "source_url": "https://cloud.cerebras.ai/",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "OpenAI-compatible",
+    "tools": "Cursor/Cline-style tools with custom OpenAI endpoint",
+    "free_tier_note": "$5 trial credit (card required, 30-day expiry)",
+    "source_url": "https://inference-docs.cerebras.ai/resources/openai",
+    "verified_date": "2026-12-15"
+   },
+   "description_zh": "$5 试用额度，需绑卡，30 天后过期（永久免费额度已结束）",
+   "description_zh_tw": "$5 試用額度，需綁卡，30 天後到期（永久免費額度已結束）"
+  },
+  {
+   "vendor": "Arena",
+   "quota": "Free web chat with daily limits; no API",
+   "category": "permanent_free",
+   "categories": [
+    "text",
+    "image"
+   ],
+   "est_value_usd": 20,
+   "url": "https://arena.ai/",
+   "source_url": "https://arena.ai/",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "manual",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "免费网页聊天，有每日限额；无 API",
+   "description_zh_tw": "免費網頁聊天，有每日限額；無 API"
+  },
+  {
+   "vendor": "Deepgram",
+   "quota": "$200 free credit, no expiry (~43,000 minutes of Nova-3 speech-to-text)",
+   "category": "one_time_trial",
+   "categories": [
+    "audio"
+   ],
+   "models": [
+    "Nova-3"
+   ],
+   "est_value_usd": 17,
+   "url": "https://console.deepgram.com/signup",
+   "source_url": "https://deepgram.com/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "$200 免费额度，永不过期（约 43,000 分钟 Nova-3 语音转文字）",
+   "description_zh_tw": "$200 免費額度，永不過期（約 43,000 分鐘 Nova-3 語音轉文字）"
+  },
+  {
+   "vendor": "AssemblyAI",
+   "quota": "$50 free credits, no expiry (excludes LLM Gateway)",
+   "category": "one_time_trial",
+   "categories": [
+    "audio"
+   ],
+   "est_value_usd": 4,
+   "url": "https://www.assemblyai.com/app/signup",
+   "source_url": "https://www.assemblyai.com/docs/billing-and-pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "$50 免费额度，永不过期（不含 LLM Gateway）",
+   "description_zh_tw": "$50 免費額度，永不過期（不含 LLM Gateway）"
+  },
+  {
+   "vendor": "ElevenLabs",
+   "quota": "10,000 credits/month free plan (~10 min TTS), non-commercial with attribution",
+   "category": "permanent_free",
+   "categories": [
+    "audio"
+   ],
+   "est_value_usd": 2,
+   "url": "https://elevenlabs.io/app/sign-up",
+   "source_url": "https://elevenlabs.io/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "免费计划 10,000 credits/月（约 10 分钟 TTS），非商用且需署名",
+   "description_zh_tw": "免費方案 10,000 credits/月（約 10 分鐘 TTS），非商用且需標註來源"
+  },
+  {
+   "vendor": "Voyage AI",
+   "quota": "First 200M tokens free per embedding/rerank model (voyage-4 family etc.)",
+   "category": "one_time_trial",
+   "categories": [
+    "embedding",
+    "search"
+   ],
+   "models": [
+    "Voyage",
+    "Rerank"
+   ],
+   "est_value_usd": 10,
+   "url": "https://dashboard.voyageai.com/",
+   "source_url": "https://docs.voyageai.com/docs/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "每个 embedding/rerank 模型前 200M tokens 免费（voyage-4 系列等）",
+   "description_zh_tw": "每個 embedding/rerank 模型前 200M tokens 免費（voyage-4 系列等）"
+  },
+  {
+   "vendor": "Jina AI",
+   "quota": "10M free tokens per new API key (non-commercial); Reader API keyless at 20 RPM",
+   "category": "one_time_trial",
+   "categories": [
+    "embedding",
+    "search",
+    "text"
+   ],
+   "est_value_usd": 2,
+   "url": "https://jina.ai/reader",
+   "source_url": "https://jina.ai/reader",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "每个新 API key 10M 免费 tokens（非商用）；Reader API 无需 key，20 RPM",
+   "description_zh_tw": "每個新 API key 10M 免費 tokens（非商用）；Reader API 無需 key，20 RPM"
+  },
+  {
+   "vendor": "Exa",
+   "quota": "$10 free credits/month (resets on the 1st) + $10 one-time onboarding bonus",
+   "category": "renewable_credits",
+   "categories": [
+    "search",
+    "text"
+   ],
+   "est_value_usd": 10,
+   "url": "https://dashboard.exa.ai/",
+   "source_url": "https://exa.ai/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "$10 免费额度/月（每月 1 日重置）+ $10 一次性新用户奖励",
+   "description_zh_tw": "$10 免費額度/月（每月 1 日重置）+ $10 一次性新用戶獎勵"
+  },
+  {
+   "vendor": "Brave Search API",
+   "quota": "$5 free credits/month per plan (~1,000 search requests); card required for anti-fraud",
+   "category": "renewable_credits",
+   "categories": [
+    "search"
+   ],
+   "est_value_usd": 5,
+   "url": "http://brave.com/search/api",
+   "source_url": "http://brave.com/search/api",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "每计划 $5 免费额度/月（约 1,000 次搜索请求）；防欺诈需绑卡",
+   "description_zh_tw": "每方案 $5 免費額度/月（約 1,000 次搜尋請求）；防詐騙需綁卡"
+  },
+  {
+   "vendor": "Tavily",
+   "quota": "1,000 API credits/month free (basic search = 1 credit), resets on the 1st",
+   "category": "permanent_free",
+   "categories": [
+    "search"
+   ],
+   "est_value_usd": 8,
+   "url": "https://app.tavily.com/",
+   "source_url": "https://docs.tavily.com/documentation/api-credits",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "免费 1,000 API credits/月（基础搜索 = 1 credit），每月 1 日重置",
+   "description_zh_tw": "免費 1,000 API credits/月（基本搜尋 = 1 credit），每月 1 日重置"
+  },
+  {
+   "vendor": "Leonardo AI",
+   "quota": "150 Fast Tokens/day free plan, resets daily",
+   "category": "renewable_credits",
+   "categories": [
+    "image",
+    "video"
+   ],
+   "est_value_usd": 5,
+   "url": "https://app.leonardo.ai/",
+   "source_url": "https://leonardo.ai/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "免费计划 150 Fast Tokens/天，每日重置",
+   "description_zh_tw": "免費方案 150 Fast Tokens/天，每日重置"
+  },
+  {
+   "vendor": "Suno",
+   "quota": "50 credits/day free plan (~10 songs), no download, non-commercial",
+   "category": "renewable_credits",
+   "categories": [
+    "audio"
+   ],
+   "est_value_usd": 4,
+   "url": "https://suno.com/create",
+   "source_url": "https://suno.com/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "manual",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "note": "Quota corroborated by multiple Dec 2026 sources citing official pricing; re-verify on official page.",
+   "description_zh": "免费计划 50 credits/天（约 10 首歌），不可下载，非商用",
+   "description_zh_tw": "免費方案 50 credits/天（約 10 首歌），不可下載，非商用"
+  },
+  {
+   "vendor": "Udio",
+   "quota": "10 credits/day, 100 credits/month free plan; no downloads, non-commercial",
+   "category": "renewable_credits",
+   "categories": [
+    "audio"
+   ],
+   "est_value_usd": 3,
+   "url": "https://www.udio.com/create",
+   "source_url": "https://www.udio.com/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "免费计划 10 credits/天、100 credits/月；不可下载，非商用",
+   "description_zh_tw": "免費方案 10 credits/天、100 credits/月；不可下載，非商用"
+  },
+  {
+   "vendor": "Runway",
+   "quota": "125 one-time free credits, never expire, no renewal",
+   "category": "one_time_trial",
+   "categories": [
+    "video",
+    "image"
+   ],
+   "est_value_usd": 1,
+   "url": "https://app.runwayml.com/",
+   "source_url": "https://help.runwayml.com/hc/en-us/articles/50404627334547-Free-plan-details",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "125 一次性免费 credits，永不过期，不续发",
+   "description_zh_tw": "125 一次性免費 credits，永不過期，不續發"
+  },
+  {
+   "vendor": "Stability AI",
+   "quota": "25 free credits on signup (1 credit = $0.01)",
+   "category": "one_time_trial",
+   "categories": [
+    "image",
+    "video",
+    "audio"
+   ],
+   "est_value_usd": 1,
+   "url": "https://platform.stability.ai/",
+   "source_url": "https://docs.Stability.ai/getting-started",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "注册送 25 免费 credits（1 credit = $0.01）",
+   "description_zh_tw": "註冊送 25 免費 credits（1 credit = $0.01）"
+  },
+  {
+   "vendor": "Fireworks AI",
+   "quota": "$1 free credits for new accounts (per official blog; not on current pricing page)",
+   "category": "one_time_trial",
+   "categories": [
+    "text",
+    "image",
+    "audio",
+    "embedding",
+    "coding"
+   ],
+   "est_value_usd": 1,
+   "url": "https://app.fireworks.ai/",
+   "source_url": "https://fireworks.ai/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "note": "Verify at signup; amount may have changed.",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "Anthropic-compatible + OpenAI-compatible",
+    "tools": "Claude Code direct (ANTHROPIC_BASE_URL=https://api.fireworks.ai/inference) and Cursor",
+    "free_tier_note": "$1 starter credit; 10 RPM account-wide without payment method/credits — tight, credit runs out fast",
+    "source_url": "https://docs.fireworks.ai/tools-sdks/anthropic-compatibility",
+    "verified_date": "2026-12-16"
+   },
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "host",
+    "models": "Open-weight models",
+    "specialties": [
+     "budget",
+     "coding"
+    ],
+    "signup": "global_not_stated",
+    "verified_date": "2026-12-18",
+    "china_llm": false,
+    "specialty_class": "open_host"
+   },
+   "description_zh": "新账户 $1 免费额度（据官方博客；当前定价页未列）",
+   "description_zh_tw": "新帳戶 $1 免費額度（據官方部落格；目前定價頁未列）"
+  },
+  {
+   "vendor": "Replicate",
+   "quota": "Limited free runs on 'Try for Free' models; amount not published",
+   "category": "one_time_trial",
+   "categories": [
+    "text",
+    "image",
+    "video",
+    "audio",
+    "embedding"
+   ],
+   "est_value_usd": 2,
+   "url": "https://replicate.com/collections/try-for-free",
+   "source_url": "https://replicate.com/collections/try-for-free",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "host",
+    "models": "Open-weight models",
+    "specialties": [
+     "multimodal"
+    ],
+    "signup": "global_not_stated",
+    "verified_date": "2026-12-18",
+    "china_llm": false,
+    "specialty_class": "open_host"
+   },
+   "description_zh": "'Try for Free' 模型有限免费运行；额度未公布",
+   "description_zh_tw": "'Try for Free' 模型有限免費執行；額度未公布"
+  },
+  {
+   "vendor": "Zhipu GLM",
+   "vendor_zh": "智谱 GLM",
+   "vendor_zh_tw": "智譜 GLM",
+   "quota": "GLM-4.7-Flash free (200K context) on bigmodel.cn; real-name verification required",
+   "category": "permanent_free",
+   "categories": [
+    "text",
+    "coding"
+   ],
+   "models": [
+    "GLM"
+   ],
+   "est_value_usd": 15,
+   "url": "https://bigmodel.cn/console/overview",
+   "source_url": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "China (bigmodel.cn); z.ai for international",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "Anthropic-compatible (Claude Code guide for GLM Coding Plan)",
+    "tools": "Claude Code (documented for the paid GLM Coding Plan; free Flash model on that endpoint not verified)",
+    "free_tier_note": "GLM-4.7-Flash free on bigmodel.cn (real-name verification); rate limits not stated here",
+    "source_url": "https://docs.z.ai/devpack/tool/claude",
+    "verified_date": "2026-12-15"
+   },
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "model_api",
+    "models": "GLM-4.7-Flash",
+    "specialties": [
+     "coding",
+     "long_context",
+     "chinese"
+    ],
+    "signup": "china_realname_intl_alt",
+    "verified_date": "2026-12-18",
+    "china_llm": true,
+    "specialty_class": "china"
+   },
+   "description_zh": "bigmodel.cn 上 GLM-4.7-Flash 免费（200K 上下文）；需实名认证",
+   "description_zh_tw": "bigmodel.cn 上 GLM-4.7-Flash 免費（200K 上下文）；需實名驗證"
+  },
+  {
+   "vendor": "SiliconFlow",
+   "vendor_zh": "硅基流动 SiliconFlow",
+   "vendor_zh_tw": "矽基流動 SiliconFlow",
+   "quota": "¥16 credit voucher after real-name verification (180-day validity, promo to 2026-12-31) + some small models free",
+   "category": "one_time_trial",
+   "categories": [
+    "text",
+    "image",
+    "audio",
+    "embedding",
+    "coding"
+   ],
+   "est_value_usd": 5,
+   "url": "https://www.siliconflow.cn/developer-talk/od7wj9rr23p95uhihmhrombp",
+   "source_url": "https://www.siliconflow.cn/developer-talk/od7wj9rr23p95uhihmhrombp",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "China (siliconflow.cn); $1 credit on international site",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-17",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "Anthropic-compatible (Claude Code integration in official docs) + OpenAI-compatible",
+    "tools": "Claude Code, Cursor and other coding agents",
+    "free_tier_note": "Some small models free (real-name verification required); free-model rate limits are fixed per model — check Model Plaza",
+    "source_url": "https://docs.siliconflow.cn/docs/userguide/quickstart",
+    "verified_date": "2026-12-17"
+   },
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "aggregator",
+    "models": "Open-weight models incl. small free models",
+    "specialties": [
+     "budget",
+     "coding",
+     "chinese"
+    ],
+    "signup": "china_realname_intl_alt",
+    "verified_date": "2026-12-18",
+    "china_llm": true,
+    "specialty_class": "china_host"
+   },
+   "description_zh": "实名认证后 ¥16 额度券（有效期 180 天，活动至 2026-12-31）+ 部分小模型免费",
+   "description_zh_tw": "實名驗證後 ¥16 額度券（有效期 180 天，活動至 2026-12-31）+ 部分小模型免費"
+  },
+  {
+   "vendor": "ModelScope",
+   "vendor_zh": "魔搭 ModelScope",
+   "vendor_zh_tw": "魔搭 ModelScope",
+   "quota": "API-Inference free: up to 2,000 calls/day (per-model caps lower); requires verified Alibaba Cloud account",
+   "category": "renewable_credits",
+   "categories": [
+    "text",
+    "image",
+    "audio",
+    "embedding",
+    "coding"
+   ],
+   "est_value_usd": 30,
+   "url": "https://modelscope.cn/events/263/Free%20Resources",
+   "source_url": "https://modelscope.cn/events/263/Free%20Resources",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "China (Alibaba Cloud account)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "aggregator",
+    "models": "Open-weight models (ModelScope hub)",
+    "specialties": [
+     "chinese",
+     "budget"
+    ],
+    "signup": "china_alibaba_account",
+    "verified_date": "2026-12-18",
+    "china_llm": true,
+    "specialty_class": "china_host"
+   },
+   "description_zh": "API-Inference 免费：最高 2,000 次调用/天（单模型上限更低）；需已认证的阿里云账户",
+   "description_zh_tw": "API-Inference 免費：最高 2,000 次呼叫/天（單模型上限更低）；需已驗證的阿里雲帳戶"
+  },
+  {
+   "vendor": "Pollinations AI",
+   "quota": "Classic API free without account/key (~100 text req/day/IP); ~$3 quest credits on main API",
+   "category": "permanent_free",
+   "categories": [
+    "text",
+    "image",
+    "coding"
+   ],
+   "est_value_usd": 5,
+   "url": "https://pollinations.ai/privacy",
+   "source_url": "https://pollinations.ai/privacy",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "OpenAI-compatible (Classic API)",
+    "tools": "Cursor/Cline-style tools with custom OpenAI endpoint (no Anthropic-compatible endpoint documented for the free Classic API)",
+    "free_tier_note": "Anonymous: min 45s between requests, up to ~100 text requests/day/IP — not enough for real coding",
+    "source_url": "https://raw.githubusercontent.com/pollinations/pollinations/master/APIDOCS.md",
+    "verified_date": "2026-12-18"
+   },
+   "description_zh": "Classic API 免费，无需账户/key（约 100 次文本请求/天/IP）；主 API 约 $3 任务额度",
+   "description_zh_tw": "Classic API 免費，無需帳戶/key（約 100 次文字請求/天/IP）；主 API 約 $3 任務額度"
+  },
+  {
+   "vendor": "Kilo AI Gateway",
+   "quota": ":free models free, anonymous use allowed, 200 requests/hour/IP",
+   "category": "permanent_free",
+   "categories": [
+    "text",
+    "coding"
+   ],
+   "est_value_usd": 20,
+   "url": "https://kilo.ai/",
+   "source_url": "https://kilo.ai/docs/gateway/usage-and-billing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "OpenAI-compatible",
+    "tools": "Kilo Code native; other OpenAI-compatible coding tools",
+    "free_tier_note": "Free models anonymous, 200 requests/hour/IP",
+    "source_url": "https://kilo.ai/docs/gateway",
+    "verified_date": "2026-12-15"
+   },
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "aggregator",
+    "models": "Open-weight :free models",
+    "specialties": [
+     "coding",
+     "budget"
+    ],
+    "signup": "global_not_stated",
+    "verified_date": "2026-12-18",
+    "china_llm": false,
+    "specialty_class": "open_host"
+   },
+   "description_zh": ":free 模型免费，可匿名使用，200 次请求/小时/IP",
+   "description_zh_tw": ":free 模型免費，可匿名使用，200 次請求/小時/IP"
+  },
+  {
+   "vendor": "Requesty",
+   "quota": "Free plan: 200 requests/day on free models, no credit card required",
+   "category": "permanent_free",
+   "categories": [
+    "text",
+    "coding"
+   ],
+   "est_value_usd": 15,
+   "url": "https://app.requesty.ai/",
+   "source_url": "https://requesty.ai/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-14",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-14; claim link goes to official site.",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "Anthropic-compatible + OpenAI-compatible",
+    "tools": "Claude Code direct (ANTHROPIC_BASE_URL=https://router.requesty.ai), Cursor, Cline and other coding agents",
+    "free_tier_note": "Free models: 200 requests/day, no credit card — enough for light real coding, tight for heavy agent use",
+    "source_url": "https://www.requesty.ai/landing_openrouter",
+    "verified_date": "2026-12-18"
+   },
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "aggregator",
+    "models": "Free-plan models",
+    "specialties": [
+     "budget"
+    ],
+    "signup": "global_not_stated",
+    "verified_date": "2026-12-18",
+    "china_llm": false,
+    "specialty_class": "open_host"
+   },
+   "description_zh": "免费计划：免费模型 200 次请求/天，无需信用卡",
+   "description_zh_tw": "免費方案：免費模型 200 次請求/天，無需信用卡"
+  },
+  {
+   "vendor": "OVHcloud AI Endpoints",
+   "quota": "Anonymous access: 2 requests/minute per IP per model, no account/key; authenticated keys require a payment method and are billed per token",
+   "category": "permanent_free",
+   "categories": [
+    "text",
+    "image",
+    "audio",
+    "embedding",
+    "coding"
+   ],
+   "est_value_usd": 5,
+   "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",
+   "source_url": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-getting-started",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-14",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-14; claim link goes to official site.",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "OpenAI-compatible",
+    "tools": "Cursor/Cline-style tools with custom OpenAI endpoint (no Anthropic-compatible endpoint documented)",
+    "free_tier_note": "Anonymous: 2 requests/minute per IP per model — not enough for real coding; keyed access needs a payment-method project",
+    "source_url": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-getting-started",
+    "verified_date": "2026-12-18"
+   },
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "host",
+    "models": "Open-weight models, anonymous tier",
+    "specialties": [
+     "budget"
+    ],
+    "signup": "global_not_stated",
+    "verified_date": "2026-12-18",
+    "china_llm": false,
+    "specialty_class": "open_host"
+   },
+   "description_zh": "匿名访问：每 IP 每模型 2 次请求/分钟，无需账户/key；认证 key 需付款方式并按 token 计费",
+   "description_zh_tw": "匿名存取：每 IP 每模型 2 次請求/分鐘，無需帳戶/key；驗證 key 需付款方式並按 token 計費"
+  },
+  {
+   "vendor": "AI Horde",
+   "quota": "Free community-run image/text generation; anonymous use allowed, queue priority via kudos (cannot be bought)",
+   "category": "permanent_free",
+   "categories": [
+    "image",
+    "text"
+   ],
+   "est_value_usd": 3,
+   "url": "https://aihorde.net/",
+   "source_url": "https://aihorde.net/",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-14",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-14; claim link goes to official site.",
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "host",
+    "models": "Community open models",
+    "specialties": [
+     "budget"
+    ],
+    "signup": "global_not_stated",
+    "verified_date": "2026-12-18",
+    "china_llm": false,
+    "specialty_class": "open_host"
+   },
+   "description_zh": "免费社区运营的图像/文本生成；可匿名使用，队列优先级靠 kudos（不可购买）",
+   "description_zh_tw": "免費社群營運的影像/文字生成；可匿名使用，排隊優先級靠 kudos（不可購買）"
+  },
+  {
+   "vendor": "DeepInfra DeepStart",
+   "quota": "~50 billion free tokens for startups (<2 years old, $250K-$10M raised), 1-year expiry",
+   "category": "startup_program",
+   "categories": [
+    "text",
+    "image",
+    "audio",
+    "embedding",
+    "coding"
+   ],
+   "est_value_usd": 100,
+   "url": "https://deepinfra.com/nvidia-inception",
+   "source_url": "https://deepinfra.com/nvidia-inception",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Global (not stated on official page)",
+    "company_required": true
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-17",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "Anthropic-compatible (Claude Code direct) + OpenAI-compatible",
+    "tools": "Claude Code, Cursor and other coding agents",
+    "free_tier_note": "Startup DeepStart credits only (application-based); no general free tier",
+    "source_url": "https://deepinfra.com/blog/claude-code-alternative",
+    "verified_date": "2026-12-17"
+   },
+   "description_zh": "初创公司约 500 亿免费 tokens（成立 <2 年、融资 $250K-$10M），有效期 1 年",
+   "description_zh_tw": "新創公司約 500 億免費 tokens（成立 <2 年、募資 $250K-$10M），有效期 1 年"
+  },
+  {
+   "vendor": "fal.ai Creator Credits",
+   "quota": "Complimentary credits up to $1,000 for creators/studios, application-based; no standard free tier",
+   "category": "startup_program",
+   "categories": [
+    "image",
+    "video",
+    "audio"
+   ],
+   "est_value_usd": 20,
+   "url": "https://fal.ai/dashboard",
+   "source_url": "https://fal.ai/docs/documentation/agent/access-and-pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "创作者/工作室最高 $1,000 赠送额度，需申请；无标准免费额度",
+   "description_zh_tw": "創作者/工作室最高 $1,000 贈送額度，需申請；無標準免費額度"
+  },
+  {
+   "vendor": "GitHub Models",
+   "quota": "Retired 2026-07-30: playground, catalog and inference API unavailable to all customers",
+   "category": "permanent_free",
+   "categories": [
+    "text",
+    "coding",
+    "image"
+   ],
+   "est_value_usd": 0,
+   "url": "https://github.com/marketplace?type=models",
+   "source_url": "https://docs.github.com/en/github-models",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "ended",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "2026-07-30 已退役：playground、目录和推理 API 对所有客户不可用",
+   "description_zh_tw": "2026-07-30 已退役：playground、目錄和推論 API 對所有客戶不可用"
+  },
+  {
+   "vendor": "Cerebras Permanent Free Tier",
+   "quota": "Former permanent free tier replaced by $5 card-required trial credit",
+   "category": "permanent_free",
+   "categories": [
+    "text",
+    "coding"
+   ],
+   "est_value_usd": 0,
+   "url": "https://cloud.cerebras.ai/",
+   "source_url": "https://cloud.cerebras.ai/",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "ended",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "原永久免费额度已被 $5 需绑卡试用额度取代",
+   "description_zh_tw": "原永久免費額度已被 $5 需綁卡試用額度取代"
+  },
+  {
+   "vendor": "Ideogram Free Credits",
+   "quota": "New accounts after 2026-11-26 receive 0 free credits (legacy accounts keep weekly credits)",
+   "category": "renewable_credits",
+   "categories": [
+    "image"
+   ],
+   "est_value_usd": 0,
+   "url": "https://ideogram.ai/",
+   "source_url": "https://docs.ideogram.ai/help/frequently-asked-questions",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "ended",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "2026-11-26 后新账户免费 credits 为 0（老账户保留每周 credits）",
+   "description_zh_tw": "2026-11-26 後新帳戶免費 credits 為 0（舊帳戶保留每週 credits）"
+  },
+  {
+   "vendor": "LLM7.io Free Tier",
+   "quota": "Free token plan no longer published; limits page removed, unverifiable as of 2026-12-13",
+   "category": "permanent_free",
+   "categories": [
+    "text"
+   ],
+   "est_value_usd": 0,
+   "url": "https://llm7.io/",
+   "source_url": "https://docs.llm7.io/quickstart",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "ended",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "免费 token 方案已不再公布；限额页面已移除，截至 2026-12-13 无法核实",
+   "description_zh_tw": "免費 token 方案已不再公布；限額頁面已移除，截至 2026-12-13 無法核實"
+  },
+  {
+   "vendor": "Hugging Face Inference Free Tier",
+   "quota": "No free tier: free users must purchase credits (PRO includes $2/mo, paid)",
+   "category": "permanent_free",
+   "categories": [
+    "text",
+    "image",
+    "audio"
+   ],
+   "est_value_usd": 0,
+   "url": "https://huggingface.co/settings/tokens",
+   "source_url": "https://huggingface.co/docs/inference-providers/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "ended",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "无免费额度：免费用户须购买额度（PRO 含 $2/月，为付费）",
+   "description_zh_tw": "無免費額度：免費使用者須購買額度（PRO 含 $2/月，為付費）"
+  },
+  {
+   "vendor": "Together AI Free Trial",
+   "quota": "No free trial; minimum $15 first credit purchase",
+   "category": "one_time_trial",
+   "categories": [
+    "text",
+    "image",
+    "audio",
+    "embedding",
+    "coding"
+   ],
+   "est_value_usd": 0,
+   "url": "https://api.together.ai/",
+   "source_url": "https://docs.together.ai/docs/billing-credits",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "ended",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "无免费试用；首次购买额度最低 $15",
+   "description_zh_tw": "無免費試用；首次購買額度最低 $15"
+  },
+  {
+   "vendor": "AWS Activate",
+   "quota": "Up to $200,000 credits; self-funded Founders tier self-serve, larger Portfolio tier via VC/accelerator Org ID",
+   "category": "startup_program",
+   "categories": [
+    "gpu",
+    "text",
+    "image",
+    "audio",
+    "embedding"
+   ],
+   "est_value_usd": 100,
+   "url": "https://aws.amazon.com/startups/credits",
+   "source_url": "https://aws.amazon.com/startups/credits",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "最高 $200,000 额度；自筹资金的 Founders 层可自助申请，更高 Portfolio 层需通过 VC/加速器 Org ID",
+   "description_zh_tw": "最高 $200,000 額度；自籌資金的 Founders 層可自助申請，更高 Portfolio 層需透過 VC/加速器 Org ID"
+  },
+  {
+   "vendor": "Microsoft for Startups",
+   "quota": "Up to $150K Azure credits; up to $5,000 via business verification, more with usage; self-serve, no VC required",
+   "category": "startup_program",
+   "categories": [
+    "gpu",
+    "text",
+    "image",
+    "audio",
+    "embedding"
+   ],
+   "est_value_usd": 100,
+   "url": "https://www.microsoft.com/en-us/startups/apply",
+   "source_url": "https://www.microsoft.com/en-us/startups/apply",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "最高 $150K Azure 额度；通过企业验证最高 $5,000，随用量增加；可自助申请，无需 VC",
+   "description_zh_tw": "最高 $150K Azure 額度；通過企業驗證最高 $5,000，隨用量增加；可自助申請，無需 VC"
+  },
+  {
+   "vendor": "Google for Startups Cloud",
+   "quota": "Up to $350,000 Cloud credits over 2 years for AI startups; Pre-Seed to Series A funding required",
+   "category": "startup_program",
+   "categories": [
+    "gpu",
+    "text",
+    "image",
+    "video",
+    "audio",
+    "embedding"
+   ],
+   "est_value_usd": 100,
+   "url": "https://cloud.google.com/startup",
+   "source_url": "https://cloud.google.com/startup",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "AI 初创公司 2 年内最高 $350,000 Cloud 额度；需 Pre-Seed 至 Series A 融资",
+   "description_zh_tw": "AI 新創公司 2 年內最高 $350,000 Cloud 額度；需 Pre-Seed 至 Series A 融資"
+  },
+  {
+   "vendor": "Cloudflare for Startups",
+   "quota": "Up to $250,000 credits (1yr); $5K bootstrapped tier self-serve, higher tiers funded/partner; card required",
+   "category": "startup_program",
+   "categories": [
+    "gpu",
+    "text",
+    "image",
+    "audio",
+    "embedding"
+   ],
+   "est_value_usd": 100,
+   "url": "https://www.cloudflare.com/forstartups/",
+   "source_url": "https://www.cloudflare.com/forstartups/",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "最高 $250,000 额度（1 年）；$5K 自筹层可自助申请，更高层需融资/合作伙伴；需绑卡",
+   "description_zh_tw": "最高 $250,000 額度（1 年）；$5K 自籌層可自助申請，更高層需融資/合作夥伴；需綁卡"
+  },
+  {
+   "vendor": "NVIDIA Inception",
+   "quota": "Free program: partner cloud credits, preferred pricing, courses; incorporated <10yrs, no VC required",
+   "category": "startup_program",
+   "categories": [
+    "gpu",
+    "text",
+    "image"
+   ],
+   "est_value_usd": 50,
+   "url": "https://www.nvidia.com/en-us/startups/",
+   "source_url": "https://www.nvidia.com/en-us/startups/",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "免费计划：合作伙伴云额度、优惠定价、课程；成立 <10 年，无需 VC",
+   "description_zh_tw": "免費計畫：合作夥伴雲端額度、優惠定價、課程；成立 <10 年，無需 VC"
+  },
+  {
+   "vendor": "OpenAI for Startups",
+   "quota": "Credits + support via eligible VC partners; amount not published; VC backing required",
+   "category": "startup_program",
+   "categories": [
+    "text",
+    "image",
+    "audio",
+    "embedding",
+    "coding"
+   ],
+   "est_value_usd": 50,
+   "url": "https://openai.com/business/why-openai/startups/",
+   "source_url": "https://openai.com/business/why-openai/startups/",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "通过符合条件的 VC 合作伙伴提供额度+支持；金额未公布；需 VC 背书",
+   "description_zh_tw": "透過符合條件的 VC 合作夥伴提供額度+支援；金額未公布；需 VC 背書"
+  },
+  {
+   "vendor": "OpenRouter Startup Program",
+   "quota": "Up to $5,000 inference credits + 0% fees 12 months; approved partner referral required",
+   "category": "startup_program",
+   "categories": [
+    "text",
+    "coding"
+   ],
+   "est_value_usd": 100,
+   "url": "https://openrouter.ai/startup-program",
+   "source_url": "https://openrouter.ai/startup-program",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "最高 $5,000 推理额度 + 12 个月 0% 费率；需获批合作伙伴推荐",
+   "description_zh_tw": "最高 $5,000 推論額度 + 12 個月 0% 費率；需獲批合作夥伴推薦"
+  },
+  {
+   "vendor": "Datadog for Startups",
+   "quota": "Up to $100k credits / 1 year free; Series A or earlier, referral partner required",
+   "category": "startup_program",
+   "categories": [],
+   "est_value_usd": 100,
+   "url": "https://www.datadoghq.com/partner/datadog-for-startups/",
+   "source_url": "https://www.datadoghq.com/partner/datadog-for-startups/",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "最高 $100k 额度 / 1 年免费；Series A 或更早，需推荐合作伙伴",
+   "description_zh_tw": "最高 $100k 額度 / 1 年免費；Series A 或更早，需推薦合作夥伴"
+  },
+  {
+   "vendor": "Sentry for Startups",
+   "quota": "Up to $5,000 credits (12 months); founded <2yrs, raised <$5M, self-serve",
+   "category": "startup_program",
+   "categories": [
+    "coding"
+   ],
+   "est_value_usd": 100,
+   "url": "https://sentry.io/for/startups/apply/",
+   "source_url": "https://sentry.io/for/startups/apply/",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "最高 $5,000 额度（12 个月）；成立 <2 年，融资 <$5M，可自助申请",
+   "description_zh_tw": "最高 $5,000 額度（12 個月）；成立 <2 年，融資 <$5M，可自助申請"
+  },
+  {
+   "vendor": "Notion for Startups",
+   "quota": "1-6 months free Business Plan incl. AI credits (max $12,000); self-serve 3 months",
+   "category": "startup_program",
+   "categories": [
+    "text"
+   ],
+   "est_value_usd": 50,
+   "url": "https://www.notion.com/startups",
+   "source_url": "https://www.notion.com/startups",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "1-6 个月免费 Business Plan，含 AI 额度（最高 $12,000）；自助申请 3 个月",
+   "description_zh_tw": "1-6 個月免費 Business Plan，含 AI 額度（最高 $12,000）；自助申請 3 個月"
+  },
+  {
+   "vendor": "PostHog for Startups",
+   "quota": "$50,000 credits for 12 months + partner benefits; <2yrs, raised <$5m, self-serve",
+   "category": "startup_program",
+   "categories": [],
+   "est_value_usd": 100,
+   "url": "https://posthog.com/startups",
+   "source_url": "https://posthog.com/startups",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "$50,000 额度，有效期 12 个月 + 合作伙伴权益；成立 <2 年，融资 <$5m，可自助申请",
+   "description_zh_tw": "$50,000 額度，有效期 12 個月 + 合作夥伴權益；成立 <2 年，融資 <$5m，可自助申請"
+  },
+  {
+   "vendor": "Algolia Startup Program",
+   "quota": "Up to $10,000 services over 12 months; incorporated ≤7yrs, raised <$15M, self-serve",
+   "category": "startup_program",
+   "categories": [
+    "search"
+   ],
+   "est_value_usd": 100,
+   "url": "https://www.algolia.com/industries/startups",
+   "source_url": "https://www.algolia.com/industries/startups",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "12 个月内最高 $10,000 服务；成立 ≤7 年，融资 <$15M，可自助申请",
+   "description_zh_tw": "12 個月內最高 $10,000 服務；成立 ≤7 年，融資 <$15M，可自助申請"
+  },
+  {
+   "vendor": "AssemblyAI Startup Program",
+   "quota": "12 months recurring free credits + startup pricing; bootstrapped-Series A, amount unpublished",
+   "category": "startup_program",
+   "categories": [
+    "audio"
+   ],
+   "est_value_usd": 50,
+   "url": "https://www.assemblyai.com/contact/startup-program",
+   "source_url": "https://www.assemblyai.com/contact/startup-program",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "12 个月每月免费额度 + 初创定价；自筹至 Series A，金额未公布",
+   "description_zh_tw": "12 個月每月免費額度 + 新創定價；自籌至 Series A，金額未公布"
+  },
+  {
+   "vendor": "Cartesia Startup Grant",
+   "quota": "12 months Scale: 8M Sonic/Ink credits/month + $299/mo Managed Agents credits; any stage",
+   "category": "startup_program",
+   "categories": [
+    "audio"
+   ],
+   "models": [
+    "Sonic",
+    "Ink"
+   ],
+   "est_value_usd": 100,
+   "url": "https://www.cartesia.ai/startups",
+   "source_url": "https://www.cartesia.ai/startups",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "12 个月 Scale：8M Sonic/Ink 额度/月 + $299/月 Managed Agents 额度；不限阶段",
+   "description_zh_tw": "12 個月 Scale：8M Sonic/Ink 額度/月 + $299/月 Managed Agents 額度；不限階段"
+  },
+  {
+   "vendor": "GitHub for Startups",
+   "quota": "$10,000 platform credits (Enterprise/Copilot/Actions), 12 months; approved partner affiliation, ≤Series B",
+   "category": "startup_program",
+   "categories": [
+    "coding",
+    "text"
+   ],
+   "models": [
+    "Copilot"
+   ],
+   "est_value_usd": 100,
+   "url": "https://github.com/enterprise/startups",
+   "source_url": "https://github.com/enterprise/startups",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "$10,000 平台额度（Enterprise/Copilot/Actions），12 个月；需获批合作伙伴关联，≤Series B",
+   "description_zh_tw": "$10,000 平台額度（Enterprise/Copilot/Actions），12 個月；需獲批合作夥伴關聯，≤Series B"
+  },
+  {
+   "vendor": "Vercel for Startups",
+   "quota": "Up to $30,000 credits up to 1 year; approved partner affiliation, ≤Series A",
+   "category": "startup_program",
+   "categories": [
+    "gpu",
+    "text",
+    "coding"
+   ],
+   "est_value_usd": 100,
+   "url": "https://vercel.com/startups/credits",
+   "source_url": "https://vercel.com/startups/credits",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "最高 $30,000 额度，最长 1 年；需获批合作伙伴关联，≤Series A",
+   "description_zh_tw": "最高 $30,000 額度，最長 1 年；需獲批合作夥伴關聯，≤Series A"
+  },
+  {
+   "vendor": "Clerk for Startups",
+   "quota": "Pro discount + 50,000 monthly retained users free; early-stage, ≤$5M raised",
+   "category": "startup_program",
+   "categories": [
+    "coding"
+   ],
+   "est_value_usd": 10,
+   "url": "https://clerk.com/startups",
+   "source_url": "https://clerk.com/startups",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "Pro 折扣 + 每月 50,000 名留存用户免费；早期阶段，融资 ≤$5M",
+   "description_zh_tw": "Pro 折扣 + 每月 50,000 名留存使用者免費；早期階段，融資 ≤$5M"
+  },
+  {
+   "vendor": "Convex for Startups",
+   "quota": "Up to 1 year free Professional; ≤Series A, <20 employees, raised <$3M",
+   "category": "startup_program",
+   "categories": [
+    "coding"
+   ],
+   "est_value_usd": 25,
+   "url": "https://www.convex.dev/startups",
+   "source_url": "https://www.convex.dev/startups",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "最高 1 年免费 Professional；≤Series A，员工 <20 人，融资 <$3M",
+   "description_zh_tw": "最高 1 年免費 Professional；≤Series A，員工 <20 人，融資 <$3M"
+  },
+  {
+   "vendor": "Firecrawl Student Program",
+   "quota": "10,000 free credits once, no card; verified student with academic email",
+   "category": "startup_program",
+   "categories": [
+    "search"
+   ],
+   "est_value_usd": 3,
+   "url": "https://www.firecrawl.dev/student-program",
+   "source_url": "https://www.firecrawl.dev/student-program",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "一次性 10,000 免费额度，无需绑卡；需以学术邮箱验证的学生身份",
+   "description_zh_tw": "一次性 10,000 免費額度，無需綁卡；需以學術信箱驗證的學生身分"
+  },
+  {
+   "vendor": "GitHub Student Developer Pack",
+   "quota": "Free GitHub Pro + Copilot Student + $100 Azure + partner bundle; verified students",
+   "category": "startup_program",
+   "categories": [
+    "coding",
+    "text",
+    "gpu"
+   ],
+   "models": [
+    "Copilot"
+   ],
+   "est_value_usd": 50,
+   "url": "https://education.github.com/pack",
+   "source_url": "https://education.github.com/pack",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "免费 GitHub Pro + Copilot Student + $100 Azure + 合作伙伴礼包；需验证学生身份",
+   "description_zh_tw": "免費 GitHub Pro + Copilot Student + $100 Azure + 合作夥伴禮包；需驗證學生身分"
+  },
+  {
+   "vendor": "Azure for Students",
+   "quota": "$100 credit / 12 months, no card; 18+ full-time student, renewable yearly",
+   "category": "startup_program",
+   "categories": [
+    "gpu",
+    "text",
+    "image",
+    "audio",
+    "embedding"
+   ],
+   "est_value_usd": 8,
+   "url": "https://azure.microsoft.com/en-us/free/students",
+   "source_url": "https://azure.microsoft.com/en-us/free/students",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "$100 额度 / 12 个月，无需绑卡；18+ 全日制学生，可每年续期",
+   "description_zh_tw": "$100 額度 / 12 個月，無需綁卡；18+ 全日制學生，可每年續期"
+  },
+  {
+   "vendor": "JetBrains Student License",
+   "quota": "Free all IDEs license, 1 year renewable; accredited students, non-commercial",
+   "category": "startup_program",
+   "categories": [
+    "coding"
+   ],
+   "est_value_usd": 25,
+   "url": "https://www.jetbrains.com/shop/eform/v2/students",
+   "source_url": "https://www.jetbrains.com/shop/eform/v2/students",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-13",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
+   "description_zh": "免费全部 IDE 许可证，1 年可续；认证院校学生，非商业用途",
+   "description_zh_tw": "免費全部 IDE 授權，1 年可續；認證院校學生，非商業用途"
+  },
+  {
+   "vendor": "Kimi for Science",
+   "quota": "Up to $20,000 in Kimi API credits (~7B tokens) for selected research teams; first cohort closed 2026-12-08, more cohorts opening soon — application/review based",
+   "category": "startup_program",
+   "categories": [
+    "text",
+    "coding"
+   ],
+   "models": [
+    "Kimi"
+   ],
+   "est_value_usd": 100,
+   "url": "https://www.kimi.ai/news/",
+   "source_url": "https://www.kimi.ai/news/",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-15",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-15; claim link goes to official site.",
+   "description_zh": "为入选研究团队提供最高 $20,000 Kimi API 额度（约 7B tokens）；首批已于 2026-12-08 截止，更多批次即将开放——需申请/审核",
+   "description_zh_tw": "為入選研究團隊提供最高 $20,000 Kimi API 額度（約 7B tokens）；首批已於 2026-12-08 截止，更多批次即將開放——需申請/審核"
+  },
+  {
+   "vendor": "Vercel AI Gateway",
+   "quota": "$5 free credits every 30 days until first payment; free-tier model subset, rate-limited (payment method may be required for verification)",
+   "category": "renewable_credits",
+   "categories": [
+    "text",
+    "coding",
+    "image"
+   ],
+   "est_value_usd": 5,
+   "url": "https://vercel.com/ai-gateway",
+   "source_url": "https://vercel.com/docs/ai-gateway/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-15",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-15; claim link goes to official site.",
+   "description_zh": "首次付款前每 30 天 $5 免费额度；免费额度模型子集，有速率限制（可能需付款方式验证）",
+   "description_zh_tw": "首次付款前每 30 天 $5 免費額度；免費額度模型子集，有速率限制（可能需付款方式驗證）"
+  },
+  {
+   "vendor": "OpenCode Free Models",
+   "quota": "Free models inside the OpenCode coding agent, no account needed; rotating limited-time roster, daily limit not published, free models only work within OpenCode",
+   "category": "permanent_free",
+   "categories": [
+    "coding",
+    "text"
+   ],
+   "est_value_usd": 10,
+   "url": "https://opencode.ai/",
+   "source_url": "https://opencode.ai/docs/console/models",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-15",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-15; claim link goes to official site.",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "Native coding agent (OpenCode)",
+    "tools": "OpenCode itself; free models do not work in other clients (HTTP 403 per official docs)",
+    "free_tier_note": "No account needed; daily limit not published",
+    "source_url": "https://opencode.ai/docs/console/api/inference",
+    "verified_date": "2026-12-15"
+   },
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "aggregator",
+    "models": "Free models in coding agent",
+    "specialties": [
+     "coding",
+     "budget"
+    ],
+    "signup": "global_not_stated",
+    "verified_date": "2026-12-18",
+    "china_llm": false,
+    "specialty_class": "open_host"
+   },
+   "description_zh": "OpenCode 编码代理内免费模型，无需账号；限时轮换名单，每日限额未公布，免费模型仅限 OpenCode 内使用",
+   "description_zh_tw": "OpenCode 程式碼代理內免費模型，無需帳號；限時輪換名單，每日限額未公布，免費模型僅限 OpenCode 內使用"
+  },
+  {
+   "vendor": "Rime",
+   "quota": "$50 of voice usage every month across all Rime models (Prism, Mist v3, Coda v2, Rime STT), renews monthly with no rollover, no card required",
+   "category": "renewable_credits",
+   "categories": [
+    "audio"
+   ],
+   "models": [
+    "Prism",
+    "Mist",
+    "Coda"
+   ],
+   "est_value_usd": 50,
+   "url": "https://app.rime.ai/",
+   "source_url": "https://www.rime.ai/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-16",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-16; claim link goes to official site.",
+   "description_zh": "每月 $50 语音用量，适用于全部 Rime 模型（Prism、Mist v3、Coda v2、Rime STT），每月续期、不结转，无需绑卡",
+   "description_zh_tw": "每月 $50 語音用量，適用於全部 Rime 模型（Prism、Mist v3、Coda v2、Rime STT），每月續期、不結轉，無需綁卡"
+  },
+  {
+   "vendor": "Modal",
+   "quota": "$30/month of free compute credits on the $0 Starter plan for Functions/Sandboxes (not Model APIs, which bill from the first token); a payment method on file is required to use Modal",
+   "category": "renewable_credits",
+   "categories": [
+    "gpu",
+    "coding"
+   ],
+   "est_value_usd": 30,
+   "url": "https://modal.com/",
+   "source_url": "https://modal.com/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-16",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-16; claim link goes to official site.",
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "deploy_compute",
+    "models": "Deploy open models on free compute credits",
+    "specialties": [
+     "deploy"
+    ],
+    "signup": "global_not_stated",
+    "verified_date": "2026-12-18",
+    "china_llm": false,
+    "specialty_class": "deploy"
+   },
+   "description_zh": "$0 Starter 计划每月 $30 免费计算额度，用于 Functions/Sandboxes（不含 Model APIs，后者从首个 token 起计费）；使用 Modal 需预留付款方式",
+   "description_zh_tw": "$0 Starter 計畫每月 $30 免費運算額度，用於 Functions/Sandboxes（不含 Model APIs，後者從首個 token 起計費）；使用 Modal 需預留付款方式"
+  },
+  {
+   "vendor": "Kaggle Notebooks",
+   "quota": "Free GPU in Kaggle Notebooks, weekly quota of 30 hours (sometimes higher depending on demand), resetting weekly; phone verification may be required. Free compute, not counted in the $/month estimate",
+   "category": "permanent_free",
+   "categories": [
+    "gpu",
+    "coding"
+   ],
+   "est_value_usd": 0,
+   "url": "https://www.kaggle.com/code",
+   "source_url": "https://www.kaggle.com/docs/efficient-gpu-usage",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-16",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-16; claim link goes to official site.",
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "deploy_compute",
+    "models": "Self-host open models on free GPU",
+    "specialties": [
+     "deploy"
+    ],
+    "signup": "global_not_stated",
+    "verified_date": "2026-12-18",
+    "china_llm": false,
+    "specialty_class": "deploy"
+   },
+   "description_zh": "Kaggle Notebooks 免费 GPU，每周配额 30 小时（视需求有时更高），每周重置；可能需手机验证。免费计算，不计入 $/月估算",
+   "description_zh_tw": "Kaggle Notebooks 免費 GPU，每週配額 30 小時（視需求有時更高），每週重置；可能需手機驗證。免費運算，不計入 $/月估算"
+  },
+  {
+   "vendor": "xAI Grok for Startups",
+   "quota": "Application-based credit grant (amount unpublished, sized to revenue/traction/AI spend) in one balance for Grok, Grok Build, Grok Bot and the Grok API, expiring 6 months after issuance; venture backing not required, company email expected",
+   "category": "startup_program",
+   "categories": [
+    "text",
+    "image",
+    "coding"
+   ],
+   "models": [
+    "Grok"
+   ],
+   "est_value_usd": 50,
+   "url": "https://x.ai/startups",
+   "source_url": "https://x.ai/startups",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Global (excl. comprehensively sanctioned countries)",
+    "company_required": true
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-16",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-16; claim link goes to official site.",
+   "description_zh": "申请制额度发放（金额未公布，按收入/增长/AI 支出确定），统一余额可用于 Grok、Grok Build、Grok Bot 和 Grok API，发放后 6 个月过期；无需风投背书，需公司邮箱",
+   "description_zh_tw": "申請制額度發放（金額未公布，按收入/成長/AI 支出確定），統一餘額可用於 Grok、Grok Build、Grok Bot 和 Grok API，發放後 6 個月過期；無需創投背書，需公司信箱"
+  },
+  {
+   "vendor": "AI21 Labs",
+   "quota": "$10 one-time trial credit for new accounts, no card required; expiry conflicts across official pages (pricing page 7 days vs docs three months) — plan on 7 days",
+   "category": "one_time_trial",
+   "categories": [
+    "text"
+   ],
+   "est_value_usd": 1,
+   "url": "https://www.ai21.com/pricing",
+   "source_url": "https://docs.ai21.com/docs/usage-cost",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-16",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-16; claim link goes to official site.",
+   "description_zh": "新账号一次性 $10 试用额度，无需绑卡；官方页面有效期不一致（定价页 7 天 vs 文档三个月）——按 7 天规划",
+   "description_zh_tw": "新帳號一次性 $10 試用額度，無需綁卡；官方頁面有效期不一致（定價頁 7 天 vs 文件三個月）——按 7 天規劃"
+  },
+  {
+   "vendor": "Google AI Pro for Students",
+   "quota": "Eligible US college students get 12 months of Google AI Pro free (normally $19.99/mo), redeem by Dec 31, 2026; payment method required at sign-up and it auto-renews unless cancelled",
+   "category": "startup_program",
+   "categories": [
+    "text",
+    "image",
+    "video",
+    "audio",
+    "coding"
+   ],
+   "est_value_usd": 50,
+   "url": "https://one.google.com/ai-student",
+   "source_url": "https://support.google.com/googleone/answer/17422238?hl=en",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "US college students only (AI Pro); other markets differ",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-16",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-16; claim link goes to official site.",
+   "description_zh": "符合条件的美国大学生可免费使用 12 个月 Google AI Pro（原价 $19.99/月），2026 年 12 月 31 日前兑换；注册需付款方式，未取消将自动续费",
+   "description_zh_tw": "符合條件的美國大學生可免費使用 12 個月 Google AI Pro（原價 $19.99/月），2026 年 12 月 31 日前兌換；註冊需付款方式，未取消將自動續費"
+  },
+  {
+   "vendor": "Codex for Students",
+   "quota": "$100 in ChatGPT credits (2,500 credits) for Codex for verified university students in the US and Canada, expiring 12 months after grant; not API credits",
+   "category": "startup_program",
+   "categories": [
+    "coding",
+    "text"
+   ],
+   "models": [
+    "Codex",
+    "GPT"
+   ],
+   "est_value_usd": 50,
+   "url": "https://learn.chatgpt.com/community/students",
+   "source_url": "https://help.openai.com/en/articles/20001147-codex-credits-for-students-terms-of-service",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "US and Canada university students",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-16",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-16; claim link goes to official site.",
+   "description_zh": "美国和加拿大已验证大学生可获 $100 ChatGPT 额度（2,500 credits）用于 Codex，发放后 12 个月过期；非 API 额度",
+   "description_zh_tw": "美國和加拿大已驗證大學生可獲 $100 ChatGPT 額度（2,500 credits）用於 Codex，發放後 12 個月過期；非 API 額度"
+  },
+  {
+   "vendor": "Kiro for Students",
+   "quota": "1,000 Kiro credits per month for one full year at no cost for eligible students at partner universities, no credit card; credits do not roll over",
+   "category": "startup_program",
+   "categories": [
+    "coding",
+    "text"
+   ],
+   "est_value_usd": 50,
+   "url": "https://kiro.dev/students/",
+   "source_url": "https://kiro.dev/students/",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Partner universities only (16+ countries)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-16",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-16; claim link goes to official site.",
+   "description_zh": "合作院校符合条件的学生可免费获每月 1,000 Kiro credits，为期整整一年，无需信用卡；额度不结转",
+   "description_zh_tw": "合作院校符合條件的學生可免費獲每月 1,000 Kiro credits，為期整整一年，無需信用卡；額度不結轉"
+  },
+  {
+   "vendor": "AMD Token Factory (China)",
+   "vendor_zh": "AMD 中国站 Token Factory",
+   "vendor_zh_tw": "AMD 中國站 Token Factory",
+   "quota": "Free shared-model API on AMD's China site with an account-specific daily points allowance resetting at 00:00 Beijing time; OpenAI- and Anthropic-compatible",
+   "category": "permanent_free",
+   "categories": [
+    "text",
+    "coding"
+   ],
+   "est_value_usd": 5,
+   "url": "https://developer.amd.com.cn/radeon/tokenfactory",
+   "source_url": "https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "China site only; evaluation/dev use",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-16",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-16; claim link goes to official site.",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "Anthropic Messages + OpenAI-compatible",
+    "tools": "Claude Code direct (base_url https://developer.amd.com.cn/radeon/api) and Cursor/Cline-style tools",
+    "free_tier_note": "Daily points cap varies by account; typical gateway limit 20 RPM — enough for light coding",
+    "source_url": "https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/",
+    "verified_date": "2026-12-16"
+   },
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "host",
+    "models": "Shared open models (China site)",
+    "specialties": [
+     "chinese"
+    ],
+    "signup": "china_only",
+    "verified_date": "2026-12-18",
+    "china_llm": true,
+    "specialty_class": "china_host"
+   },
+   "description_zh": "AMD 中国站免费共享模型 API，账号专属每日积分额度，北京时间 00:00 重置；兼容 OpenAI 和 Anthropic",
+   "description_zh_tw": "AMD 中國站免費共享模型 API，帳號專屬每日積分額度，北京時間 00:00 重置；相容 OpenAI 和 Anthropic"
+  },
+  {
+   "vendor": "Alibaba Cloud Model Studio (Bailian)",
+   "vendor_zh": "阿里云百炼（通义千问 Qwen）",
+   "vendor_zh_tw": "阿里雲百煉（通義千問 Qwen）",
+   "quota": "New users get per-model free quotas (typically 1M tokens per model, non-transferable) valid 90 days, Beijing region only, after real-name verification; enable 'stop when free quota runs out' to avoid pay-as-you-go charges",
+   "category": "one_time_trial",
+   "categories": [
+    "text",
+    "image",
+    "video",
+    "audio",
+    "embedding",
+    "coding"
+   ],
+   "models": [
+    "Qwen"
+   ],
+   "est_value_usd": 2,
+   "url": "https://www.aliyun.com/product/bailian",
+   "source_url": "https://help.aliyun.com/zh/model-studio/new-free-quota",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Mainland China; Beijing region models only",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-16",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-16; claim link goes to official site.",
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "model_api",
+    "models": "Alibaba Cloud models (Qwen family)",
+    "specialties": [
+     "coding",
+     "chinese",
+     "multimodal"
+    ],
+    "signup": "mainland_china",
+    "verified_date": "2026-12-18",
+    "china_llm": true,
+    "specialty_class": "china"
+   },
+   "description_zh": "新用户获各模型免费配额（通常每模型 1M tokens，不可转让），有效期 90 天，仅北京区域，需实名认证；启用“免费配额用完即停”以避免按量计费",
+   "description_zh_tw": "新使用者獲各模型免費配額（通常每模型 1M tokens，不可轉讓），有效期 90 天，僅北京區域，需實名認證；啟用「免費配額用完即停」以避免按量計費"
+  },
+  {
+   "vendor": "DeepAI Code",
+   "quota": "Free ad-funded coding agent (desktop): up to 250 Theos/day for frontier models (actual amount varies by country) plus 11 unmetered models; no card or API key needed",
+   "category": "renewable_credits",
+   "categories": [
+    "coding",
+    "text"
+   ],
+   "est_value_usd": 10,
+   "url": "https://deep.ai/chat/ai-code",
+   "source_url": "https://deep.ai/chat/ai-code",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Daily Theos vary by country (official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-16",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-16; claim link goes to official site.",
+   "description_zh": "免费广告支持的编程智能体（桌面版）：前沿模型每日最高 250 Theos（实际额度因国家而异），另有 11 个不限量模型；无需绑卡或 API 密钥",
+   "description_zh_tw": "免費廣告支持的程式設計代理（桌面版）：前沿模型每日最高 250 Theos（實際額度因國家而異），另有 11 個不限量模型；無需綁卡或 API 金鑰"
+  },
+  {
+   "vendor": "FreeMilk",
+   "quota": "Free ad-funded coding agent for iPhone and Mac with a daily model allowance resetting at midnight UTC (amount not published); no subscription or credit card, optional in-app purchases exist",
+   "category": "renewable_credits",
+   "categories": [
+    "coding",
+    "text"
+   ],
+   "est_value_usd": 5,
+   "url": "https://www.freemilk.ai/",
+   "source_url": "https://www.freemilk.ai/",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "iPhone (iOS 26+) and Mac",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-16",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-16; claim link goes to official site.",
+   "description_zh": "面向 iPhone 和 Mac 的免费广告支持编程智能体，每日模型额度在 UTC 午夜重置（额度未公布）；无需订阅或信用卡，另有可选应用内购买",
+   "description_zh_tw": "面向 iPhone 與 Mac 的免費廣告支持程式設計代理，每日模型額度於 UTC 午夜重置（額度未公布）；無需訂閱或信用卡，另有可選 App 內購買"
+  },
+  {
+   "vendor": "molab (marimo)",
+   "quota": "Free cloud marimo notebooks (4 CPUs, 32 GB RAM, sessions up to 12 hours); RTX Pro 6000 Blackwell GPU (96 GB VRAM) only for select/verified academic users, granted case by case — waitlist/review, not instant. Free compute, not counted in the $/month estimate",
+   "category": "permanent_free",
+   "categories": [
+    "gpu",
+    "coding"
+   ],
+   "est_value_usd": 0,
+   "url": "https://molab.marimo.io",
+   "source_url": "https://docs.marimo.io/guides/molab/",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-16",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-16; claim link goes to official site.",
+   "description_zh": "免费云端 marimo 笔记本（4 核 CPU、32 GB 内存，会话最长 12 小时）；RTX Pro 6000 Blackwell GPU（96 GB 显存）仅限经甄选/验证的学术用户，按个案授予——需候补/审核，非即时开通。免费算力，不计入每月美元估值",
+   "description_zh_tw": "免費雲端 marimo 筆記本（4 核 CPU、32 GB 記憶體，工作階段最長 12 小時）；RTX Pro 6000 Blackwell GPU（96 GB 顯示記憶體）僅限經甄選/驗證的學術用戶，依個案授予——需候補/審核，非即時開通。免費算力，不計入每月美元估值"
+  },
+  {
+   "vendor": "Keenable",
+   "quota": "100,000 free search/fetch API requests per month with an API key (10 req/sec), no card required; keyless calls also free within per-IP limits. Official list value $400/mo — estimate capped conservatively here",
+   "category": "renewable_credits",
+   "categories": [
+    "search"
+   ],
+   "est_value_usd": 50,
+   "url": "https://keenable.ai/",
+   "source_url": "https://docs.keenable.ai/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-16",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-16; claim link goes to official site.",
+   "description_zh": "使用 API 密钥每月 100,000 次免费搜索/抓取 API 请求（10 次/秒），无需绑卡；无密钥调用在每 IP 限额内也免费。官网标价价值 $400/月——此处估值保守封顶",
+   "description_zh_tw": "使用 API 金鑰每月 100,000 次免費搜尋/擷取 API 請求（10 次/秒），無需綁卡；無金鑰呼叫在每 IP 限額內也免費。官網標價價值 $400/月——此處估值保守封頂"
+  },
+  {
+   "vendor": "Tencent Cloud TokenHub",
+   "vendor_zh": "腾讯云 TokenHub",
+   "vendor_zh_tw": "騰訊雲 TokenHub",
+   "quota": "One-time 1M free tokens per language model (plus 100 credits per Hy3D model), valid 1 year from claim; campaign ends Dec 31, 2026. Claiming freezes an account balance (USD 30 for Hunyuan language models, USD 10 for others) — balance required, not pure no-strings free",
+   "category": "one_time_trial",
+   "categories": [
+    "text",
+    "image",
+    "coding"
+   ],
+   "models": [
+    "Hy3D"
+   ],
+   "est_value_usd": 2,
+   "url": "https://cloud.tencent.com/product/tokenhub",
+   "source_url": "https://www.tencentcloud.com/ko/document/product/1300/80423",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "China + international (official docs, both sites)",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-17",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-17; claim link goes to official site.",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "OpenAI-compatible",
+    "tools": "Cursor/Cline-style tools with custom OpenAI endpoint (Claude Code needs a router)",
+    "free_tier_note": "One-time 1M tokens/model; rate limits not published on the official campaign page",
+    "source_url": "https://www.tencentcloud.com/ko/document/product/1300/80423",
+    "verified_date": "2026-12-17"
+   },
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "model_api",
+    "models": "Tencent language + Hy3D models",
+    "specialties": [
+     "chinese",
+     "multimodal"
+    ],
+    "signup": "china_and_intl",
+    "verified_date": "2026-12-18",
+    "china_llm": true,
+    "specialty_class": "china"
+   },
+   "description_zh": "每个语言模型一次性赠送 1M 免费 tokens（每个 Hy3D 模型另赠 100 积分），领取后 1 年有效；活动截至 2026 年 12 月 31 日。领取会冻结账户余额（混元语言模型 USD 30，其他 USD 10）——需有余额，并非完全无条件免费",
+   "description_zh_tw": "每個語言模型一次性贈送 1M 免費 tokens（每個 Hy3D 模型另贈 100 點數），領取後 1 年有效；活動截至 2026 年 12 月 31 日。領取會凍結帳戶餘額（混元語言模型 USD 30，其他 USD 10）——需有餘額，並非完全無條件免費"
+  },
+  {
+   "vendor": "Baichuan AI",
+   "vendor_zh": "百川智能 Baichuan",
+   "vendor_zh_tw": "百川智能 Baichuan",
+   "quota": "One-time ¥80 sign-up credit (≈10M Baichuan2-Turbo tokens), valid 3 months from registration; confirm arrival in console",
+   "category": "one_time_trial",
+   "categories": [
+    "text"
+   ],
+   "models": [
+    "Baichuan"
+   ],
+   "est_value_usd": 1,
+   "url": "https://platform.baichuan-ai.com/console",
+   "source_url": "https://platform.baichuan-ai.com/prices",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Mainland China (Chinese console)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-17",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-17; claim link goes to official site.",
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "model_api",
+    "models": "Baichuan2-Turbo",
+    "specialties": [
+     "chinese",
+     "budget"
+    ],
+    "signup": "mainland_china",
+    "verified_date": "2026-12-18",
+    "china_llm": true,
+    "specialty_class": "china"
+   },
+   "description_zh": "一次性 ¥80 注册赠金（约 10M Baichuan2-Turbo tokens），注册后 3 个月有效；请在控制台确认到账",
+   "description_zh_tw": "一次性 ¥80 註冊贈金（約 10M Baichuan2-Turbo tokens），註冊後 3 個月有效；請在控制台確認入帳"
+  },
+  {
+   "vendor": "ModelBest MiniCPM",
+   "vendor_zh": "面壁智能 MiniCPM",
+   "vendor_zh_tw": "面壁智能 MiniCPM",
+   "quota": "Four models free for a limited time (MiniCPM-V-4.7 vision 256K, MiniCPM-OCR), input+output priced ¥0; no published end date, pricing changes announced 1 week ahead",
+   "category": "permanent_free",
+   "categories": [
+    "text",
+    "image",
+    "coding"
+   ],
+   "models": [
+    "MiniCPM"
+   ],
+   "est_value_usd": 2,
+   "url": "https://platform.modelbest.ai/console",
+   "source_url": "https://platform.modelbest.ai/console/docs/models",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-17",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-17; claim link goes to official site.",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "OpenAI- or Anthropic-format requests (official pricing page; not all parameters guaranteed)",
+    "tools": "Claude Code / Cursor-style tools (vision & OCR models, not a text coding model)",
+    "free_tier_note": "Free-for-limited-time vision/OCR models; official rate limits per model page",
+    "source_url": "https://platform.modelbest.ai/console/docs/models",
+    "verified_date": "2026-12-17"
+   },
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "model_api",
+    "models": "MiniCPM-V-4.7 vision, MiniCPM-OCR",
+    "specialties": [
+     "multimodal",
+     "long_context",
+     "chinese"
+    ],
+    "signup": "global_not_stated",
+    "verified_date": "2026-12-18",
+    "china_llm": true,
+    "specialty_class": "china"
+   },
+   "description_zh": "四个模型限时免费（MiniCPM-V-4.7 视觉 256K、MiniCPM-OCR），输入+输出定价 ¥0；未公布结束日期，价格变更提前 1 周公告",
+   "description_zh_tw": "四個模型限時免費（MiniCPM-V-4.7 視覺 256K、MiniCPM-OCR），輸入+輸出定價 ¥0；未公布結束日期，價格變更提前 1 週公告"
+  },
+  {
+   "vendor": "Volcengine Ark (Doubao)",
+   "vendor_zh": "火山引擎方舟（豆包）",
+   "vendor_zh_tw": "火山引擎方舟（豆包）",
+   "quota": "One-time 500K free inference tokens per model for new accounts (online inference only; per-model balance shown in console). Enable Safe Experience / free-tokens-only mode before activating any model so usage auto-pauses when exhausted; Seedance video has NO free tier — activation needs ¥200 balance/plan (BytePlus $30)",
+   "category": "one_time_trial",
+   "categories": [
+    "text",
+    "image",
+    "video",
+    "audio",
+    "embedding",
+    "coding"
+   ],
+   "models": [
+    "Doubao",
+    "Seedance"
+   ],
+   "est_value_usd": 1,
+   "url": "https://console.volcengine.com/ark",
+   "source_url": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/free-tokens-only-mode",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Mainland China (BytePlus international edition has the same mechanism)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-17",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-17; claim link goes to official site.",
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "model_api",
+    "models": "Doubao, Seedance (paid activation)",
+    "specialties": [
+     "chinese",
+     "multimodal"
+    ],
+    "signup": "mainland_china",
+    "verified_date": "2026-12-18",
+    "china_llm": true,
+    "specialty_class": "china"
+   },
+   "description_zh": "新账户每个模型一次性 500K 免费推理 tokens（仅在线推理；各模型余额见控制台）。激活任何模型前请开启安全体验/仅免费 tokens 模式，额度用完自动暂停；Seedance 视频无免费额度——开通需 ¥200 余额/套餐（BytePlus $30）",
+   "description_zh_tw": "新帳戶每個模型一次性 500K 免費推論 tokens（僅線上推論；各模型餘額見控制台）。啟用任何模型前請開啟安全體驗/僅免費 tokens 模式，額度用完自動暫停；Seedance 影片無免費額度——開通需 ¥200 餘額/套餐（BytePlus $30）"
+  },
+  {
+   "vendor": "Moonshot Kimi API",
+   "vendor_zh": "月之暗面 Kimi",
+   "vendor_zh_tw": "月之暗面 Kimi",
+   "quota": "One-time ¥15 voucher on registration (mainland China mobile number required), valid 3 months, auto-applied to API usage",
+   "category": "one_time_trial",
+   "categories": [
+    "text",
+    "coding"
+   ],
+   "models": [
+    "Kimi"
+   ],
+   "est_value_usd": 1,
+   "url": "https://platform.moonshot.cn/console/account",
+   "source_url": "https://www.kimi.com/en/help/kimi-api/api-free-trial",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Mainland China (mainland mobile number required)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-17",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-17; claim link goes to official site.",
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "model_api",
+    "models": "Kimi models",
+    "specialties": [
+     "coding",
+     "long_context",
+     "chinese"
+    ],
+    "signup": "mainland_mobile",
+    "verified_date": "2026-12-18",
+    "china_llm": true,
+    "specialty_class": "china"
+   },
+   "description_zh": "注册一次性赠送 ¥15 代金券（需中国大陆手机号），有效期 3 个月，自动抵扣 API 用量",
+   "description_zh_tw": "註冊一次性贈送 ¥15 抵用券（需中國大陸手機號），有效期 3 個月，自動抵扣 API 用量"
+  },
+  {
+   "vendor": "Qiniu Cloud Conatus Free",
+   "vendor_zh": "七牛云 Conatus",
+   "vendor_zh_tw": "七牛雲 Conatus",
+   "quota": "100M free tokens/day for real-name-verified accounts (model qiniu/conatus-free, 1M context, underlying model undisclosed), resets daily 00:00 Beijing, no rollover; campaign ends Dec 31, 2026 — short-lived, not counted in the monthly estimate",
+   "category": "renewable_credits",
+   "categories": [
+    "text",
+    "coding"
+   ],
+   "models": [
+    "Conatus"
+   ],
+   "est_value_usd": 0,
+   "url": "https://www.qiniu.com/ai/free-models/conatus-2026",
+   "source_url": "https://news.qiniu.com/articles/qiniu-conatus-free-1b-tokens-quota-guide",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Mainland China (real-name verification required)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-17",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-17; claim link goes to official site.",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "Completions + Messages protocols (official campaign page)",
+    "tools": "Claude Code / Cursor-style tools",
+    "free_tier_note": "100M tokens/day until Dec 31, 2026; rate limits not published",
+    "source_url": "https://news.qiniu.com/articles/qiniu-conatus-free-1b-tokens-quota-guide",
+    "verified_date": "2026-12-17"
+   },
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "model_api",
+    "models": "qiniu/conatus-free (1M context)",
+    "specialties": [
+     "long_context",
+     "chinese"
+    ],
+    "signup": "china_realname",
+    "verified_date": "2026-12-18",
+    "china_llm": true,
+    "specialty_class": "china"
+   },
+   "description_zh": "实名认证账户每日 100M 免费 tokens（模型 qiniu/conatus-free，1M 上下文，底层模型未披露），每日北京时间 00:00 重置，不结转；活动截至 2026 年 12 月 31 日——期限较短，不计入每月估值",
+   "description_zh_tw": "實名認證帳戶每日 100M 免費 tokens（模型 qiniu/conatus-free，1M 上下文，底層模型未披露），每日北京時間 00:00 重置，不結轉；活動截至 2026 年 12 月 31 日——期限較短，不計入每月估值"
+  },
+  {
+   "vendor": "Paperspace Gradient",
+   "quota": "Free Gradient notebook with a free GPU instance (1 running at a time, 6-hour session cap), public projects and 5 GB storage; free capacity is queued when busy. Card requirement not stated on official pricing page. Free compute — not counted in the $/month estimate",
+   "category": "permanent_free",
+   "categories": [
+    "gpu",
+    "coding"
+   ],
+   "est_value_usd": 0,
+   "url": "https://console.paperspace.com/",
+   "source_url": "https://www.paperspace.com/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-17",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-17; claim link goes to official site.",
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "deploy_compute",
+    "models": "Self-host open models on free GPU",
+    "specialties": [
+     "deploy"
+    ],
+    "signup": "global_not_stated",
+    "verified_date": "2026-12-18",
+    "china_llm": false,
+    "specialty_class": "deploy"
+   },
+   "description_zh": "免费 Gradient 笔记本，含免费 GPU 实例（同时运行 1 个，会话上限 6 小时）、公开项目和 5 GB 存储；繁忙时免费容量需排队。官网定价页未说明是否需要绑卡。免费算力——不计入每月美元估值",
+   "description_zh_tw": "免費 Gradient 筆記本，含免費 GPU 執行個體（同時運行 1 個，工作階段上限 6 小時）、公開專案與 5 GB 儲存空間；繁忙時免費容量需排隊。官網定價頁未說明是否需要綁卡。免費算力——不計入每月美元估值"
+  },
+  {
+   "vendor": "Hugging Face ZeroGPU",
+   "quota": "Free accounts get 5 GPU-minutes/day (2 min unauthenticated) on shared NVIDIA RTX Pro 6000 Blackwell (48 GB default), resetting 24 hours after first use; accounts older than 30 days with verified email can host up to 2 ZeroGPU Spaces. Small demo quota — free compute, not counted in the $/month estimate",
+   "category": "permanent_free",
+   "categories": [
+    "gpu",
+    "image",
+    "text",
+    "audio"
+   ],
+   "est_value_usd": 0,
+   "url": "https://huggingface.co/spaces",
+   "source_url": "https://huggingface.co/docs/hub/en/spaces-zerogpu",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-17",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-17; claim link goes to official site.",
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "deploy_compute",
+    "models": "Self-host open models on free GPU",
+    "specialties": [
+     "deploy"
+    ],
+    "signup": "global_not_stated",
+    "verified_date": "2026-12-18",
+    "china_llm": false,
+    "specialty_class": "deploy"
+   },
+   "description_zh": "免费账户每日 5 GPU 分钟（未登录 2 分钟），使用共享 NVIDIA RTX Pro 6000 Blackwell（默认 48 GB），首次使用后 24 小时重置；注册满 30 天且邮箱已验证的账户最多可托管 2 个 ZeroGPU Spaces。小型演示额度——免费算力，不计入每月美元估值",
+   "description_zh_tw": "免費帳戶每日 5 GPU 分鐘（未登入 2 分鐘），使用共享 NVIDIA RTX Pro 6000 Blackwell（預設 48 GB），首次使用後 24 小時重置；註冊滿 30 天且電子郵件已驗證的帳戶最多可託管 2 個 ZeroGPU Spaces。小型示範額度——免費算力，不計入每月美元估值"
+  },
+  {
+   "vendor": "Google Colab",
+   "quota": "Free notebooks with heavily restricted, unpublished GPU quota (typically an NVIDIA T4 16 GB when available), sessions up to 12 hours depending on availability and usage. Free compute — not counted in the $/month estimate",
+   "category": "permanent_free",
+   "categories": [
+    "gpu",
+    "coding"
+   ],
+   "est_value_usd": 0,
+   "url": "https://colab.research.google.com/",
+   "source_url": "https://research.google.com/colaboratory/faq.html",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-17",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-17; claim link goes to official site.",
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "deploy_compute",
+    "models": "Self-host open models on free GPU",
+    "specialties": [
+     "deploy"
+    ],
+    "signup": "global_not_stated",
+    "verified_date": "2026-12-18",
+    "china_llm": false,
+    "specialty_class": "deploy"
+   },
+   "description_zh": "免费笔记本，GPU 额度受严格限制且未公布（可用时通常为 NVIDIA T4 16 GB），会话最长 12 小时，视可用性和用量而定。免费算力——不计入每月美元估值",
+   "description_zh_tw": "免費筆記本，GPU 額度受嚴格限制且未公布（可用時通常為 NVIDIA T4 16 GB），工作階段最長 12 小時，視可用性與用量而定。免費算力——不計入每月美元估值"
+  },
+  {
+   "vendor": "Vaaya",
+   "quota": "200,000 free tokens/day and 30 RPM across GPT-OSS 120B/20B, DeepSeek V4 Flash and Gemma 4 26B (resets midnight IST), plus a $1 welcome credit. Requires a GitHub account at least 90 days old, one per account; free models not available in mainland China",
+   "category": "permanent_free",
+   "categories": [
+    "text",
+    "coding"
+   ],
+   "models": [
+    "DeepSeek",
+    "Gemma",
+    "GPT-OSS"
+   ],
+   "est_value_usd": 2,
+   "url": "https://vaaya.ai/free-llm-api",
+   "source_url": "https://vaaya.ai/free-llm-api",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Global except mainland China (official terms)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-17",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-17; claim link goes to official site.",
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "host",
+    "models": "DeepSeek V4 Flash, GPT-OSS, Gemma",
+    "specialties": [
+     "budget",
+     "coding"
+    ],
+    "signup": "global_except_mainland",
+    "verified_date": "2026-12-18",
+    "china_llm": false,
+    "specialty_class": "open_host"
+   },
+   "description_zh": "GPT-OSS 120B/20B、DeepSeek V4 Flash 和 Gemma 4 26B 合计每日 200,000 免费 tokens、30 RPM（IST 午夜重置），另赠 $1 欢迎金。需注册满 90 天的 GitHub 账户，每账户一份；免费模型在中国大陆不可用",
+   "description_zh_tw": "GPT-OSS 120B/20B、DeepSeek V4 Flash 與 Gemma 4 26B 合計每日 200,000 免費 tokens、30 RPM（IST 午夜重置），另贈 $1 迎新金。需註冊滿 90 天的 GitHub 帳戶，每帳戶一份；免費模型在中國大陸不可用"
+  },
+  {
+   "vendor": "Nebius AI Builder Program",
+   "quota": "Free-to-join Builder Program: one-time $25 Nebius AI Cloud credit for Spot GPUs plus $25 Token Factory, $25 Tavily and $50 Toloka partner credits, no credit card; credits expire 90 days after issuance (official terms)",
+   "category": "one_time_trial",
+   "categories": [
+    "gpu",
+    "text"
+   ],
+   "est_value_usd": 4,
+   "url": "https://dev.nebius.com/builders",
+   "source_url": "https://dev.nebius.com/builders",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-17",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-17; claim link goes to official site.",
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "deploy_compute",
+    "models": "GPU cloud + Token Factory credits",
+    "specialties": [
+     "deploy"
+    ],
+    "signup": "global_not_stated",
+    "verified_date": "2026-12-18",
+    "china_llm": false,
+    "specialty_class": "deploy"
+   },
+   "description_zh": "免费加入 Builder Program：一次性 $25 Nebius AI Cloud Spot GPU 赠金，另有 $25 Token Factory、$25 Tavily 和 $50 Toloka 合作伙伴赠金，无需信用卡；赠金发放后 90 天过期（官网条款）",
+   "description_zh_tw": "免費加入 Builder Program：一次性 $25 Nebius AI Cloud Spot GPU 贈金，另有 $25 Token Factory、$25 Tavily 與 $50 Toloka 合作夥伴贈金，無需信用卡；贈金發放後 90 天過期（官網條款）"
+  },
+  {
+   "vendor": "Lightning AI Studios",
+   "quota": "Free plan includes 1 free CPU Studio (restarts every 4 hours), 50 GB persistent storage and up to 2 concurrent single-GPU Studios; GPUs are pay-as-you-go from $0.55/hr — the old free-credits offer is gone from the official pricing page. Free compute — not counted in the $/month estimate",
+   "category": "permanent_free",
+   "categories": [
+    "gpu",
+    "coding"
+   ],
+   "est_value_usd": 0,
+   "url": "https://lightning.ai/",
+   "source_url": "https://lightning.ai/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-17",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-17; claim link goes to official site.",
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "deploy_compute",
+    "models": "Self-host open models on free GPU",
+    "specialties": [
+     "deploy"
+    ],
+    "signup": "global_not_stated",
+    "verified_date": "2026-12-18",
+    "china_llm": false,
+    "specialty_class": "deploy"
+   },
+   "description_zh": "免费计划含 1 个免费 CPU Studio（每 4 小时重启）、50 GB 持久存储，最多 2 个并发单 GPU Studio；GPU 按量付费，$0.55/小时起——旧免费赠金已从官网定价页移除。免费算力——不计入每月美元估值",
+   "description_zh_tw": "免費方案含 1 個免費 CPU Studio（每 4 小時重新啟動）、50 GB 持久儲存空間，最多 2 個並行單 GPU Studio；GPU 按量付費，$0.55/小時起——舊免費贈金已從官網定價頁移除。免費算力——不計入每月美元估值"
+  },
+  {
+   "vendor": "E2B",
+   "quota": "$100 one-time usage credit on the free Hobby plan; 10 concurrent sandboxes, sessions up to 1 hour. Some accounts are asked for a one-time $5 card verification (converted to credit, non-refundable)",
+   "category": "one_time_trial",
+   "categories": [
+    "gpu",
+    "coding"
+   ],
+   "est_value_usd": 8,
+   "url": "https://e2b.dev/dashboard",
+   "source_url": "https://e2b.dev/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-17",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-17; claim link goes to official site.",
+   "description_zh": "免费 Hobby 计划一次性 $100 用量赠金；10 个并发沙箱，会话最长 1 小时。部分账户需一次性 $5 绑卡验证（转为赠金，不可退款）",
+   "description_zh_tw": "免費 Hobby 方案一次性 $100 用量贈金；10 個並行沙盒，工作階段最長 1 小時。部分帳戶需一次性 $5 綁卡驗證（轉為贈金，不可退款）"
+  },
+  {
+   "vendor": "Firecrawl",
+   "quota": "1,000 credits every month, refreshed monthly (~1,000 pages scraped or 500 searches), 2 concurrent requests; no cost, no card (official pricing page). Separate from the Firecrawl student program below",
+   "category": "renewable_credits",
+   "categories": [
+    "search"
+   ],
+   "est_value_usd": 3,
+   "url": "https://www.firecrawl.dev/app",
+   "source_url": "https://www.firecrawl.dev/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-17",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-17; claim link goes to official site.",
+   "description_zh": "每月 1,000 积分，每月刷新（约抓取 1,000 页或 500 次搜索），2 个并发请求；免费、无需绑卡（官网定价页）。与下方 Firecrawl 学生计划分开",
+   "description_zh_tw": "每月 1,000 點數，每月刷新（約擷取 1,000 頁或 500 次搜尋），2 個並行請求；免費、無需綁卡（官網定價頁）。與下方 Firecrawl 學生方案分開"
+  },
+  {
+   "vendor": "Gladia",
+   "quota": "€50 free credits for new accounts, valid 1 year (~294 hours async transcription on Solaria-3); free/self-serve plans enable model training by default (can opt out)",
+   "category": "one_time_trial",
+   "categories": [
+    "audio"
+   ],
+   "models": [
+    "Solaria"
+   ],
+   "est_value_usd": 4,
+   "url": "https://app.gladia.io/",
+   "source_url": "https://www.gladia.io/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-17",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-17; claim link goes to official site.",
+   "description_zh": "新账户 €50 免费赠金，有效期 1 年（Solaria-3 异步转录约 294 小时）；免费/自助计划默认启用模型训练（可退出）",
+   "description_zh_tw": "新帳戶 €50 免費贈金，有效期 1 年（Solaria-3 非同步轉錄約 294 小時）；免費/自助方案預設啟用模型訓練（可退出）"
+  },
+  {
+   "vendor": "Speechmatics",
+   "quota": "$100 sign-up credit, no card required, valid 12 months; 2 concurrent real-time sessions on Free. One-time credit, not a monthly allowance",
+   "category": "one_time_trial",
+   "categories": [
+    "audio"
+   ],
+   "est_value_usd": 8,
+   "url": "https://portal.speechmatics.com/",
+   "source_url": "https://www.speechmatics.com/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-17",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-17; claim link goes to official site.",
+   "description_zh": "$100 注册赠金，无需绑卡，有效期 12 个月；Free 计划 2 个并发实时会话。一次性赠金，非每月额度",
+   "description_zh_tw": "$100 註冊贈金，無需綁卡，有效期 12 個月；Free 方案 2 個並行即時工作階段。一次性贈金，非每月額度"
+  },
+  {
+   "vendor": "Cartesia",
+   "quota": "20,000 credits/month for TTS/STT (~27 min TTS) plus $1 prepaid voice-agent usage/month; free tier is non-commercial. Separate from the Cartesia startup grant below",
+   "category": "renewable_credits",
+   "categories": [
+    "audio"
+   ],
+   "models": [
+    "Sonic",
+    "Ink"
+   ],
+   "est_value_usd": 2,
+   "url": "https://play.cartesia.ai/",
+   "source_url": "https://www.cartesia.ai/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-17",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-17; claim link goes to official site.",
+   "description_zh": "每月 20,000 积分用于 TTS/STT（约 27 分钟 TTS），另每月 $1 预付语音智能体用量；免费额度限非商业用途。与下方 Cartesia 创业补助分开",
+   "description_zh_tw": "每月 20,000 點數用於 TTS/STT（約 27 分鐘 TTS），另每月 $1 預付語音代理用量；免費額度限非商業用途。與下方 Cartesia 新創補助分開"
+  },
+  {
+   "vendor": "Browserbase",
+   "quota": "Free plan: 1 browser hour/month, 3 concurrent sessions (15-min max), 1,000 Search calls/month, 1,000 Fetch calls/month, 3 agent runs; no credit card needed (official docs)",
+   "category": "renewable_credits",
+   "categories": [
+    "search"
+   ],
+   "est_value_usd": 5,
+   "url": "https://www.browserbase.com/",
+   "source_url": "https://docs.browserbase.com/account/billing/plans",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-17",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-17; claim link goes to official site.",
+   "description_zh": "免费计划：每月 1 浏览器小时、3 个并发会话（最长 15 分钟）、每月 1,000 次 Search 调用、1,000 次 Fetch 调用、3 次智能体运行；无需信用卡（官方文档）",
+   "description_zh_tw": "免費方案：每月 1 瀏覽器小時、3 個並行工作階段（最長 15 分鐘）、每月 1,000 次 Search 呼叫、1,000 次 Fetch 呼叫、3 次代理執行；無需信用卡（官方文件）"
+  },
+  {
+   "vendor": "Langfuse",
+   "quota": "Hobby plan free: 50k units/month, 2 users, 30 days data access, no credit card (LLM observability/tracing, not model credits)",
+   "category": "permanent_free",
+   "categories": [
+    "text"
+   ],
+   "est_value_usd": 4,
+   "url": "https://cloud.langfuse.com/",
+   "source_url": "https://langfuse.com/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "US / EU / JP data regions",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-17",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-17; claim link goes to official site.",
+   "description_zh": "Hobby 计划免费：每月 50k 单位、2 位用户、30 天数据访问，无需信用卡（LLM 可观测性/追踪，非模型赠金）",
+   "description_zh_tw": "Hobby 方案免費：每月 50k 單位、2 位使用者、30 天資料存取，無需信用卡（LLM 可觀測性/追蹤，非模型贈金）"
+  },
+  {
+   "vendor": "Together AI Startup Accelerator",
+   "quota": "Up to $15K free platform credits (Build, raised <=$5M), up to $30K (Scale) / $50K (Grow); selection-based, amounts are caps not guarantees; excludes Reserved GPU Clusters",
+   "category": "startup_program",
+   "categories": [
+    "text",
+    "image",
+    "audio",
+    "embedding",
+    "coding",
+    "gpu"
+   ],
+   "est_value_usd": 100,
+   "url": "https://www.together.ai/startup-accelerator",
+   "source_url": "https://www.together.ai/startup-accelerator",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-18",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-18; claim link goes to official site.",
+   "description_zh": "最高 $15K 免费平台赠金（Build，融资 <=$5M），最高 $30K（Scale）/ $50K（Grow）；按甄选发放，金额为上限而非保证；不含 Reserved GPU Clusters",
+   "description_zh_tw": "最高 $15K 免費平台贈金（Build，募資 <=$5M），最高 $30K（Scale）/ $50K（Grow）；依甄選發放，金額為上限而非保證；不含 Reserved GPU Clusters"
+  },
+  {
+   "vendor": "Fly.io for Startups",
+   "quota": "Up to $1,000 credits bootstrapped, up to $25,000 venture-backed, up to $100,000 top-tier VC/accelerator; credits expire 1 year after being added; payment method on file required",
+   "category": "startup_program",
+   "categories": [
+    "gpu",
+    "coding"
+   ],
+   "est_value_usd": 83,
+   "url": "https://fly.io/startups/",
+   "source_url": "https://fly.io/startups/",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-18",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-18; claim link goes to official site.",
+   "description_zh": "自筹资金最高 $1,000 赠金，风险投资支持最高 $25,000，顶级 VC/加速器最高 $100,000；赠金入账后 1 年过期；需预留付款方式",
+   "description_zh_tw": "自籌資金最高 $1,000 贈金，創投支持最高 $25,000，頂級 VC/加速器最高 $100,000；贈金入帳後 1 年過期；需預留付款方式"
+  },
+  {
+   "vendor": "Civo Startup Program",
+   "quota": "Cloud credits from $1,000 up to $50,000 for early-stage teams, application-based; tier criteria and expiry not stated on official page",
+   "category": "startup_program",
+   "categories": [
+    "gpu"
+   ],
+   "est_value_usd": 83,
+   "url": "https://www.civo.com/startups",
+   "source_url": "https://www.civo.com/startups",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-18",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-18; claim link goes to official site.",
+   "description_zh": "早期团队云赠金 $1,000 至 $50,000，需申请；官网未说明等级标准和有效期",
+   "description_zh_tw": "早期團隊雲端贈金 $1,000 至 $50,000，需申請；官網未說明等級標準與有效期"
+  },
+  {
+   "vendor": "Denvr AI Ascend",
+   "quota": "$1,000-$25,000 initial credits for AI compute/inference, up to $500,000 additional reward credits unlocked by spend (not upfront); US/Canada/UK startups only, qualification review",
+   "category": "startup_program",
+   "categories": [
+    "gpu",
+    "text"
+   ],
+   "est_value_usd": 83,
+   "url": "https://www.denvr.com/ai-ascend",
+   "source_url": "https://www.denvr.com/ai-ascend",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "US, Canada and UK only",
+    "company_required": true
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-18",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-18; claim link goes to official site.",
+   "description_zh": "AI 算力/推理初始赠金 $1,000-$25,000，另有最高 $500,000 奖励赠金按消费解锁（非预先发放）；仅限美国/加拿大/英国初创公司，需资格审核",
+   "description_zh_tw": "AI 算力/推論初始贈金 $1,000-$25,000，另有最高 $500,000 獎勵贈金依消費解鎖（非預先發放）；僅限美國/加拿大/英國新創公司，需資格審核"
+  },
+  {
+   "vendor": "Lambda (NVIDIA Inception)",
+   "quota": "$1,000 Lambda Cloud credits for NVIDIA Inception members, valid 12 months, eligible GPU instances; credit card required, company email, region whitelist (mainland China not listed)",
+   "category": "startup_program",
+   "categories": [
+    "gpu"
+   ],
+   "est_value_usd": 83,
+   "url": "https://lambda.com/nvidia-inception",
+   "source_url": "https://lambda.com/nvidia-inception",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "Whitelist incl. US/CA/AU/JP/SG/KR/TW/UK/EU; mainland China not listed",
+    "company_required": true
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-18",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-18; claim link goes to official site.",
+   "description_zh": "NVIDIA Inception 成员获 $1,000 Lambda Cloud 赠金，有效期 12 个月，适用于符合条件的 GPU 实例；需信用卡和公司邮箱，地区白名单（中国大陆未列入）",
+   "description_zh_tw": "NVIDIA Inception 成員獲 $1,000 Lambda Cloud 贈金，有效期 12 個月，適用於符合條件的 GPU 執行個體；需信用卡與公司電子郵件，地區白名單（中國大陸未列入）"
+  },
+  {
+   "vendor": "Linkup",
+   "quota": "$20 credited on signup with a professional email, topped back up to $20/month for eligible accounts (eligibility criteria not published; standard search $0.005/call, ~4,000 calls/month); card requirement not stated on official page",
+   "category": "renewable_credits",
+   "categories": [
+    "search"
+   ],
+   "est_value_usd": 20,
+   "url": "https://app.linkup.so/",
+   "source_url": "https://docs.linkup.so/pages/documentation/platform/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-18",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-18; claim link goes to official site.",
+   "description_zh": "使用职业邮箱注册赠送 $20，符合条件的账户每月补足至 $20（资格标准未公布；标准搜索 $0.005/次，约 4,000 次/月）；官网未说明是否需要绑卡",
+   "description_zh_tw": "使用職業電子郵件註冊贈送 $20，符合條件的帳戶每月補足至 $20（資格標準未公布；標準搜尋 $0.005/次，約 4,000 次/月）；官網未說明是否需要綁卡"
+  },
+  {
+   "vendor": "Parallel Web Systems",
+   "quota": "Build plan: $5/month recurring free allowance (card required) plus up to $80 at signup (earn conditions not published); free hosted MCP for personal use without an account",
+   "category": "renewable_credits",
+   "categories": [
+    "search"
+   ],
+   "est_value_usd": 5,
+   "url": "https://platform.parallel.ai/",
+   "source_url": "https://parallel.ai/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-18",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-18; claim link goes to official site.",
+   "description_zh": "Build 计划：每月 $5 循环免费额度（需绑卡），注册最高另赠 $80（获取条件未公布）；个人使用可免账户使用免费托管 MCP",
+   "description_zh_tw": "Build 方案：每月 $5 循環免費額度（需綁卡），註冊最高另贈 $80（取得條件未公布）；個人使用可免帳戶使用免費託管 MCP"
+  },
+  {
+   "vendor": "Telnyx Pretrial",
+   "quota": "$25 AI credits, no credit card, incl. 1 free US local number; AI products only, cannot top up; upgrading replaces the $25 with $5 general credit; expiry not published",
+   "category": "one_time_trial",
+   "categories": [
+    "audio",
+    "text"
+   ],
+   "est_value_usd": 2,
+   "url": "https://portal.telnyx.com/",
+   "source_url": "https://support.telnyx.com/en/articles/14327893-telnyx-pretrial-accounts",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-18",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-18; claim link goes to official site.",
+   "description_zh": "$25 AI 赠金，无需信用卡，含 1 个免费美国本地号码；仅限 AI 产品，不可充值；升级后 $25 将替换为 $5 通用赠金；有效期未公布",
+   "description_zh_tw": "$25 AI 贈金，無需信用卡，含 1 個免費美國本地號碼；僅限 AI 產品，不可儲值；升級後 $25 將替換為 $5 通用贈金；有效期未公布"
+  },
+  {
+   "vendor": "You.com API",
+   "quota": "$100 free credit ($10 at signup + $90 after account verification, 60-day validity per official comparison page), no credit card; plus 100 Web Search API queries/day free tier",
+   "category": "one_time_trial",
+   "categories": [
+    "search",
+    "text"
+   ],
+   "est_value_usd": 8,
+   "url": "https://about.you.com/pricing",
+   "source_url": "https://about.you.com/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-18",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-18; claim link goes to official site.",
+   "description_zh": "$100 免费赠金（注册 $10 + 账户验证后 $90，据官网对比页有效期 60 天），无需信用卡；另有免费额度每日 100 次 Web Search API 查询",
+   "description_zh_tw": "$100 免費贈金（註冊 $10 + 帳戶驗證後 $90，據官網對比頁有效期 60 天），無需信用卡；另有免費額度每日 100 次 Web Search API 查詢"
+  },
+  {
+   "vendor": "Daytona",
+   "quota": "$200 free compute per official pricing page, no credit card required (third-party test reports $100 no-card + $100 after adding a card); GPU sandboxes excluded, higher tiers need payment",
+   "category": "one_time_trial",
+   "categories": [
+    "gpu",
+    "coding"
+   ],
+   "est_value_usd": 8,
+   "url": "https://app.daytona.io/",
+   "source_url": "https://www.daytona.io/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-18",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-18; claim link goes to official site.",
+   "description_zh": "据官网定价页 $200 免费算力，无需信用卡（第三方实测为 $100 无卡 + 绑卡后 $100）；不含 GPU 沙箱，更高等级需付费",
+   "description_zh_tw": "據官網定價頁 $200 免費算力，無需信用卡（第三方實測為 $100 無卡 + 綁卡後 $100）；不含 GPU 沙盒，更高等級需付費"
+  },
+  {
+   "vendor": "SCNet MaaS (National Supercomputing Internet)",
+   "vendor_zh": "超算互联网 SCNet",
+   "vendor_zh_tw": "超算互聯網 SCNet",
+   "quota": "New accounts: 10M free tokens (GLM-5.3-Flash), valid 30 days after claim, claim by 2026-12-31; one per account, first come first served; usage beyond the grant bills cash balance — disable after use",
+   "category": "one_time_trial",
+   "categories": [
+    "text",
+    "coding"
+   ],
+   "models": [
+    "GLM"
+   ],
+   "est_value_usd": 1,
+   "url": "https://www.scnet.cn/home/subject/maas/index.html",
+   "source_url": "https://www.scnet.cn/home/subject/maas/index.html",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "China",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-18",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-18; claim link goes to official site.",
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "host",
+    "models": "GLM-5.3-Flash",
+    "specialties": [
+     "chinese",
+     "budget"
+    ],
+    "signup": "china_only",
+    "verified_date": "2026-12-18",
+    "china_llm": true,
+    "specialty_class": "china_host"
+   },
+   "description_zh": "新账户：10M 免费 tokens（GLM-5.3-Flash），领取后 30 天有效，2026-12-31 前领取；每账户一份，先到先得；超出赠额的用量从现金余额扣费——用后请禁用",
+   "description_zh_tw": "新帳戶：10M 免費 tokens（GLM-5.3-Flash），領取後 30 天有效，2026-12-31 前領取；每帳戶一份，先到先得；超出贈額的用量從現金餘額扣費——用後請停用"
+  },
+  {
+   "vendor": "SenseNova Token Plan (SenseTime)",
+   "vendor_zh": "商汤日日新 SenseNova",
+   "vendor_zh_tw": "商湯日日新 SenseNova",
+   "quota": "Public beta free tier, points-based: general pool 120,000 points per rolling 5 hours / 1,200,000 per week, Flash-Lite pool 60,000/5h; no card, phone verification; beta terms may change",
+   "category": "renewable_credits",
+   "categories": [
+    "text",
+    "image"
+   ],
+   "models": [
+    "SenseNova"
+   ],
+   "est_value_usd": 0,
+   "url": "https://platform.sensenova.cn/en",
+   "source_url": "https://platform.sensenova.cn/en",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "China",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-18",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-18; claim link goes to official site.",
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "model_api",
+    "models": "SenseNova models",
+    "specialties": [
+     "chinese",
+     "multimodal"
+    ],
+    "signup": "china_only",
+    "verified_date": "2026-12-18",
+    "china_llm": true,
+    "specialty_class": "china"
+   },
+   "description_zh": "公测免费额度，积分制：通用池每滚动 5 小时 120,000 积分 / 每周 1,200,000，Flash-Lite 池 60,000/5h；无需绑卡，需手机验证；公测条款可能变更",
+   "description_zh_tw": "公測免費額度，點數制：通用池每滾動 5 小時 120,000 點數 / 每週 1,200,000，Flash-Lite 池 60,000/5h；無需綁卡，需手機驗證；公測條款可能變更"
+  },
+  {
+   "vendor": "China Telecom Cloud Xirang (Ctyun)",
+   "vendor_zh": "天翼云息壤",
+   "vendor_zh_tw": "天翼雲息壤",
+   "quota": "Free tokens per model: 25M for DeepSeek-series models, 1M for Qwen-series, valid 2 weeks from first use; real-name verification, account balance must be > CNY 100 before use; check console for current model list",
+   "category": "one_time_trial",
+   "categories": [
+    "text",
+    "coding"
+   ],
+   "models": [
+    "Qwen",
+    "DeepSeek"
+   ],
+   "est_value_usd": 1,
+   "url": "https://ctxirang.ctyun.cn/maas/home",
+   "source_url": "https://www.esurfingcloud.com/document/20704220/20704362",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "China",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-18",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-18; claim link goes to official site.",
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "host",
+    "models": "DeepSeek-series, Qwen-series",
+    "specialties": [
+     "coding",
+     "chinese",
+     "budget"
+    ],
+    "signup": "china_realname",
+    "verified_date": "2026-12-18",
+    "china_llm": true,
+    "specialty_class": "china_host"
+   },
+   "description_zh": "每模型免费 tokens：DeepSeek 系列 25M，Qwen 系列 1M，首次使用后 2 周有效；需实名认证，使用前账户余额需大于 ¥100；当前模型列表见控制台",
+   "description_zh_tw": "每模型免費 tokens：DeepSeek 系列 25M，Qwen 系列 1M，首次使用後 2 週有效；需實名認證，使用前帳戶餘額需大於 ¥100；目前模型列表見控制台"
+  },
+  {
+   "vendor": "GitHub Copilot Free",
+   "quota": "2,000 code completions/month plus limited Chat/AI Credits allowance, no credit card; personal use, auto model selection only; not available if Copilot is provided by your organization",
+   "category": "permanent_free",
+   "categories": [
+    "coding",
+    "text"
+   ],
+   "models": [
+    "Copilot"
+   ],
+   "est_value_usd": 0,
+   "url": "https://github.com/features/copilot",
+   "source_url": "https://docs.github.com/en/copilot/get-started/plans",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-18",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-18; claim link goes to official site.",
+   "description_zh": "每月 2,000 次代码补全，另有限额的 Chat/AI Credits 额度，无需信用卡；个人使用，仅自动选择模型；若组织已提供 Copilot 则不可用",
+   "description_zh_tw": "每月 2,000 次程式碼補全，另有限額的 Chat/AI Credits 額度，無需信用卡；個人使用，僅自動選擇模型；若組織已提供 Copilot 則不可用"
+  },
+  {
+   "vendor": "Baidu Qianfan (ERNIE)",
+   "vendor_zh": "百度千帆（文心 ERNIE）",
+   "vendor_zh_tw": "百度千帆（文心 ERNIE）",
+   "quota": "New users: 1M free tokens each on 17 preset models (ERNIE-4.5-Turbo, ERNIE-X1, DeepSeek, Qwen3, Kimi-K2, bge; 3 months, online inference only) + ¥20 voucher after real-name (1 month)",
+   "category": "one_time_trial",
+   "categories": [
+    "text",
+    "embedding",
+    "coding"
+   ],
+   "models": [
+    "ERNIE",
+    "Qwen",
+    "DeepSeek",
+    "Kimi"
+   ],
+   "est_value_usd": 3,
+   "url": "https://cloud.baidu.com/product/qianfan",
+   "source_url": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Mainland China (real-name)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-19",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-19; claim link goes to official site.",
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "model_api",
+    "models": "ERNIE-4.5-Turbo, ERNIE-X1",
+    "specialties": [
+     "chinese",
+     "budget"
+    ],
+    "signup": "mainland_china",
+    "verified_date": "2026-12-19",
+    "china_llm": true,
+    "specialty_class": "china"
+   },
+   "description_zh": "新用户：17 个预置模型各 100 万免费 tokens（ERNIE-4.5-Turbo、ERNIE-X1、DeepSeek、Qwen3、Kimi-K2、bge；3 个月，仅在线推理）+ 实名后 ¥20 代金券（1 个月）",
+   "description_zh_tw": "新用戶：17 個預置模型各 100 萬免費 tokens（ERNIE-4.5-Turbo、ERNIE-X1、DeepSeek、Qwen3、Kimi-K2、bge；3 個月，僅線上推論）+ 實名後 ¥20 代金券（1 個月）"
+  },
+  {
+   "vendor": "Meituan LongCat",
+   "vendor_zh": "美团 LongCat",
+   "vendor_zh_tw": "美團 LongCat",
+   "quota": "10M free tokens after real-name verification (LongCat-2.5, 1M context, OpenAI/Anthropic compatible; cache hits free); invite adds another 10M",
+   "category": "one_time_trial",
+   "categories": [
+    "text",
+    "coding"
+   ],
+   "models": [
+    "LongCat"
+   ],
+   "est_value_usd": 3,
+   "url": "https://longcat.chat/platform/",
+   "source_url": "https://longcat.chat/platform/docs/APIPayAsYouGo.html",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Mainland China (real-name)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-19",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-19; claim link goes to official site.",
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "model_api",
+    "models": "LongCat-2.5",
+    "specialties": [
+     "chinese",
+     "budget"
+    ],
+    "signup": "mainland_china",
+    "verified_date": "2026-12-19",
+    "china_llm": true,
+    "specialty_class": "china"
+   },
+   "description_zh": "实名认证后送 1000 万免费 tokens（LongCat-2.5，1M 上下文，兼容 OpenAI/Anthropic 接口；缓存命中免费）；邀请再加 1000 万",
+   "description_zh_tw": "實名認證後送 1000 萬免費 tokens（LongCat-2.5，1M 上下文，相容 OpenAI/Anthropic 介面；快取命中免費）；邀請再加 1000 萬",
+   "coding_agent": {
+    "compatible": true,
+    "interface": "OpenAI/Anthropic compatible",
+    "tools": "Claude Code and other coding agents via Anthropic-compatible endpoint",
+    "free_tier_note": "10M free tokens after real-name verification (LongCat-2.5, 1M context); rate limits not published on official page checked",
+    "source_url": "https://longcat.chat/platform/docs/APIPayAsYouGo.html",
+    "verified_date": "2026-12-19"
+   }
+  },
+  {
+   "vendor": "iFlytek Spark MaaS",
+   "vendor_zh": "科大讯飞星火 Spark",
+   "vendor_zh_tw": "科大訊飛星火 Spark",
+   "quota": "Spark-X2.6: claim 1B free tokens (once per user, 31 days, manual claim in console bound to API key); Spark Lite API permanently free",
+   "category": "one_time_trial",
+   "categories": [
+    "text",
+    "audio",
+    "coding"
+   ],
+   "models": [
+    "Spark"
+   ],
+   "est_value_usd": 5,
+   "url": "https://maas.xfyun.cn/",
+   "source_url": "https://maas.xfyun.cn/",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Mainland China (real-name)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-19",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-19; claim link goes to official site.",
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "model_api",
+    "models": "Spark-X2.6, Spark Lite",
+    "specialties": [
+     "chinese",
+     "budget"
+    ],
+    "signup": "mainland_china",
+    "verified_date": "2026-12-19",
+    "china_llm": true,
+    "specialty_class": "china"
+   },
+   "description_zh": "Spark-X2.6：领取 10 亿免费 tokens（每用户 1 次，31 天，控制台手动领取绑定 API Key）；星火 Lite API 永久免费",
+   "description_zh_tw": "Spark-X2.6：領取 10 億免費 tokens（每用戶 1 次，31 天，控制台手動領取綁定 API Key）；星火 Lite API 永久免費"
+  },
+  {
+   "vendor": "Xiaomi MiMo",
+   "vendor_zh": "小米 MiMo",
+   "vendor_zh_tw": "小米 MiMo",
+   "quota": "Mainland accounts: ¥5 API credit after first real-name verification (once, 40 days); MiMo TTS series limited-time free; language models pay-as-you-go",
+   "category": "one_time_trial",
+   "categories": [
+    "text",
+    "audio"
+   ],
+   "models": [
+    "MiMo"
+   ],
+   "est_value_usd": 1,
+   "url": "https://platform.xiaomimimo.com/",
+   "source_url": "https://platform.xiaomimimo.com/",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Mainland China (real-name)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "pricing_page",
+   "status": "active",
+   "verified_date": "2026-12-19",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-19; claim link goes to official site.",
+   "specialty": {
+    "open_weight_budget": true,
+    "kind": "model_api",
+    "models": "MiMo-V2.6, MiMo TTS",
+    "specialties": [
+     "chinese",
+     "budget"
+    ],
+    "signup": "mainland_china",
+    "verified_date": "2026-12-19",
+    "china_llm": true,
+    "specialty_class": "china"
+   },
+   "description_zh": "大陆账号首次实名后 ¥5 API 体验金（一次，40 天）；MiMo TTS 系列限时免费；语言模型按量付费",
+   "description_zh_tw": "大陸帳號首次實名後 ¥5 API 體驗金（一次，40 天）；MiMo TTS 系列限時免費；語言模型按量付費"
+  },
+  {
+   "vendor": "Anyscale",
+   "quota": "$100 free credits for new accounts (one-time; expiry not published; card requirement not stated on official page, so not counted as no-card)",
+   "category": "one_time_trial",
+   "categories": [
+    "gpu",
+    "text"
+   ],
+   "est_value_usd": 8,
+   "url": "https://www.anyscale.com/platform",
+   "source_url": "https://www.anyscale.com/platform",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-19",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-19; claim link goes to official site.",
+   "description_zh": "新账户 $100 免费额度（一次性；有效期未公布；官网未明示绑卡，故不计免绑卡）",
+   "description_zh_tw": "新帳戶 $100 免費額度（一次性；有效期未公布；官網未明示綁卡，故不計免綁卡）"
+  },
+  {
+   "vendor": "AMD AI Developer Program",
+   "quota": "$100 AMD Developer Cloud complimentary credit (MI300X) for qualified developers who apply and join; expires 30 days after deposit; Token Lab API access included (points not published on official page)",
+   "category": "one_time_trial",
+   "categories": [
+    "gpu",
+    "text",
+    "coding"
+   ],
+   "est_value_usd": 8,
+   "url": "https://developer.amd.com/ai-developer-program/?page_id=498",
+   "source_url": "https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Export-control restrictions apply (EAR); no general region list published",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-19",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-19; claim link goes to official site.",
+   "description_zh": "申请加入后合格开发者得 $100 AMD Developer Cloud 赠金（MI300X），到账后 30 天过期；含 Token Lab API 访问（点数官网未公布）",
+   "description_zh_tw": "申請加入後合格開發者得 $100 AMD Developer Cloud 贈金（MI300X），到帳後 30 天過期；含 Token Lab API 存取（點數官網未公布）"
+  },
+  {
+   "vendor": "Ultralytics Platform",
+   "quota": "$5 signup credit, $25 total after verifying a company/work email (personal email gets $5); no credit card required; signup credit does not expire; for cloud GPU training",
+   "category": "one_time_trial",
+   "categories": [
+    "gpu",
+    "image"
+   ],
+   "est_value_usd": 2,
+   "url": "https://www.ultralytics.com/pricing",
+   "source_url": "https://docs.ultralytics.com/platform/account/billing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-19",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-19; claim link goes to official site.",
+   "description_zh": "注册送 $5，验证公司/工作邮箱后共 $25（个人邮箱 $5）；免绑卡；额度不过期；用于云 GPU 训练",
+   "description_zh_tw": "註冊送 $5，驗證公司/工作郵箱後共 $25（個人郵箱 $5）；免綁卡；額度不過期；用於雲 GPU 訓練"
+  },
+  {
+   "vendor": "Roboflow",
+   "quota": "Free Tier $0: 10 credits/month (resets monthly, no rollover), roughly ~30 model trainings or 80,000 nano inferences; no credit card required",
+   "category": "renewable_credits",
+   "categories": [
+    "image"
+   ],
+   "est_value_usd": 5,
+   "url": "https://roboflow.com/pricing",
+   "source_url": "https://roboflow.com/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-19",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-19; claim link goes to official site.",
+   "description_zh": "免费层 $0：每月 10 credits（月重置、不结转），约可训练 ~30 个模型或跑 80,000 次 nano 推理；免绑卡",
+   "description_zh_tw": "免費層 $0：每月 10 credits（月重置、不結轉），約可訓練 ~30 個模型或跑 80,000 次 nano 推理；免綁卡"
+  },
+  {
+   "vendor": "TRAE (China)",
+   "quota": "Free plan: 500 credits/month on login (current calendar month) + 1,500 one-time new-user credits (31 days); mainland China edition, accounts not shared with international trae.ai; daily check-in amount varies, see client",
+   "category": "renewable_credits",
+   "categories": [
+    "coding"
+   ],
+   "est_value_usd": 0,
+   "url": "https://www.trae.cn/",
+   "source_url": "https://www.trae.cn/",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Mainland China",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-19",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-19; claim link goes to official site.",
+   "description_zh": "免费版每月登录送 500 积分（当月有效）+ 新用户一次性 1,500 积分（31 天）；中国大陆版，与国际版账号不互通；每日签到额度易变以客户端为准",
+   "description_zh_tw": "免費版每月登入送 500 積分（當月有效）+ 新用戶一次性 1,500 積分（31 天）；中國大陸版，與國際版帳號不互通；每日簽到額度易變以客戶端為準",
+   "vendor_zh": "TRAE 中国版",
+   "vendor_zh_tw": "TRAE 中国版"
+  },
+  {
+   "vendor": "Huawei Cloud CodeArts",
+   "quota": "New users 300 credits (30 days) + 50 credits/day check-in on personal trial plan (same-day expiry, until 2026-12-31); student verification grants 4,000 credits (90 days); register by 2026-12-31 00:00 CST",
+   "category": "one_time_trial",
+   "categories": [
+    "coding"
+   ],
+   "est_value_usd": 0,
+   "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
+   "source_url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Mainland China (Huawei Cloud China account); student pack needs student verification",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-19",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-19; claim link goes to official site.",
+   "description_zh": "新用户 300 积分（30 天）+ 个人体验版每日签到 50 积分（当日有效，至 2026-12-31）；学生认证得 4,000 积分（90 天）；须在 2026-12-31 00:00 前注册",
+   "description_zh_tw": "新用戶 300 積分（30 天）+ 個人體驗版每日簽到 50 積分（當日有效，至 2026-12-31）；學生認證得 4,000 積分（90 天）；須在 2026-12-31 00:00 前註冊",
+   "vendor_zh": "华为云码道 CodeArts",
+   "vendor_zh_tw": "华为云码道 CodeArts"
+  },
+  {
+   "vendor": "Zhipu ZCode Start Plan",
+   "quota": "New users: free Start Plan for 5 days, 8M tokens/day (GLM-5.4 3M/day + GLM-5.3-Flash 5M/day), expires after 5 days; ZCode client only, no card",
+   "category": "one_time_trial",
+   "categories": [
+    "coding",
+    "text"
+   ],
+   "est_value_usd": 0,
+   "url": "https://zcode.z.ai/",
+   "source_url": "https://code.z.ai/en/docs/configuration",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global + China (Z.ai / BigModel phone login by region)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-19",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-19; claim link goes to official site.",
+   "description_zh": "新用户免费 Start Plan 体验套餐 5 天，每天 800 万 token（GLM-5.4 每日 300 万 + GLM-5.3-Flash 每日 500 万），期满失效；仅限 ZCode 客户端，免绑卡",
+   "description_zh_tw": "新用戶免費 Start Plan 體驗套餐 5 天，每天 800 萬 token（GLM-5.4 每日 300 萬 + GLM-5.3-Flash 每日 500 萬），期滿失效；僅限 ZCode 客戶端，免綁卡",
+   "vendor_zh": "智谱 ZCode",
+   "vendor_zh_tw": "智谱 ZCode",
+   "models": [
+    "GLM"
+   ]
+  },
+  {
+   "vendor": "Baseten for Startups",
+   "quota": "Up to $25,000 credits for Dedicated Deployments/Training + up to $2,500 Model APIs; expires 6 months after grant; application reviewed at Baseten's discretion; card requirement not stated",
+   "category": "startup_program",
+   "categories": [
+    "gpu",
+    "text",
+    "image"
+   ],
+   "est_value_usd": 100,
+   "url": "https://www.baseten.co/talk-to-us/startup-program/",
+   "source_url": "https://www.baseten.co/talk-to-us/startup-program/",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-19",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-19; claim link goes to official site.",
+   "description_zh": "最高 $25,000 Dedicated Deployments/Training 赠金 + 最高 $2,500 Model APIs；发放后 6 个月过期；申请审核制；绑卡未明示",
+   "description_zh_tw": "最高 $25,000 Dedicated Deployments/Training 贈金 + 最高 $2,500 Model APIs；發放後 6 個月過期；申請審核制；綁卡未明示"
+  },
+  {
+   "vendor": "Koyeb for Startups",
+   "quota": "Up to $30k free compute credits (CPU + GPU instances) for early-stage startups; seed-stage, priority to accelerator members or $1M-$5M VC raised, bootstrapped may apply case-by-case; expiry not published",
+   "category": "startup_program",
+   "categories": [
+    "gpu"
+   ],
+   "est_value_usd": 100,
+   "url": "https://www.koyeb.com/pricing",
+   "source_url": "https://www.koyeb.com/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-19",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-19; claim link goes to official site.",
+   "description_zh": "早期创业最高 $30k 免费算力赠金（CPU+GPU）；种子期，优先加速器成员或已融 $1M-$5M VC，自力更生也可个案申请；有效期未公布",
+   "description_zh_tw": "早期創業最高 $30k 免費算力贈金（CPU+GPU）；種子期，優先加速器成員或已融 $1M-$5M VC，自力更生也可個案申請；有效期未公布"
+  },
+  {
+   "vendor": "RunPod for Startups",
+   "quota": "Starter $1K credits (raised under $1M), Venture $5K (verified VC: a16z, Neo, South Park Commons; raised under $5M); credits expire 1 year after issue; existing customers not eligible for free tiers",
+   "category": "startup_program",
+   "categories": [
+    "gpu"
+   ],
+   "est_value_usd": 83,
+   "url": "https://www.runpod.io/startup-program",
+   "source_url": "https://www.runpod.io/startup-program",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-19",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-19; claim link goes to official site.",
+   "description_zh": "Starter $1K 赠金（融资 <$1M）、Venture $5K（指定 VC 背书：a16z、Neo、South Park Commons；融资 <$5M）；发放后 1 年过期；现有客户不可领免费档",
+   "description_zh_tw": "Starter $1K 贈金（募資 <$1M）、Venture $5K（指定 VC 背書：a16z、Neo、South Park Commons；募資 <$5M）；發放後 1 年過期；現有客戶不可領免費檔"
+  },
+  {
+   "vendor": "Alibaba Cloud AI Catalyst",
+   "quota": "Up to $120k cloud credits + up to 2B free Model Studio tokens for AI-core startups (unlisted, founded within 10 years, accessible website); amounts case-by-case, application reviewed in 4-5 business days",
+   "category": "startup_program",
+   "categories": [
+    "text",
+    "image",
+    "video",
+    "gpu"
+   ],
+   "est_value_usd": 100,
+   "url": "https://www.alibabacloud.com/en/startup/ai?_p_lc=1",
+   "source_url": "https://www.alibabacloud.com/en/startup/ai?_p_lc=1",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "APAC-focused; see official page",
+    "company_required": true
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-19",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-19; claim link goes to official site.",
+   "description_zh": "AI 核心创业最高 $120k 云赠金 + 最高 20 亿 Model Studio 免费 tokens（未上市、成立 10 年内、有官网）；金额个案决定，申请 4-5 个工作日审核",
+   "description_zh_tw": "AI 核心創業最高 $120k 雲贈金 + 最高 20 億 Model Studio 免費 tokens（未上市、成立 10 年內、有官網）；金額個案決定，申請 4-5 個工作日審核",
+   "vendor_zh": "阿里云 AI Catalyst",
+   "vendor_zh_tw": "阿里云 AI Catalyst"
+  },
+  {
+   "vendor": "OVHcloud Startup Program",
+   "quota": "Start level: €10,000 free cloud credits over 12 months; Scale level: up to €100,000; application reviewed; card requirement not stated on official page",
+   "category": "startup_program",
+   "categories": [
+    "gpu",
+    "text"
+   ],
+   "est_value_usd": 100,
+   "url": "https://startup.ovhcloud.com/asia/",
+   "source_url": "https://startup.ovhcloud.com/asia/",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "Not stated on official page (US dollar tiers differ)",
+    "company_required": true
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-19",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-19; claim link goes to official site.",
+   "description_zh": "Start 级 12 个月 €10,000 免费云赠金；Scale 级最高 €100,000；申请审核制；官网未明示绑卡",
+   "description_zh_tw": "Start 級 12 個月 €10,000 免費雲贈金；Scale 級最高 €100,000；申請審核制；官網未明示綁卡"
+  },
+  {
+   "vendor": "Scaleway Startup Program",
+   "quota": "Founders up to €1,000/1 year; Early Stage €1,500/month x6 (€9,000); Growth €3,000/month x12 (€36,000); under 5 years old, under 50 employees, not yet a Scaleway client; weekly committee review",
+   "category": "startup_program",
+   "categories": [
+    "gpu",
+    "text"
+   ],
+   "est_value_usd": 100,
+   "url": "https://www.scaleway.com/en/startup-program/",
+   "source_url": "https://www.scaleway.com/en/startup-program/",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-19",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-19; claim link goes to official site.",
+   "description_zh": "Founders 最高 €1,000/1年；Early Stage €1,500/月×6（€9,000）；Growth €3,000/月×12（€36,000）；成立<5年、<50人、非现有客户；委员会每周审核",
+   "description_zh_tw": "Founders 最高 €1,000/1年；Early Stage €1,500/月×6（€9,000）；Growth €3,000/月×12（€36,000）；成立<5年、<50人、非現有客戶；委員會每週審核"
+  },
+  {
+   "vendor": "Lambda Research Grant",
+   "quota": "Up to $5,000 Lambda Cloud credits for qualifying AI researchers; rolling applications, reviewed; Lambda Cloud account requires a major credit card (debit/prepaid not accepted)",
+   "category": "startup_program",
+   "categories": [
+    "gpu"
+   ],
+   "est_value_usd": 83,
+   "url": "https://lambda.ai/research",
+   "source_url": "https://lambda.ai/research",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "Not stated on official page; researchers only",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-19",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-19; claim link goes to official site.",
+   "description_zh": "合格 AI 研究者最高 $5,000 Lambda Cloud 赠金；滚动申请审核；Lambda Cloud 账号需绑定主流信用卡（借记/预付卡不接受）",
+   "description_zh_tw": "合格 AI 研究者最高 $5,000 Lambda Cloud 贈金；滾動申請審核；Lambda Cloud 帳號需綁定主流信用卡（借記/預付卡不接受）"
+  }
+ ]
+}
