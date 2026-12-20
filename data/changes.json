@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "note": "Provider change timeline. Daily ops appends verified added/changed/expired entries here (date, type, vendor, summary_en, summary_zh, summary_zh_tw, before/after + before_zh/after_zh + before_zh_tw/after_zh_tw, source_url). Chinese fields must be full translations, never English body with a Chinese prefix. Only facts verified against official vendor pages; before/after omitted when unknown.",
  "changes": [
   {
@@ -9,7 +9,8 @@
    "summary_en": "$100 free credits for new accounts (one-time; expiry not published; card requirement not stated on official page, so not counted as no-card)",
    "summary_zh": "新账户 $100 免费额度（一次性；有效期未公布；官网未明示绑卡，故不计免绑卡）",
    "summary_zh_tw": "新帳戶 $100 免費額度（一次性；有效期未公布；官網未明示綁卡，故不計免綁卡）",
-   "source_url": "https://www.anyscale.com/platform"
+   "source_url": "https://www.anyscale.com/platform",
+   "summary_es": "Créditos gratuitos de $100 para cuentas nuevas (por única vez; caducidad no publicada; requisito de tarjeta no indicado en la página oficial, por lo que no se cuenta como sin tarjeta)"
   },
   {
    "date": "2026-12-19",
@@ -18,7 +19,8 @@
    "summary_en": "$100 AMD Developer Cloud complimentary credit (MI300X) for qualified developers who apply and join; expires 30 days after deposit; Token Lab API access included (points not published on official page)",
    "summary_zh": "申请加入后合格开发者得 $100 AMD Developer Cloud 赠金（MI300X），到账后 30 天过期；含 Token Lab API 访问（点数官网未公布）",
    "summary_zh_tw": "申請加入後合格開發者得 $100 AMD Developer Cloud 贈金（MI300X），到帳後 30 天過期；含 Token Lab API 存取（點數官網未公布）",
-   "source_url": "https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html"
+   "source_url": "https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html",
+   "summary_es": "Crédito de cortesía de $100 de AMD Developer Cloud (MI300X) para desarrolladores calificados que se postulen y se unan; caduca 30 días después del depósito; incluye acceso a Token Lab API (puntos no publicados en la página oficial)"
   },
   {
    "date": "2026-12-19",
@@ -27,7 +29,8 @@
    "summary_en": "$5 signup credit, $25 total after verifying a company/work email (personal email gets $5); no credit card required; signup credit does not expire; for cloud GPU training",
    "summary_zh": "注册送 $5，验证公司/工作邮箱后共 $25（个人邮箱 $5）；免绑卡；额度不过期；用于云 GPU 训练",
    "summary_zh_tw": "註冊送 $5，驗證公司/工作郵箱後共 $25（個人郵箱 $5）；免綁卡；額度不過期；用於雲 GPU 訓練",
-   "source_url": "https://docs.ultralytics.com/platform/account/billing"
+   "source_url": "https://docs.ultralytics.com/platform/account/billing",
+   "summary_es": "Crédito de registro de $5, $25 en total tras verificar un correo corporativo/de trabajo (el correo personal recibe $5); no requiere tarjeta de crédito; el crédito de registro no caduca; para entrenamiento de GPU en la nube"
   },
   {
    "date": "2026-12-19",
@@ -36,7 +39,8 @@
    "summary_en": "Free Tier $0: 10 credits/month (resets monthly, no rollover), roughly ~30 model trainings or 80,000 nano inferences; no credit card required",
    "summary_zh": "免费层 $0：每月 10 credits（月重置、不结转），约可训练 ~30 个模型或跑 80,000 次 nano 推理；免绑卡",
    "summary_zh_tw": "免費層 $0：每月 10 credits（月重置、不結轉），約可訓練 ~30 個模型或跑 80,000 次 nano 推理；免綁卡",
-   "source_url": "https://roboflow.com/pricing"
+   "source_url": "https://roboflow.com/pricing",
+   "summary_es": "Nivel gratuito $0: 10 créditos/mes (se reinicia mensualmente, sin acumulación), aproximadamente ~30 entrenamientos de modelos u 80,000 inferencias nano; no requiere tarjeta de crédito"
   },
   {
    "date": "2026-12-19",
@@ -45,7 +49,8 @@
    "summary_en": "Free plan: 500 credits/month on login (current calendar month) + 1,500 one-time new-user credits (31 days); mainland China edition, accounts not shared with international trae.ai; daily check-in amount varies, see client",
    "summary_zh": "免费版每月登录送 500 积分（当月有效）+ 新用户一次性 1,500 积分（31 天）；中国大陆版，与国际版账号不互通；每日签到额度易变以客户端为准",
    "summary_zh_tw": "免費版每月登入送 500 積分（當月有效）+ 新用戶一次性 1,500 積分（31 天）；中國大陸版，與國際版帳號不互通；每日簽到額度易變以客戶端為準",
-   "source_url": "https://www.trae.cn/"
+   "source_url": "https://www.trae.cn/",
+   "summary_es": "Plan gratuito: 500 créditos/mes al iniciar sesión (mes calendario actual) + 1,500 créditos únicos para usuarios nuevos (31 días); edición de China continental, cuentas no compartidas con international trae.ai; la cantidad por registro diario varía, ver cliente"
   },
   {
    "date": "2026-12-19",
@@ -54,7 +59,8 @@
    "summary_en": "New users 300 credits (30 days) + 50 credits/day check-in on personal trial plan (same-day expiry, until 2026-12-31); student verification grants 4,000 credits (90 days); register by 2026-12-31 00:00 CST",
    "summary_zh": "新用户 300 积分（30 天）+ 个人体验版每日签到 50 积分（当日有效，至 2026-12-31）；学生认证得 4,000 积分（90 天）；须在 2026-12-31 00:00 前注册",
    "summary_zh_tw": "新用戶 300 積分（30 天）+ 個人體驗版每日簽到 50 積分（當日有效，至 2026-12-31）；學生認證得 4,000 積分（90 天）；須在 2026-12-31 00:00 前註冊",
-   "source_url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html"
+   "source_url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
+   "summary_es": "Nuevos usuarios 300 créditos (30 días) + 50 créditos/día por registro en plan de prueba personal (caducidad el mismo día, hasta el 2026-12-31); la verificación de estudiante otorga 4,000 créditos (90 días); registrarse antes del 2026-12-31 00:00 CST"
   },
   {
    "date": "2026-12-19",
@@ -63,7 +69,8 @@
    "summary_en": "New users: free Start Plan for 5 days, 8M tokens/day (GLM-5.4 3M/day + GLM-5.3-Flash 5M/day), expires after 5 days; ZCode client only, no card",
    "summary_zh": "新用户免费 Start Plan 体验套餐 5 天，每天 800 万 token（GLM-5.4 每日 300 万 + GLM-5.3-Flash 每日 500 万），期满失效；仅限 ZCode 客户端，免绑卡",
    "summary_zh_tw": "新用戶免費 Start Plan 體驗套餐 5 天，每天 800 萬 token（GLM-5.4 每日 300 萬 + GLM-5.3-Flash 每日 500 萬），期滿失效；僅限 ZCode 客戶端，免綁卡",
-   "source_url": "https://code.z.ai/en/docs/configuration"
+   "source_url": "https://code.z.ai/en/docs/configuration",
+   "summary_es": "Nuevos usuarios: Plan Start gratuito por 5 días, 8M tokens/día (GLM-5.4 3M/día + GLM-5.3-Flash 5M/día), caduca después de 5 días; solo para el cliente ZCode, sin tarjeta"
   },
   {
    "date": "2026-12-19",
@@ -72,7 +79,8 @@
    "summary_en": "Up to $25,000 credits for Dedicated Deployments/Training + up to $2,500 Model APIs; expires 6 months after grant; application reviewed at Baseten's discretion; card requirement not stated",
    "summary_zh": "最高 $25,000 Dedicated Deployments/Training 赠金 + 最高 $2,500 Model APIs；发放后 6 个月过期；申请审核制；绑卡未明示",
    "summary_zh_tw": "最高 $25,000 Dedicated Deployments/Training 贈金 + 最高 $2,500 Model APIs；發放後 6 個月過期；申請審核制；綁卡未明示",
-   "source_url": "https://www.baseten.co/talk-to-us/startup-program/"
+   "source_url": "https://www.baseten.co/talk-to-us/startup-program/",
+   "summary_es": "Hasta $25,000 en créditos para Despliegues/Entrenamiento Dedicados + hasta $2,500 en Model APIs; caduca 6 meses después de la concesión; solicitud revisada a discreción de Baseten; requisito de tarjeta no indicado"
   },
   {
    "date": "2026-12-19",
@@ -81,7 +89,8 @@
    "summary_en": "Up to $30k free compute credits (CPU + GPU instances) for early-stage startups; seed-stage, priority to accelerator members or $1M-$5M VC raised, bootstrapped may apply case-by-case; expiry not published",
    "summary_zh": "早期创业最高 $30k 免费算力赠金（CPU+GPU）；种子期，优先加速器成员或已融 $1M-$5M VC，自力更生也可个案申请；有效期未公布",
    "summary_zh_tw": "早期創業最高 $30k 免費算力贈金（CPU+GPU）；種子期，優先加速器成員或已融 $1M-$5M VC，自力更生也可個案申請；有效期未公布",
-   "source_url": "https://www.koyeb.com/pricing"
+   "source_url": "https://www.koyeb.com/pricing",
+   "summary_es": "Hasta $30k en créditos de cómputo gratuitos (instancias de CPU + GPU) para startups en etapa temprana; etapa semilla, prioridad para miembros de aceleradoras o capital de riesgo recaudado de $1M-$5M, las autofinanciadas pueden postularse caso por caso; caducidad no publicada"
   },
   {
    "date": "2026-12-19",
@@ -90,7 +99,8 @@
    "summary_en": "Starter $1K credits (raised under $1M), Venture $5K (verified VC: a16z, Neo, South Park Commons; raised under $5M); credits expire 1 year after issue; existing customers not eligible for free tiers",
    "summary_zh": "Starter $1K 赠金（融资 <$1M）、Venture $5K（指定 VC 背书：a16z、Neo、South Park Commons；融资 <$5M）；发放后 1 年过期；现有客户不可领免费档",
    "summary_zh_tw": "Starter $1K 贈金（募資 <$1M）、Venture $5K（指定 VC 背書：a16z、Neo、South Park Commons；募資 <$5M）；發放後 1 年過期；現有客戶不可領免費檔",
-   "source_url": "https://www.runpod.io/startup-program"
+   "source_url": "https://www.runpod.io/startup-program",
+   "summary_es": "Starter $1K créditos (recaudado menos de $1M), Venture $5K (VC verificado: a16z, Neo, South Park Commons; recaudado menos de $5M); los créditos caducan 1 año después de su emisión; los clientes existentes no son elegibles para niveles gratuitos"
   },
   {
    "date": "2026-12-19",
@@ -99,7 +109,8 @@
    "summary_en": "Up to $120k cloud credits + up to 2B free Model Studio tokens for AI-core startups (unlisted, founded within 10 years, accessible website); amounts case-by-case, application reviewed in 4-5 business days",
    "summary_zh": "AI 核心创业最高 $120k 云赠金 + 最高 20 亿 Model Studio 免费 tokens（未上市、成立 10 年内、有官网）；金额个案决定，申请 4-5 个工作日审核",
    "summary_zh_tw": "AI 核心創業最高 $120k 雲贈金 + 最高 20 億 Model Studio 免費 tokens（未上市、成立 10 年內、有官網）；金額個案決定，申請 4-5 個工作日審核",
-   "source_url": "https://www.alibabacloud.com/en/startup/ai?_p_lc=1"
+   "source_url": "https://www.alibabacloud.com/en/startup/ai?_p_lc=1",
+   "summary_es": "Hasta $120k en créditos en la nube + hasta 2 mil millones de tokens gratuitos de Model Studio para startups enfocadas en IA (no cotizadas, fundadas dentro de los 10 años, sitio web accesible); montos caso por caso, solicitud revisada en 4-5 días hábiles"
   },
   {
    "date": "2026-12-19",
@@ -108,7 +119,8 @@
    "summary_en": "Start level: €10,000 free cloud credits over 12 months; Scale level: up to €100,000; application reviewed; card requirement not stated on official page",
    "summary_zh": "Start 级 12 个月 €10,000 免费云赠金；Scale 级最高 €100,000；申请审核制；官网未明示绑卡",
    "summary_zh_tw": "Start 級 12 個月 €10,000 免費雲贈金；Scale 級最高 €100,000；申請審核制；官網未明示綁卡",
-   "source_url": "https://startup.ovhcloud.com/asia/"
+   "source_url": "https://startup.ovhcloud.com/asia/",
+   "summary_es": "Nivel Start: €10,000 en créditos gratuitos en la nube durante 12 meses; Nivel Scale: hasta €100,000; solicitud revisada; requisito de tarjeta no indicado en la página oficial"
   },
   {
    "date": "2026-12-19",
@@ -117,7 +129,8 @@
    "summary_en": "Founders up to €1,000/1 year; Early Stage €1,500/month x6 (€9,000); Growth €3,000/month x12 (€36,000); under 5 years old, under 50 employees, not yet a Scaleway client; weekly committee review",
    "summary_zh": "Founders 最高 €1,000/1年；Early Stage €1,500/月×6（€9,000）；Growth €3,000/月×12（€36,000）；成立<5年、<50人、非现有客户；委员会每周审核",
    "summary_zh_tw": "Founders 最高 €1,000/1年；Early Stage €1,500/月×6（€9,000）；Growth €3,000/月×12（€36,000）；成立<5年、<50人、非現有客戶；委員會每週審核",
-   "source_url": "https://www.scaleway.com/en/startup-program/"
+   "source_url": "https://www.scaleway.com/en/startup-program/",
+   "summary_es": "Founders hasta €1,000/1 año; Early Stage €1,500/mes x6 (€9,000); Growth €3,000/mes x12 (€36,000); menos de 5 años de antigüedad, menos de 50 empleados, aún no es cliente de Scaleway; revisión semanal del comité"
   },
   {
    "date": "2026-12-19",
@@ -126,7 +139,8 @@
    "summary_en": "Up to $5,000 Lambda Cloud credits for qualifying AI researchers; rolling applications, reviewed; Lambda Cloud account requires a major credit card (debit/prepaid not accepted)",
    "summary_zh": "合格 AI 研究者最高 $5,000 Lambda Cloud 赠金；滚动申请审核；Lambda Cloud 账号需绑定主流信用卡（借记/预付卡不接受）",
    "summary_zh_tw": "合格 AI 研究者最高 $5,000 Lambda Cloud 贈金；滾動申請審核；Lambda Cloud 帳號需綁定主流信用卡（借記/預付卡不接受）",
-   "source_url": "https://lambda.ai/research"
+   "source_url": "https://lambda.ai/research",
+   "summary_es": "Hasta $5,000 en créditos de Lambda Cloud para investigadores de IA que califiquen; solicitudes continuas, revisadas; la cuenta de Lambda Cloud requiere una tarjeta de crédito principal (no se aceptan débito ni prepago)"
   },
   {
    "date": "2026-12-19",
@@ -135,7 +149,8 @@
    "summary_en": "Coding-agent label added: OpenAI/Anthropic compatible, usable in Claude Code; free-tier rate limits not published",
    "summary_zh": "新增编码标签：兼容 OpenAI/Anthropic，可接 Claude Code；免费层限速官网未公布",
    "summary_zh_tw": "新增編碼標籤：相容 OpenAI/Anthropic，可接 Claude Code；免費層限速官網未公布",
-   "source_url": "https://longcat.chat/platform/docs/APIPayAsYouGo.html"
+   "source_url": "https://longcat.chat/platform/docs/APIPayAsYouGo.html",
+   "summary_es": "Etiqueta de agente de programación agregada: compatible con OpenAI/Anthropic, utilizable en Claude Code; límites de tarifa del nivel gratuito no publicados"
   },
   {
    "date": "2026-12-19",
@@ -144,7 +159,8 @@
    "summary_en": "Mainland accounts: ¥5 API credit after first real-name verification (once, 40 days); MiMo TTS series limited-time free; language models pay-as-you-go",
    "summary_zh": "大陆账号首次实名后 ¥5 API 体验金（一次，40 天）；MiMo TTS 系列限时免费；语言模型按量付费",
    "summary_zh_tw": "大陸帳號首次實名後 ¥5 API 體驗金（一次，40 天）；MiMo TTS 系列限時免費；語言模型按量付費",
-   "source_url": "https://platform.xiaomimimo.com/"
+   "source_url": "https://platform.xiaomimimo.com/",
+   "summary_es": "Cuentas de China continental: crédito de API de ¥5 tras la primera verificación de identidad real (una vez, 40 días); serie MiMo TTS gratis por tiempo limitado; modelos de lenguaje con pago por uso"
   },
   {
    "date": "2026-12-19",
@@ -153,7 +169,8 @@
    "summary_en": "Spark-X2.6: claim 1B free tokens (once per user, 31 days, manual claim in console bound to API key); Spark Lite API permanently free",
    "summary_zh": "Spark-X2.6：领取 10 亿免费 tokens（每用户 1 次，31 天，控制台手动领取绑定 API Key）；星火 Lite API 永久免费",
    "summary_zh_tw": "Spark-X2.6：領取 10 億免費 tokens（每用戶 1 次，31 天，控制台手動領取綁定 API Key）；星火 Lite API 永久免費",
-   "source_url": "https://maas.xfyun.cn/"
+   "source_url": "https://maas.xfyun.cn/",
+   "summary_es": "Spark-X2.6: reclama 1B de tokens gratuitos (una vez por usuario, 31 días, reclamo manual en la consola vinculado a la clave de API); Spark Lite API permanentemente gratuita"
   },
   {
    "date": "2026-12-19",
@@ -162,7 +179,8 @@
    "summary_en": "10M free tokens after real-name verification (LongCat-2.5, 1M context, OpenAI/Anthropic compatible; cache hits free); invite adds another 10M",
    "summary_zh": "实名认证后送 1000 万免费 tokens（LongCat-2.5，1M 上下文，兼容 OpenAI/Anthropic 接口；缓存命中免费）；邀请再加 1000 万",
    "summary_zh_tw": "實名認證後送 1000 萬免費 tokens（LongCat-2.5，1M 上下文，相容 OpenAI/Anthropic 介面；快取命中免費）；邀請再加 1000 萬",
-   "source_url": "https://longcat.chat/platform/docs/APIPayAsYouGo.html"
+   "source_url": "https://longcat.chat/platform/docs/APIPayAsYouGo.html",
+   "summary_es": "10M de tokens gratuitos tras la verificación de identidad real (LongCat-2.5, 1M de contexto, compatible con OpenAI/Anthropic; aciertos de caché gratuitos); invitar añade otros 10M"
   },
   {
    "date": "2026-12-19",
@@ -171,7 +189,8 @@
    "summary_en": "New users: 1M free tokens each on 17 preset models (ERNIE-4.5-Turbo, ERNIE-X1, DeepSeek, Qwen3, Kimi-K2, bge; 3 months, online inference only) + ¥20 voucher after real-name (1 month)",
    "summary_zh": "新用户：17 个预置模型各 100 万免费 tokens（ERNIE-4.5-Turbo、ERNIE-X1、DeepSeek、Qwen3、Kimi-K2、bge；3 个月，仅在线推理）+ 实名后 ¥20 代金券（1 个月）",
    "summary_zh_tw": "新用戶：17 個預置模型各 100 萬免費 tokens（ERNIE-4.5-Turbo、ERNIE-X1、DeepSeek、Qwen3、Kimi-K2、bge；3 個月，僅線上推論）+ 實名後 ¥20 代金券（1 個月）",
-   "source_url": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg"
+   "source_url": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
+   "summary_es": "Nuevos usuarios: 1M de tokens gratuitos en cada uno de los 17 modelos preestablecidos (ERNIE-4.5-Turbo, ERNIE-X1, DeepSeek, Qwen3, Kimi-K2, bge; 3 meses, solo inferencia en línea) + cupón de ¥20 tras la verificación de identidad real (1 mes)"
   },
   {
    "date": "2026-12-18",
@@ -186,7 +205,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "$100 免费额度（注册 $10 + 账号验证后 $90，有效期 60 天），免绑卡；另有 Web Search API 每天 100 次免费查询",
-   "after_zh_tw": "$100 免費額度（註冊 $10 + 賬號驗證後 $90，有效期 60 天），免綁卡；另有 Web Search API 每天 100 次免費查詢"
+   "after_zh_tw": "$100 免費額度（註冊 $10 + 賬號驗證後 $90，有效期 60 天），免綁卡；另有 Web Search API 每天 100 次免費查詢",
+   "summary_es": "Agregado tras verificación con la página oficial del proveedor: crédito gratuito de $100 ($10 al registrarse + $90 tras la verificación de la cuenta, validez de 60 días según la página de comparación oficial), sin tarjeta de crédito; más 100 consultas de Web Search API/día en el nivel gratuito",
+   "after_es": "Crédito gratuito de $100 ($10 al registrarse + $90 tras verificar la cuenta, vigencia de 60 días según la página de comparación oficial), sin tarjeta de crédito; además de nivel gratuito de 100 consultas de Web Search API al día"
   },
   {
    "date": "2026-12-18",
@@ -201,7 +222,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "最高 $15K 免费平台额度（Build，融资 ≤$500 万），最高 $30K（Scale）/ $50K（Grow）；甄选制，金额为上限非保证；不含预留 GPU 集群",
-   "after_zh_tw": "最高 $15K 免費平臺額度（Build，融資 ≤$500 萬），最高 $30K（Scale）/ $50K（Grow）；甄選制，金額為上限非保證；不含預留 GPU 叢集"
+   "after_zh_tw": "最高 $15K 免費平臺額度（Build，融資 ≤$500 萬），最高 $30K（Scale）/ $50K（Grow）；甄選制，金額為上限非保證；不含預留 GPU 叢集",
+   "summary_es": "Agregado tras verificación con la página oficial del proveedor: Hasta $15K en créditos gratuitos de plataforma (Build, financiamiento <=$5M), hasta $30K (Scale) / $50K (Grow); según selección, los importes son límites máximos, no garantías; excluye clústeres de GPU reservados",
+   "after_es": "Hasta $15K en créditos gratuitos de plataforma (Build, financiamiento <=$5M), hasta $30K (Scale) / $50K (Grow); según selección, los importes son límites máximos, no garantías; excluye clústeres de GPU reservados"
   },
   {
    "date": "2026-12-18",
@@ -216,7 +239,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "$25 AI 额度，免绑卡，含 1 个免费美国本地号码；仅限 AI 产品，不可充值；升级后变为 $5 通用额度；有效期未公布",
-   "after_zh_tw": "$25 AI 額度，免綁卡，含 1 個免費美國本地號碼；僅限 AI 產品，不可充值；升級後變為 $5 通用額度；有效期未公佈"
+   "after_zh_tw": "$25 AI 額度，免綁卡，含 1 個免費美國本地號碼；僅限 AI 產品，不可充值；升級後變為 $5 通用額度；有效期未公佈",
+   "summary_es": "Agregado tras verificación con la página oficial del proveedor: $25 en créditos de IA, sin tarjeta de crédito, incluye 1 número local de EE. UU. gratuito; solo para productos de IA, no se puede recargar; actualizar reemplaza los $25 por $5 de crédito general; caducidad no publicada",
+   "after_es": "$25 en créditos de IA, sin tarjeta de crédito, incluye 1 número local de EE. UU. gratuito; solo para productos de IA, no se puede recargar; actualizar reemplaza los $25 por $5 de crédito general; caducidad no publicada"
   },
   {
    "date": "2026-12-18",
@@ -231,7 +256,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "公开测试免费额度，积分制：通用池每滚动 5 小时 120,000 积分 / 每周 1,200,000，Flash-Lite 池每 5 小时 60,000；免绑卡，需手机号验证；测试期条款可能变更",
-   "after_zh_tw": "公開測試免費額度，積分制：通用池每滾動 5 小時 120,000 積分 / 每週 1,200,000，Flash-Lite 池每 5 小時 60,000；免綁卡，需手機號驗證；測試期條款可能變更"
+   "after_zh_tw": "公開測試免費額度，積分制：通用池每滾動 5 小時 120,000 積分 / 每週 1,200,000，Flash-Lite 池每 5 小時 60,000；免綁卡，需手機號驗證；測試期條款可能變更",
+   "summary_es": "Agregado tras verificación con la página oficial del proveedor: Nivel gratuito de beta pública, basado en puntos: bolsa general de 120,000 puntos por ventana móvil de 5 horas / 1,200,000 por semana, bolsa Flash-Lite de 60,000/5h; sin tarjeta, verificación por teléfono; los términos de la beta pueden cambiar",
+   "after_es": "Nivel gratuito de beta pública, basado en puntos: bolsa general de 120,000 puntos por ventana móvil de 5 horas / 1,200,000 por semana, bolsa Flash-Lite de 60,000/5h; sin tarjeta, verificación por teléfono; los términos de la beta pueden cambiar"
   },
   {
    "date": "2026-12-18",
@@ -246,7 +273,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "新账号 1000 万免费 token（GLM-5.3-Flash），领取后 30 天有效，2026-12-31 前领取；每账号一份，先到先得；超出扣现金余额——用完请停用",
-   "after_zh_tw": "新賬號 1000 萬免費 token（GLM-5.3-Flash），領取後 30 天有效，2026-12-31 前領取；每賬號一份，先到先得；超出扣現金餘額——用完請停用"
+   "after_zh_tw": "新賬號 1000 萬免費 token（GLM-5.3-Flash），領取後 30 天有效，2026-12-31 前領取；每賬號一份，先到先得；超出扣現金餘額——用完請停用",
+   "summary_es": "Agregado tras verificación con la página oficial del proveedor: Cuentas nuevas: 10M de tokens gratuitos (GLM-5.3-Flash), válidos 30 días tras su reclamo, reclámalos antes del 2026-12-31; uno por cuenta, por orden de llegada; el uso que supere la subvención se cobra del saldo en efectivo — desactívalo después de usarlo",
+   "after_es": "Cuentas nuevas: 10M de tokens gratuitos (GLM-5.3-Flash), válidos 30 días tras su reclamo, reclámalos antes del 2026-12-31; uno por cuenta, por orden de llegada; el uso que supere la subvención se cobra del saldo en efectivo — desactívalo después de usarlo"
   },
   {
    "date": "2026-12-18",
@@ -261,7 +290,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "Build 计划每月 $5 循环免费额度（需绑卡），另注册最高 $80（条件未公布）；个人使用可免账号用免费托管 MCP",
-   "after_zh_tw": "Build 計劃每月 $5 迴圈免費額度（需綁卡），另註冊最高 $80（條件未公佈）；個人使用可免賬號用免費託管 MCP"
+   "after_zh_tw": "Build 計劃每月 $5 迴圈免費額度（需綁卡），另註冊最高 $80（條件未公佈）；個人使用可免賬號用免費託管 MCP",
+   "summary_es": "Plan Build: asignación gratuita recurrente de $5/mes (se requiere tarjeta) más hasta $80 al registrarse (condiciones de obtención no publicadas); MCP alojado gratuito para uso personal sin cuenta",
+   "after_es": "Plan Build: asignación gratuita recurrente de $5/mes (se requiere tarjeta) más hasta $80 al registrarse (condiciones de obtención no publicadas); MCP alojado gratuito para uso personal sin cuenta"
   },
   {
    "date": "2026-12-18",
@@ -276,7 +307,10 @@
    "before_zh": "无专长标签",
    "before_zh_tw": "無專長標籤",
    "after_zh": "35 家已标注",
-   "after_zh_tw": "35 家已標註"
+   "after_zh_tw": "35 家已標註",
+   "summary_es": "35 ofertas reclamables diariamente etiquetadas para modelos open-weight / económicos de frontera con etiquetas de especialidad y viabilidad de registro; se verificó que la API oficial de DeepSeek no tiene un nivel gratuito publicado (solo referencia de precio).",
+   "before_es": "Sin etiquetas de especialidad",
+   "after_es": "35 ofertas etiquetadas"
   },
   {
    "date": "2026-12-18",
@@ -291,7 +325,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "企业邮箱注册到账 $20，符合条件每月补足至 $20（资格未公布；标准搜索 $0.005/次，约 4,000 次/月）；是否绑卡官网未注明",
-   "after_zh_tw": "企業郵箱註冊到賬 $20，符合條件每月補足至 $20（資格未公佈；標準搜尋 $0.005/次，約 4,000 次/月）；是否綁卡官網未註明"
+   "after_zh_tw": "企業郵箱註冊到賬 $20，符合條件每月補足至 $20（資格未公佈；標準搜尋 $0.005/次，約 4,000 次/月）；是否綁卡官網未註明",
+   "summary_es": "Agregado tras verificación con la página oficial del proveedor: $20 abonados al registrarse con un correo profesional, recargados hasta $20/mes para cuentas elegibles (criterios de elegibilidad no publicados; búsqueda estándar $0.005/llamada, ~4,000 llamadas/mes); requisito de tarjeta no indicado en la página oficial",
+   "after_es": "$20 abonados al registrarse con un correo profesional, recargados hasta $20/mes para cuentas elegibles (criterios de elegibilidad no publicados; búsqueda estándar $0.005/llamada, ~4,000 llamadas/mes); requisito de tarjeta no indicado en la página oficial"
   },
   {
    "date": "2026-12-18",
@@ -306,7 +342,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "NVIDIA Inception 成员 $1,000 Lambda Cloud 额度，有效期 12 个月，限符合条件 GPU 实例；需绑卡、企业邮箱，地区白名单（中国大陆不在名单）",
-   "after_zh_tw": "NVIDIA Inception 成員 $1,000 Lambda Cloud 額度，有效期 12 個月，限符合條件 GPU 例項；需綁卡、企業郵箱，地區白名單（中國大陸不在名單）"
+   "after_zh_tw": "NVIDIA Inception 成員 $1,000 Lambda Cloud 額度，有效期 12 個月，限符合條件 GPU 例項；需綁卡、企業郵箱，地區白名單（中國大陸不在名單）",
+   "summary_es": "Agregado tras verificación con la página oficial del proveedor: $1,000 en créditos de Lambda Cloud para miembros de NVIDIA Inception, válidos 12 meses, instancias de GPU elegibles; se requiere tarjeta de crédito, correo de la empresa, lista blanca de regiones (China continental no incluida)",
+   "after_es": "$1,000 en créditos de Lambda Cloud para miembros de NVIDIA Inception, válidos 12 meses, instancias de GPU elegibles; se requiere tarjeta de crédito, correo de la empresa, lista blanca de regiones (China continental no incluida)"
   },
   {
    "date": "2026-12-18",
@@ -321,7 +359,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "每月 2,000 次代码补全加有限 Chat/AI Credits 额度，免绑卡；仅个人使用，仅自动选模型；组织已提供 Copilot 的不可用",
-   "after_zh_tw": "每月 2,000 次程式碼補全加有限 Chat/AI Credits 額度，免綁卡；僅個人使用，僅自動選模型；組織已提供 Copilot 的不可用"
+   "after_zh_tw": "每月 2,000 次程式碼補全加有限 Chat/AI Credits 額度，免綁卡；僅個人使用，僅自動選模型；組織已提供 Copilot 的不可用",
+   "summary_es": "Agregado tras verificación con la página oficial del proveedor: 2,000 completados de código al mes más asignación limitada de créditos de Chat/IA, sin tarjeta de crédito; uso personal, selección automática de modelos únicamente; no disponible si tu organización te proporciona Copilot",
+   "after_es": "2,000 completados de código al mes más asignación limitada de créditos de Chat/IA, sin tarjeta de crédito; uso personal, selección automática de modelos únicamente; no disponible si tu organización te proporciona Copilot"
   },
   {
    "date": "2026-12-18",
@@ -336,7 +376,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "自筹最高 $1,000，风投支持最高 $25,000，顶级 VC/加速器最高 $100,000；到账后 1 年过期；需留存付款方式",
-   "after_zh_tw": "自籌最高 $1,000，風投支援最高 $25,000，頂級 VC/加速器最高 $100,000；到賬後 1 年過期；需留存付款方式"
+   "after_zh_tw": "自籌最高 $1,000，風投支援最高 $25,000，頂級 VC/加速器最高 $100,000；到賬後 1 年過期；需留存付款方式",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: Hasta $1,000 en créditos para empresas sin financiación externa (bootstrapped), hasta $25,000 con respaldo de capital de riesgo, hasta $100,000 para capital de riesgo de primer nivel o aceleradoras; los créditos caducan 1 año después de ser añadidos; se requiere método de pago registrado",
+   "after_es": "Hasta $1,000 en créditos para empresas sin financiación externa (bootstrapped), hasta $25,000 con respaldo de capital de riesgo, hasta $100,000 para capital de riesgo de primer nivel o aceleradoras; los créditos caducan 1 año después de ser añadidos; se requiere método de pago registrado"
   },
   {
    "date": "2026-12-18",
@@ -351,7 +393,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "$1,000–$25,000 初始 AI 算力/推理额度，另最高 $500,000 按消费解锁；仅美国/加拿大/英国创业公司，需审核",
-   "after_zh_tw": "$1,000–$25,000 初始 AI 算力/推理額度，另最高 $500,000 按消費解鎖；僅美國/加拿大/英國創業公司，需稽核"
+   "after_zh_tw": "$1,000–$25,000 初始 AI 算力/推理額度，另最高 $500,000 按消費解鎖；僅美國/加拿大/英國創業公司，需稽核",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: $1,000-$25,000 en créditos iniciales para procesamiento/inferencia de IA, hasta $500,000 en créditos de bonificación adicionales desbloqueados mediante consumo (no por adelantado); solo para startups de EE. UU., Canadá y Reino Unido, sueto a revisión de cualificación",
+   "after_es": "$1,000-$25,000 en créditos iniciales para procesamiento/inferencia de IA, hasta $500,000 en créditos de bonificación adicionales desbloqueados mediante consumo (no por adelantado); solo para startups de EE. UU., Canadá y Reino Unido, sujeto a revisión de cualificación"
   },
   {
    "date": "2026-12-18",
@@ -366,7 +410,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "$200 免费算力，免绑卡（第三方实测免绑卡 $100 + 绑卡 $100）；不含 GPU 沙盒，更高档位需付费",
-   "after_zh_tw": "$200 免費算力，免綁卡（第三方實測免綁卡 $100 + 綁卡 $100）；不含 GPU 沙盒，更高檔位需付費"
+   "after_zh_tw": "$200 免費算力，免綁卡（第三方實測免綁卡 $100 + 綁卡 $100）；不含 GPU 沙盒，更高檔位需付費",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: $200 de cómputo gratuito según la página de precios oficial, no se requiere tarjeta de crédito (informes de pruebas de terceros indican $100 sin tarjeta + $100 tras añadir una tarjeta); se excluyen los entornos aislados de GPU (GPU sandboxes), los niveles superiores requieren pago",
+   "after_es": "$200 de cómputo gratuito según la página de precios oficial, no se requiere tarjeta de crédito (informes de pruebas de terceros indican $100 sin tarjeta + $100 tras añadir una tarjeta); se excluyen los entornos aislados de GPU (GPU sandboxes), los niveles superiores requieren pago"
   },
   {
    "date": "2026-12-18",
@@ -381,7 +427,10 @@
    "before_zh": "19 家已标注",
    "before_zh_tw": "19 家已標註",
    "after_zh": "22 家已标注",
-   "after_zh_tw": "22 家已標註"
+   "after_zh_tw": "22 家已標註",
+   "summary_es": "Etiquetas de agente de programación añadidas para Requesty, OVHcloud AI Endpoints y Pollinations AI (22 de 107 etiquetados); se indica que los límites de OVHcloud/Pollinations son demasiado estrictos para el trabajo real de agentes.",
+   "before_es": "19 proveedores etiquetados",
+   "after_es": "22 proveedores etiquetados"
   },
   {
    "date": "2026-12-18",
@@ -396,7 +445,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "早期团队 $1,000 至 $50,000 云额度，申请制；档位标准与有效期官网未注明",
-   "after_zh_tw": "早期團隊 $1,000 至 $50,000 雲額度，申請制；檔位標準與有效期官網未註明"
+   "after_zh_tw": "早期團隊 $1,000 至 $50,000 雲額度，申請制；檔位標準與有效期官網未註明",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: Créditos en la nube desde $1,000 hasta $50,000 para equipos en fase inicial, mediante solicitud; los criterios de nivel y la caducidad no se indican en la página oficial",
+   "after_es": "Créditos en la nube desde $1,000 hasta $50,000 para equipos en fase inicial, mediante solicitud; los criterios de nivel y la caducidad no se indican en la página oficial"
   },
   {
    "date": "2026-12-18",
@@ -411,7 +462,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "DeepSeek 系列 2500 万、Qwen 系列 100 万免费 token，首次使用后 2 周有效；需实名，部分场景余额 ≥ ¥100；模型名单以控制台为准",
-   "after_zh_tw": "DeepSeek 系列 2500 萬、Qwen 系列 100 萬免費 token，首次使用後 2 周有效；需實名，部分場景餘額 ≥ ¥100；模型名單以控制檯為準"
+   "after_zh_tw": "DeepSeek 系列 2500 萬、Qwen 系列 100 萬免費 token，首次使用後 2 周有效；需實名，部分場景餘額 ≥ ¥100；模型名單以控制檯為準",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: Tokens gratuitos por modelo: 25M para los modelos de la serie DeepSeek, 1M para la serie Qwen, válidos durante 2 semanas desde el primer uso; verificación de identidad real, algunos escenarios requieren un saldo >= CNY 100; consulta la consola para ver la lista actual de modelos",
+   "after_es": "Tokens gratuitos por modelo: 25M para los modelos de la serie DeepSeek, 1M para la serie Qwen, válidos durante 2 semanas desde el primer uso; verificación de identidad real, algunos escenarios requieren un saldo >= CNY 100; consulta la consola para ver la lista actual de modelos"
   },
   {
    "date": "2026-12-17",
@@ -426,7 +479,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "新账号每模型一次性 50 万免费推理 token（仅在线推理，余额见控制台）；激活前开启安全体验 / 仅免费 token 模式，耗尽自动暂停",
-   "after_zh_tw": "新賬號每模型一次性 50 萬免費推理 token（僅線上推理，餘額見控制檯）；啟用前開啟安全體驗 / 僅免費 token 模式，耗盡自動暫停"
+   "after_zh_tw": "新賬號每模型一次性 50 萬免費推理 token（僅線上推理，餘額見控制檯）；啟用前開啟安全體驗 / 僅免費 token 模式，耗盡自動暫停",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: 500K tokens de inferencia gratuitos por modelo por única vez para cuentas nuevas (solo inferencia en línea; el saldo por modelo se muestra en la consola). Activa el modo Safe Experience / free-tokens-only antes de usar cualquier modelo para que el consumo se pause automáticamente cuando se agoten",
+   "after_es": "500K tokens de inferencia gratuitos por modelo por única vez para cuentas nuevas (solo inferencia en línea; el saldo por modelo se muestra en la consola). Activa el modo Safe Experience / free-tokens-only antes de usar cualquier modelo para que el consumo se pause automáticamente cuando se agoten"
   },
   {
    "date": "2026-12-17",
@@ -441,7 +496,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "每天 200,000 免费 token、30 RPM（GPT-OSS 120B/20B、DeepSeek V4 Flash、Gemma 4 26B，印度时间午夜重置），另 $1 欢迎额度；需满 90 天 GitHub 账号；中国大陆不可用",
-   "after_zh_tw": "每天 200,000 免費 token、30 RPM（GPT-OSS 120B/20B、DeepSeek V4 Flash、Gemma 4 26B，印度時間午夜重置），另 $1 歡迎額度；需滿 90 天 GitHub 賬號；中國大陸不可用"
+   "after_zh_tw": "每天 200,000 免費 token、30 RPM（GPT-OSS 120B/20B、DeepSeek V4 Flash、Gemma 4 26B，印度時間午夜重置），另 $1 歡迎額度；需滿 90 天 GitHub 賬號；中國大陸不可用",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: 200,000 tokens gratuitos al día y 30 RPM en GPT-OSS 120B/20B, DeepSeek V4 Flash y Gemma 4 26B (se restablece a medianoche IST), además de un crédito de bienvenida de $1. Requiere una cuenta de GitHub de al menos 90 días de antigüedad, una por cuenta; los modelos gratuitos no están disponibles en China continental",
+   "after_es": "200,000 tokens gratuitos al día y 30 RPM en GPT-OSS 120B/20B, DeepSeek V4 Flash y Gemma 4 26B (se restablece a medianoche IST), además de un crédito de bienvenida de $1. Requiere una cuenta de GitHub de al menos 90 días de antigüedad, una por cuenta; los modelos gratuitos no están disponibles en China continental"
   },
   {
    "date": "2026-12-17",
@@ -456,7 +513,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "每语言模型一次性 100 万免费 token（另每 Hy3D 模型 100 积分），1 年有效，活动至 2026-12-31；领取冻结余额（混元 $30，其他 $10），需有余额",
-   "after_zh_tw": "每語言模型一次性 100 萬免費 token（另每 Hy3D 模型 100 積分），1 年有效，活動至 2026-12-31；領取凍結餘額（混元 $30，其他 $10），需有餘額"
+   "after_zh_tw": "每語言模型一次性 100 萬免費 token（另每 Hy3D 模型 100 積分），1 年有效，活動至 2026-12-31；領取凍結餘額（混元 $30，其他 $10），需有餘額",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: 1M de tokens gratuitos por única vez por modelo de lenguaje (más 100 créditos por modelo Hy3D), válidos durante 1 año desde su reclamo; la campaña finaliza el 31 de diciembre de 2026. Reclamarlos congela el saldo de la cuenta (USD 30 para los modelos de lenguaje Hunyuan, USD 10 para otros); se requiere saldo, no es completamente gratuito sin condiciones",
+   "after_es": "1M de tokens gratuitos por única vez por modelo de lenguaje (más 100 créditos por modelo Hy3D), válidos durante 1 año desde su reclamo; la campaña finaliza el 31 de diciembre de 2026. Reclamarlos congela el saldo de la cuenta (USD 30 para los modelos de lenguaje Hunyuan, USD 10 para otros); se requiere saldo, no es completamente gratuito sin condiciones"
   },
   {
    "date": "2026-12-17",
@@ -471,7 +530,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "$100 注册额度，免绑卡，12 个月有效；免费版 2 个并发实时会话；一次性，非每月发放",
-   "after_zh_tw": "$100 註冊額度，免綁卡，12 個月有效；免費版 2 個併發實時會話；一次性，非每月發放"
+   "after_zh_tw": "$100 註冊額度，免綁卡，12 個月有效；免費版 2 個併發實時會話；一次性，非每月發放",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: Crédito de registro de $100, no se requiere tarjeta, válido por 12 meses; 2 sesiones simultáneas en tiempo real en el plan Free. Crédito por única vez, no es una asignación mensual",
+   "after_es": "Crédito de registro de $100, no requiere tarjeta, válido por 12 meses; 2 sesiones simultáneas en tiempo real en Free. Crédito por única vez, no es una asignación mensual"
   },
   {
    "date": "2026-12-17",
@@ -486,7 +547,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "实名账号每天 1 亿免费 token（qiniu/conatus-free，100 万上下文，底层未披露），北京时间 00:00 重置不结转；活动至 2026-12-31，不计入月度估算",
-   "after_zh_tw": "實名賬號每天 1 億免費 token（qiniu/conatus-free，100 萬上下文，底層未披露），北京時間 00:00 重置不結轉；活動至 2026-12-31，不計入月度估算"
+   "after_zh_tw": "實名賬號每天 1 億免費 token（qiniu/conatus-free，100 萬上下文，底層未披露），北京時間 00:00 重置不結轉；活動至 2026-12-31，不計入月度估算",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: 100M tokens gratis/día para cuentas verificadas con nombre real (modelo qiniu/conatus-free, contexto de 1M, modelo subyacente no divulgado), se reinicia diariamente a las 00:00 de Pekín, sin acumulación; la campaña termina el 31 de dic. de 2026 — de corta duración, no se cuenta en la estimación mensual",
+   "after_es": "100M tokens gratis/día para cuentas verificadas con nombre real (modelo qiniu/conatus-free, contexto de 1M, modelo subyacente no divulgado), se reinicia diariamente a las 00:00 de Pekín, sin acumulación; la campaña termina el 31 de dic. de 2026 — de corta duración, no se cuenta en la estimación mensual"
   },
   {
    "date": "2026-12-17",
@@ -501,7 +564,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "免费 Gradient 笔记本 + 免费 GPU（同时 1 个，单次 6 小时），公开项目、5 GB 存储，忙时排队；是否绑卡未注明；不计入月度估算",
-   "after_zh_tw": "免費 Gradient 筆記本 + 免費 GPU（同時 1 個，單次 6 小時），公開專案、5 GB 儲存，忙時排隊；是否綁卡未註明；不計入月度估算"
+   "after_zh_tw": "免費 Gradient 筆記本 + 免費 GPU（同時 1 個，單次 6 小時），公開專案、5 GB 儲存，忙時排隊；是否綁卡未註明；不計入月度估算",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: Notebook de Gradient gratis con una instancia de GPU gratuita (1 en ejecución a la vez, límite de sesión de 6 horas), proyectos públicos y 5 GB de almacenamiento; la capacidad gratuita entra en cola cuando hay mucha actividad. Requisito de tarjeta no especificado en la página oficial de precios. Computación gratuita — no se cuenta en la estimación de $/mes",
+   "after_es": "Notebook de Gradient gratis con una instancia de GPU gratuita (1 en ejecución a la vez, límite de sesión de 6 horas), proyectos públicos y 5 GB de almacenamiento; la capacidad gratuita entra en cola cuando hay mucha actividad. Requisito de tarjeta no especificado en la página oficial de precios. Computación gratuita — no se cuenta en la estimación de $/mes"
   },
   {
    "date": "2026-12-17",
@@ -516,7 +581,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "免费加入：一次性 $25 Nebius AI Cloud（Spot GPU）+ $25 Token Factory + $25 Tavily + $50 Toloka，免绑卡，90 天过期",
-   "after_zh_tw": "免費加入：一次性 $25 Nebius AI Cloud（Spot GPU）+ $25 Token Factory + $25 Tavily + $50 Toloka，免綁卡，90 天過期"
+   "after_zh_tw": "免費加入：一次性 $25 Nebius AI Cloud（Spot GPU）+ $25 Token Factory + $25 Tavily + $50 Toloka，免綁卡，90 天過期",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: Programa Builder gratuito para unirse: crédito único de $25 de Nebius AI Cloud para Spot GPUs más $25 de Token Factory, $25 de Tavily y $50 de créditos de socios de Toloka, sin tarjeta de crédito; los créditos caducan 90 días después de su emisión (términos oficiales)",
+   "after_es": "Programa Builder gratuito para unirse: crédito único de $25 de Nebius AI Cloud para Spot GPUs más $25 de Token Factory, $25 de Tavily y $50 de créditos de socios de Toloka, sin tarjeta de crédito; los créditos caducan 90 días después de su emisión (términos oficiales)"
   },
   {
    "date": "2026-12-17",
@@ -531,7 +598,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "注册一次性 ¥15 代金券（需中国大陆手机号），3 个月有效，自动抵扣 API 用量",
-   "after_zh_tw": "註冊一次性 ¥15 代金券（需中國大陸手機號），3 個月有效，自動抵扣 API 用量"
+   "after_zh_tw": "註冊一次性 ¥15 代金券（需中國大陸手機號），3 個月有效，自動抵扣 API 用量",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: Cupón único de ¥15 al registrarse (se requiere número de móvil de China continental), válido por 3 meses, se aplica automáticamente al uso de la API",
+   "after_es": "Cupón único de ¥15 al registrarse (se requiere número de móvil de China continental), válido por 3 meses, se aplica automáticamente al uso de la API"
   },
   {
    "date": "2026-12-17",
@@ -546,7 +615,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "四模型限时免费（MiniCPM-V-4.7 视觉 256K、MiniCPM-OCR），输入+输出 ¥0；结束日期未公布，变更提前 1 周公告",
-   "after_zh_tw": "四模型限時免費（MiniCPM-V-4.7 視覺 256K、MiniCPM-OCR），輸入+輸出 ¥0；結束日期未公佈，變更提前 1 周公告"
+   "after_zh_tw": "四模型限時免費（MiniCPM-V-4.7 視覺 256K、MiniCPM-OCR），輸入+輸出 ¥0；結束日期未公佈，變更提前 1 周公告",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: Cuatro modelos gratuitos por tiempo limitado (MiniCPM-V-4.7 vision 256K, MiniCPM-OCR), entrada+salida con precio de ¥0; sin fecha de finalización publicada, los cambios de precios se anuncian con 1 semana de antelación",
+   "after_es": "Cuatro modelos gratuitos por tiempo limitado (MiniCPM-V-4.7 vision 256K, MiniCPM-OCR), entrada+salida con precio de ¥0; sin fecha de finalización publicada, los cambios de precios se anuncian con 1 semana de antelación"
   },
   {
    "date": "2026-12-17",
@@ -561,7 +632,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "免费版：1 个免费 CPU Studio（每 4 小时重启）、50 GB 存储、最多 2 个并发单 GPU Studio；GPU $0.55/小时起按量付费；不计入月度估算",
-   "after_zh_tw": "免費版：1 個免費 CPU Studio（每 4 小時重啟）、50 GB 儲存、最多 2 個併發單 GPU Studio；GPU $0.55/小時起按量付費；不計入月度估算"
+   "after_zh_tw": "免費版：1 個免費 CPU Studio（每 4 小時重啟）、50 GB 儲存、最多 2 個併發單 GPU Studio；GPU $0.55/小時起按量付費；不計入月度估算",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: El plan gratuito incluye 1 CPU Studio gratis (se reinicia cada 4 horas), 50 GB de almacenamiento persistente y hasta 2 CPU Studios de una sola GPU concurrentes; las GPU son de pago por uso desde $0.55/hr — la antigua oferta de créditos gratuitos ya no está en la página oficial de precios. Computación gratuita — no se cuenta en la estimación de $/mes",
+   "after_es": "El plan gratuito incluye 1 CPU Studio gratis (se reinicia cada 4 horas), 50 GB de almacenamiento persistente y hasta 2 CPU Studios de una sola GPU concurrentes; las GPU son de pago por uso desde $0.55/hr — la antigua oferta de créditos gratuitos ya no está en la página oficial de precios. Computación gratuita — no se cuenta en la estimación de $/mes"
   },
   {
    "date": "2026-12-17",
@@ -576,7 +649,10 @@
    "before_zh": "30 免费积分（旧说法）",
    "before_zh_tw": "30 免費積分（舊說法）",
    "after_zh": "免费版含 1 个免费 CPU Studio（每 4 小时重启）、50 GB 存储、最多 2 个并发单 GPU Studio；GPU 按量付费",
-   "after_zh_tw": "免費版含 1 個免費 CPU Studio（每 4 小時重啟）、50 GB 儲存、最多 2 個併發單 GPU Studio；GPU 按量付費"
+   "after_zh_tw": "免費版含 1 個免費 CPU Studio（每 4 小時重啟）、50 GB 儲存、最多 2 個併發單 GPU Studio；GPU 按量付費",
+   "summary_es": "La redacción anterior de 30 créditos ya no está publicada; solo se verificó el CPU Studio gratuito.",
+   "before_es": "30 créditos gratuitos (redacción anterior)",
+   "after_es": "El plan gratuito incluye 1 CPU Studio gratis (se reinicia cada 4 horas), 50 GB de almacenamiento persistente y hasta 2 CPU Studios de una sola GPU concurrentes; las GPU son de pago por uso desde $0.55/hr — la antigua oferta de créditos gratuitos ya no está en la página oficial de precios. Computación gratuita — no se cuenta en la estimación de $/mes"
   },
   {
    "date": "2026-12-17",
@@ -591,7 +667,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "Hobby 版免费：每月 50k 单位、2 名用户、30 天数据访问，免绑卡（可观测/追踪，非模型额度）",
-   "after_zh_tw": "Hobby 版免費：每月 50k 單位、2 名使用者、30 天資料訪問，免綁卡（可觀測/追蹤，非模型額度）"
+   "after_zh_tw": "Hobby 版免費：每月 50k 單位、2 名使用者、30 天資料訪問，免綁卡（可觀測/追蹤，非模型額度）",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: Plan Hobby gratuito: 50k unidades/mes, 2 usuarios, 30 días de acceso a datos, sin tarjeta de crédito (observabilidad/rastreo de LLM, no créditos de modelos)",
+   "after_es": "Plan Hobby gratuito: 50k unidades/mes, 2 usuarios, 30 días de acceso a datos, sin tarjeta de crédito (observabilidad/rastreo de LLM, no créditos de modelos)"
   },
   {
    "date": "2026-12-17",
@@ -606,7 +684,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "免费账号每天 5 GPU 分钟（未登录 2 分钟），共享 RTX Pro 6000 Blackwell 48 GB，首次使用后 24 小时重置；满 30 天且邮箱验证可托管 2 个 ZeroGPU Space；不计入月度估算",
-   "after_zh_tw": "免費賬號每天 5 GPU 分鐘（未登入 2 分鐘），共享 RTX Pro 6000 Blackwell 48 GB，首次使用後 24 小時重置；滿 30 天且郵箱驗證可託管 2 個 ZeroGPU Space；不計入月度估算"
+   "after_zh_tw": "免費賬號每天 5 GPU 分鐘（未登入 2 分鐘），共享 RTX Pro 6000 Blackwell 48 GB，首次使用後 24 小時重置；滿 30 天且郵箱驗證可託管 2 個 ZeroGPU Space；不計入月度估算",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: Las cuentas gratuitas obtienen 5 minutos de GPU al día (2 min sin autenticar) en NVIDIA RTX Pro 6000 Blackwell compartido (48 GB por defecto), que se reinician 24 horas después del primer uso; las cuentas con más de 30 días y correo verificado pueden alojar hasta 2 ZeroGPU Spaces. Pequeña cuota de demostración — computación gratuita, no se cuenta en la estimación de $/mes",
+   "after_es": "Las cuentas gratuitas obtienen 5 minutos de GPU al día (2 min sin autenticar) en NVIDIA RTX Pro 6000 Blackwell compartido (48 GB por defecto), que se reinician 24 horas después del primer uso; las cuentas con más de 30 días y correo verificado pueden alojar hasta 2 ZeroGPU Spaces. Pequeña cuota de demostración — computación gratuita, no se cuenta en la estimación de $/mes"
   },
   {
    "date": "2026-12-17",
@@ -621,7 +701,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "免费笔记本，GPU 配额受限未公布（通常 T4 16 GB），会话最长 12 小时视可用性；不计入月度估算",
-   "after_zh_tw": "免費筆記本，GPU 配額受限未公佈（通常 T4 16 GB），會話最長 12 小時視可用性；不計入月度估算"
+   "after_zh_tw": "免費筆記本，GPU 配額受限未公佈（通常 T4 16 GB），會話最長 12 小時視可用性；不計入月度估算",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: Cuadernos gratuitos con cuota de GPU muy restringida y no publicada (típicamente una NVIDIA T4 16 GB cuando esté disponible), sesiones de hasta 12 horas según disponibilidad y uso. Computación gratuita — no se cuenta en la estimación de $/mes",
+   "after_es": "Cuadernos gratuitos con cuota de GPU muy restringida y no publicada (típicamente una NVIDIA T4 16 GB cuando esté disponible), sesiones de hasta 12 horas según disponibilidad y uso. Computación gratuita — no se cuenta en la estimación de $/mes"
   },
   {
    "date": "2026-12-17",
@@ -636,7 +718,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "新账号 €50 免费额度，1 年有效（Solaria-3 异步转录约 294 小时）；免费/自助版默认开启模型训练，可退出",
-   "after_zh_tw": "新賬號 €50 免費額度，1 年有效（Solaria-3 非同步轉錄約 294 小時）；免費/自助版預設開啟模型訓練，可退出"
+   "after_zh_tw": "新賬號 €50 免費額度，1 年有效（Solaria-3 非同步轉錄約 294 小時）；免費/自助版預設開啟模型訓練，可退出",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: 50 € de créditos gratuitos para cuentas nuevas, válidos por 1 año (~294 horas de transcripción asíncrona en Solaria-3); los planes gratuitos/de autoservicio habilitan el entrenamiento de modelos por defecto (se puede desuscribir)",
+   "after_es": "50 € de créditos gratuitos para cuentas nuevas, válidos por 1 año (~294 horas de transcripción asíncrona en Solaria-3); los planes gratuitos/de autoservicio habilitan el entrenamiento de modelos por defecto (se puede desuscribir)"
   },
   {
    "date": "2026-12-17",
@@ -651,7 +735,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "每月 1,000 积分按月刷新（约 1,000 页抓取或 500 次搜索），2 并发；免费免绑卡；与学生计划分开",
-   "after_zh_tw": "每月 1,000 積分按月重新整理（約 1,000 頁抓取或 500 次搜尋），2 併發；免費免綁卡；與學生計劃分開"
+   "after_zh_tw": "每月 1,000 積分按月重新整理（約 1,000 頁抓取或 500 次搜尋），2 併發；免費免綁卡；與學生計劃分開",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: 1.000 créditos cada mes, renovados mensualmente (~1.000 páginas extraídas o 500 búsquedas), 2 solicitudes concurrentes; sin costo, sin tarjeta (página oficial de precios). Independiente del programa para estudiantes de Firecrawl más abajo",
+   "after_es": "1.000 créditos cada mes, renovados mensualmente (~1.000 páginas extraídas o 500 búsquedas), 2 solicitudes concurrentes; sin costo, sin tarjeta (página oficial de precios). Independiente del programa para estudiantes de Firecrawl más abajo"
   },
   {
    "date": "2026-12-17",
@@ -666,7 +752,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "免费 Hobby 版 $100 一次性额度；10 并发沙盒，会话最长 1 小时；部分账号需 $5 绑卡验证（转额度，不可退）",
-   "after_zh_tw": "免費 Hobby 版 $100 一次性額度；10 併發沙盒，會話最長 1 小時；部分賬號需 $5 綁卡驗證（轉額度，不可退）"
+   "after_zh_tw": "免費 Hobby 版 $100 一次性額度；10 併發沙盒，會話最長 1 小時；部分賬號需 $5 綁卡驗證（轉額度，不可退）",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: Crédito de uso único de $100 en el plan Hobby gratuito; 10 sandboxes concurrentes, sesiones de hasta 1 hora. A algunas cuentas se les pide una verificación de tarjeta única de $5 (convertida a crédito, no reembolsable)",
+   "after_es": "Crédito de uso único de $100 en el plan Hobby gratuito; 10 sandboxes concurrentes, sesiones de hasta 1 hora. A algunas cuentas se les pide una verificación de tarjeta única de $5 (convertida a crédito, no reembolsable)"
   },
   {
    "date": "2026-12-17",
@@ -681,7 +769,10 @@
    "before_zh": "13 家已标注",
    "before_zh_tw": "13 家已標註",
    "after_zh": "19 家已标注",
-   "after_zh_tw": "19 家已標註"
+   "after_zh_tw": "19 家已標註",
+   "summary_es": "Etiquetas de agente de programación añadidas para SiliconFlow, DeepInfra y Cohere (19 de 93 etiquetadas).",
+   "before_es": "13 proveedores etiquetados",
+   "after_es": "19 proveedores etiquetados"
   },
   {
    "date": "2026-12-17",
@@ -696,7 +787,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "每月 20,000 积分 TTS/STT（约 27 分钟 TTS）+ 每月 $1 语音智能体用量；免费额度非商业；与创业补助分开",
-   "after_zh_tw": "每月 20,000 積分 TTS/STT（約 27 分鐘 TTS）+ 每月 $1 語音智慧體用量；免費額度非商業；與創業補助分開"
+   "after_zh_tw": "每月 20,000 積分 TTS/STT（約 27 分鐘 TTS）+ 每月 $1 語音智慧體用量；免費額度非商業；與創業補助分開",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: 20.000 créditos/mes para TTS/STT (~27 min de TTS) más $1 de uso prepago de agente de voz/mes; el nivel gratuito no es comercial. Independiente de la subvención para startups de Cartesia más abajo",
+   "after_es": "20.000 créditos/mes para TTS/STT (~27 min de TTS) más $1 de uso prepago de agente de voz/mes; el nivel gratuito no es comercial. Independiente de la subvención para startups de Cartesia más abajo"
   },
   {
    "date": "2026-12-17",
@@ -711,7 +804,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "免费版每月 1 浏览器小时、3 并发会话（最长 15 分钟）、Search/Fetch 各 1,000 次/月、3 次智能体运行；免绑卡",
-   "after_zh_tw": "免費版每月 1 瀏覽器小時、3 併發會話（最長 15 分鐘）、Search/Fetch 各 1,000 次/月、3 次智慧體執行；免綁卡"
+   "after_zh_tw": "免費版每月 1 瀏覽器小時、3 併發會話（最長 15 分鐘）、Search/Fetch 各 1,000 次/月、3 次智慧體執行；免綁卡",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: Plan gratuito: 1 hora de navegador/mes, 3 sesiones concurrentes (máx. 15 min), 1.000 llamadas de Search/mes, 1.000 llamadas de Fetch/mes, 3 ejecuciones de agentes; no se necesita tarjeta de crédito (documentación oficial)",
+   "after_es": "Plan gratuito: 1 hora de navegador/mes, 3 sesiones concurrentes (máx. 15 min), 1.000 llamadas de Search/mes, 1.000 llamadas de Fetch/mes, 3 ejecuciones de agentes; no se necesita tarjeta de crédito (documentación oficial)"
   },
   {
    "date": "2026-12-17",
@@ -726,7 +821,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "一次性 ¥80 注册额度（约 1000 万 Baichuan2-Turbo token），3 个月有效；控制台确认到账",
-   "after_zh_tw": "一次性 ¥80 註冊額度（約 1000 萬 Baichuan2-Turbo token），3 個月有效；控制檯確認到賬"
+   "after_zh_tw": "一次性 ¥80 註冊額度（約 1000 萬 Baichuan2-Turbo token），3 個月有效；控制檯確認到賬",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: Crédito de registro único de 80 ¥ (≈10M de tokens de Baichuan2-Turbo), válido por 3 meses desde el registro; confirme la llegada en la consola",
+   "after_es": "Crédito de registro único de 80 ¥ (≈10M de tokens de Baichuan2-Turbo), válido por 3 meses desde el registro; confirme la llegada en la consola"
   },
   {
    "date": "2026-12-16",
@@ -741,7 +838,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "申请制额度（金额未公布，按收入/增长/AI 支出定），通用于 Grok/Grok Build/Grok Bot/API，6 个月过期；不要求风投，需企业邮箱",
-   "after_zh_tw": "申請制額度（金額未公佈，按收入/增長/AI 支出定），通用於 Grok/Grok Build/Grok Bot/API，6 個月過期；不要求風投，需企業郵箱"
+   "after_zh_tw": "申請制額度（金額未公佈，按收入/增長/AI 支出定），通用於 Grok/Grok Build/Grok Bot/API，6 個月過期；不要求風投，需企業郵箱",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: Subvención de crédito basada en solicitudes (monto no publicado, dimensionado según ingresos/tracción/gasto en IA) en un saldo único para Grok, Grok Build, Grok Bot y la Grok API, que expira 6 meses después de su emisión; no se requiere respaldo de capital de riesgo, se espera correo electrónico corporativo",
+   "after_es": "Subvención de crédito basada en solicitudes (monto no publicado, dimensionado según ingresos/tracción/gasto en IA) en un saldo único para Grok, Grok Build, Grok Bot y la Grok API, que expira 6 meses después de su emisión; no se requiere respaldo de capital de riesgo, se espera correo electrónico corporativo"
   },
   {
    "date": "2026-12-16",
@@ -756,7 +855,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "免费云端 marimo 笔记本（4 CPU、32 GB、会话最长 12 小时）；RTX Pro 6000 Blackwell 96 GB 仅精选学术用户逐个审批；不计入月度估算",
-   "after_zh_tw": "免費雲端 marimo 筆記本（4 CPU、32 GB、會話最長 12 小時）；RTX Pro 6000 Blackwell 96 GB 僅精選學術使用者逐個審批；不計入月度估算"
+   "after_zh_tw": "免費雲端 marimo 筆記本（4 CPU、32 GB、會話最長 12 小時）；RTX Pro 6000 Blackwell 96 GB 僅精選學術使用者逐個審批；不計入月度估算",
+   "summary_es": "Añadido tras la verificación en la página oficial del proveedor: Cuadernos marimo en la nube gratuitos (4 CPU, 32 GB de RAM, sesiones de hasta 12 horas); GPU RTX Pro 6000 Blackwell (96 GB de VRAM) solo para usuarios académicos seleccionados/verificados, otorgada caso por caso — lista de espera/revisión, no instantánea. Computación gratuita, no contabilizada en la estimación de $/mes",
+   "after_es": "Cuadernos marimo en la nube gratuitos (4 CPUs, 32 GB de RAM, sesiones de hasta 12 horas); GPU RTX Pro 6000 Blackwell (96 GB de VRAM) solo para usuarios académicos seleccionados y verificados, concedida caso por caso (lista de espera/revisión, no instantánea). Computación gratuita, no contabilizada en la estimación de $/mes"
   },
   {
    "date": "2026-12-16",
@@ -771,7 +872,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "每模型每天 20 次请求",
-   "after_zh_tw": "每模型每天 20 次請求"
+   "after_zh_tw": "每模型每天 20 次請求",
+   "summary_es": "Texto del límite de velocidad del nivel gratuito actualizado a 20 solicitudes/día/modelo según la documentación oficial.",
+   "after_es": "20 solicitudes/día/modelo"
   },
   {
    "date": "2026-12-16",
@@ -786,7 +889,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "每月 $50 语音用量（Prism、Mist v3、Coda v2、Rime STT），按月续发不结转，免绑卡",
-   "after_zh_tw": "每月 $50 語音用量（Prism、Mist v3、Coda v2、Rime STT），按月續發不結轉，免綁卡"
+   "after_zh_tw": "每月 $50 語音用量（Prism、Mist v3、Coda v2、Rime STT），按月續發不結轉，免綁卡",
+   "summary_es": "Agregado tras verificación en la página oficial del proveedor: $50 de uso de voz cada mes en todos los modelos Rime (Prism, Mist v3, Coda v2, Rime STT), se renueva mensualmente sin acumulación, sin tarjeta requerida",
+   "after_es": "$50 de uso de voz cada mes en todos los modelos Rime (Prism, Mist v3, Coda v2, Rime STT), se renueva mensualmente sin acumulación, sin tarjeta requerida"
   },
   {
    "date": "2026-12-16",
@@ -801,7 +906,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "$0 Starter 版每月 $30 免费算力（Functions/Sandboxes，不含 Model APIs）；需留存付款方式",
-   "after_zh_tw": "$0 Starter 版每月 $30 免費算力（Functions/Sandboxes，不含 Model APIs）；需留存付款方式"
+   "after_zh_tw": "$0 Starter 版每月 $30 免費算力（Functions/Sandboxes，不含 Model APIs）；需留存付款方式",
+   "summary_es": "Agregado tras verificación en la página oficial del proveedor: $30/mes de créditos de computación gratuitos en el plan Starter de $0 para Functions/Sandboxes (no para Model APIs, que se cobran desde el primer token); se requiere un método de pago registrado para usar Modal",
+   "after_es": "$30/mes de créditos de computación gratuitos en el plan Starter de $0 para Functions/Sandboxes (no para Model APIs, que se cobran desde el primer token); se requiere un método de pago registrado para usar Modal"
   },
   {
    "date": "2026-12-16",
@@ -816,7 +923,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "合作大学学生每月 1,000 Kiro 积分、一年免费，免绑卡，不结转",
-   "after_zh_tw": "合作大學學生每月 1,000 Kiro 積分、一年免費，免綁卡，不結轉"
+   "after_zh_tw": "合作大學學生每月 1,000 Kiro 積分、一年免費，免綁卡，不結轉",
+   "summary_es": "Agregado tras verificación en la página oficial del proveedor: 1.000 créditos Kiro por mes durante un año completo sin costo para estudiantes elegibles en universidades asociadas, sin tarjeta de crédito; los créditos no se acumulan",
+   "after_es": "1.000 créditos Kiro por mes durante un año completo sin costo para estudiantes elegibles en universidades asociadas, sin tarjeta de crédito; los créditos no se acumulan"
   },
   {
    "date": "2026-12-16",
@@ -831,7 +940,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "每月 100,000 次免费搜索/抓取请求（10 次/秒），免绑卡；无 key 在每 IP 限额内免费；官网标价 $400/月，估算保守封顶",
-   "after_zh_tw": "每月 100,000 次免費搜尋/抓取請求（10 次/秒），免綁卡；無 key 在每 IP 限額內免費；官網標價 $400/月，估算保守封頂"
+   "after_zh_tw": "每月 100,000 次免費搜尋/抓取請求（10 次/秒），免綁卡；無 key 在每 IP 限額內免費；官網標價 $400/月，估算保守封頂",
+   "summary_es": "Agregado tras verificación en la página oficial del proveedor: 100.000 solicitudes de búsqueda/obtención de API gratuitas por mes con una clave de API (10 req/s), sin tarjeta requerida; las llamadas sin clave también son gratuitas dentro de los límites por IP. Valor de lista oficial de $400/mes; estimación limitada de forma conservadora aquí",
+   "after_es": "100.000 solicitudes de búsqueda/obtención de API gratuitas por mes con una clave de API (10 req/s), sin tarjeta requerida; las llamadas sin clave también son gratuitas dentro de los límites por IP. Valor de lista oficial de $400/mes; estimación limitada de forma conservadora aquí"
   },
   {
    "date": "2026-12-16",
@@ -846,7 +957,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "免费 GPU 每周 30 小时（有时更高），每周重置；可能需手机号验证；不计入月度估算",
-   "after_zh_tw": "免費 GPU 每週 30 小時（有時更高），每週重置；可能需手機號驗證；不計入月度估算"
+   "after_zh_tw": "免費 GPU 每週 30 小時（有時更高），每週重置；可能需手機號驗證；不計入月度估算",
+   "summary_es": "Agregado tras verificación en la página oficial del proveedor: GPU gratuita en Kaggle Notebooks, cuota semanal de 30 horas (a veces mayor según la demanda), reinicio semanal; se puede requerir verificación telefónica. Computación gratuita, no contabilizada en la estimación de $/mes",
+   "after_es": "GPU gratuita en Kaggle Notebooks, cuota semanal de 30 horas (a veces mayor según la demanda), reinicio semanal; se puede requerir verificación telefónica. Computación gratuita, no contabilizada en la estimación de $/mes"
   },
   {
    "date": "2026-12-16",
@@ -861,7 +974,10 @@
    "before_zh": "AI Studio 免费额度",
    "before_zh_tw": "AI Studio 免費額度",
    "after_zh": "AI Studio 免费额度 + Gemini Agent 免费推出（美/加/澳/韩）",
-   "after_zh_tw": "AI Studio 免費額度 + Gemini Agent 免費推出（美/加/澳/韓）"
+   "after_zh_tw": "AI Studio 免費額度 + Gemini Agent 免費推出（美/加/澳/韓）",
+   "summary_es": "Despliegue gratuito de Gemini Agent anunciado para cuentas personales en EE. UU./CA/AU/KR (límites de uso compartidos).",
+   "before_es": "Nivel gratuito de AI Studio",
+   "after_es": "Nivel gratuito de AI Studio + despliegue gratuito de Gemini Agent (EE. UU./CA/AU/KR)"
   },
   {
    "date": "2026-12-16",
@@ -876,7 +992,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "美国大学生免费 12 个月 Google AI Pro（原价 $19.99/月），2026-12-31 前兑换；需付款方式，不取消自动续费",
-   "after_zh_tw": "美國大學生免費 12 個月 Google AI Pro（原價 $19.99/月），2026-12-31 前兌換；需付款方式，不取消自動續費"
+   "after_zh_tw": "美國大學生免費 12 個月 Google AI Pro（原價 $19.99/月），2026-12-31 前兌換；需付款方式，不取消自動續費",
+   "summary_es": "Agregado tras verificación en la página oficial del proveedor: Los estudiantes universitarios elegibles de EE. UU. obtienen 12 meses de Google AI Pro gratis (normalmente $19.99/mo), canjear antes del 31 de diciembre de 2026; se requiere método de pago al registrarse y se renueva automáticamente a menos que se cancele",
+   "after_es": "Los estudiantes universitarios elegibles de EE. UU. obtienen 12 meses de Google AI Pro gratis (normalmente $19.99/mo), canjear antes del 31 de diciembre de 2026; se requiere método de pago al registrarse y se renueva automáticamente a menos que se cancele"
   },
   {
    "date": "2026-12-16",
@@ -891,7 +1009,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "iPhone/Mac 免费广告支持编程智能体，每日额度 UTC 午夜重置（金额未公布）；无订阅免绑卡，有可选内购",
-   "after_zh_tw": "iPhone/Mac 免費廣告支援程式設計智慧體，每日額度 UTC 午夜重置（金額未公佈）；無訂閱免綁卡，有可選內購"
+   "after_zh_tw": "iPhone/Mac 免費廣告支援程式設計智慧體，每日額度 UTC 午夜重置（金額未公佈）；無訂閱免綁卡，有可選內購",
+   "summary_es": "Agregado tras verificación en la página oficial del proveedor: Agente de programación gratuito financiado por anuncios para iPhone y Mac con una asignación diaria de modelos que se reinicia a la medianoche UTC (cantidad no publicada); sin suscripción ni tarjeta de crédito, existen compras opcionales dentro de la aplicación",
+   "after_es": "Agregado tras verificación en la página oficial del proveedor: Agente de programación gratuito financiado por anuncios para iPhone y Mac con una asignación diaria de modelos que se reinicia a la medianoche UTC (cantidad no publicada); sin suscripción ni tarjeta de crédito, existen compras opcionales dentro de la aplicación"
   },
   {
    "date": "2026-12-16",
@@ -906,7 +1026,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "桌面免费广告支持编程智能体：前沿模型每天最高 250 Theos（因国家而异）+ 11 个不限量模型；免绑卡无需 key",
-   "after_zh_tw": "桌面免費廣告支援程式設計智慧體：前沿模型每天最高 250 Theos（因國家而異）+ 11 個不限量模型；免綁卡無需 key"
+   "after_zh_tw": "桌面免費廣告支援程式設計智慧體：前沿模型每天最高 250 Theos（因國家而異）+ 11 個不限量模型；免綁卡無需 key",
+   "summary_es": "Agregado tras verificación con la página oficial del proveedor: Agente de programación gratuito financiado con anuncios (escritorio): hasta 250 Theos/día para modelos de vanguardia (la cantidad exacta varía según el país) más 11 modelos sin límite de uso; no se necesita tarjeta ni clave de API",
+   "after_es": "Agente de programación gratuito financiado con anuncios (escritorio): hasta 250 Theos/día para modelos de vanguardia (la cantidad exacta varía según el país) más 11 modelos sin límite de uso; no se necesita tarjeta ni clave de API"
   },
   {
    "date": "2026-12-16",
@@ -921,7 +1043,10 @@
    "before_zh": "10 家已标注",
    "before_zh_tw": "10 家已標註",
    "after_zh": "13 家已标注",
-   "after_zh_tw": "13 家已標註"
+   "after_zh_tw": "13 家已標註",
+   "summary_es": "Se agregaron etiquetas de agente de programación para Fireworks AI, SambaNova y AMD Token Factory (13 etiquetados).",
+   "before_es": "10 proveedores etiquetados",
+   "after_es": "13 proveedores etiquetados"
   },
   {
    "date": "2026-12-16",
@@ -936,7 +1061,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "美加已验证大学生 $100 ChatGPT 额度（2,500 积分）用于 Codex，12 个月过期；非 API 额度",
-   "after_zh_tw": "美加已驗證大學生 $100 ChatGPT 額度（2,500 積分）用於 Codex，12 個月過期；非 API 額度"
+   "after_zh_tw": "美加已驗證大學生 $100 ChatGPT 額度（2,500 積分）用於 Codex，12 個月過期；非 API 額度",
+   "summary_es": "Agregado tras verificación con la página oficial del proveedor: $100 en créditos de ChatGPT (2,500 créditos) para Codex destinados a estudiantes universitarios verificados en EE. UU. y Canadá, con vigencia de 12 meses tras su concesión; no son créditos de API",
+   "after_es": "$100 en créditos de ChatGPT (2,500 créditos) para Codex destinados a estudiantes universitarios verificados en EE. UU. y Canadá, con vigencia de 12 meses tras su concesión; no son créditos de API"
   },
   {
    "date": "2026-12-16",
@@ -951,7 +1078,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "新用户每模型免费配额（通常 100 万 token，不可转让），90 天有效，仅北京，实名后；开启耗尽即停防收费",
-   "after_zh_tw": "新使用者每模型免費配額（通常 100 萬 token，不可轉讓），90 天有效，僅北京，實名後；開啟耗盡即停防收費"
+   "after_zh_tw": "新使用者每模型免費配額（通常 100 萬 token，不可轉讓），90 天有效，僅北京，實名後；開啟耗盡即停防收費",
+   "summary_es": "Agregado tras verificación con la página oficial del proveedor: Los nuevos usuarios obtienen cuotas gratuitas por modelo (por lo general, 1M de tokens por modelo, intransferibles) válidas por 90 días, solo en la región de Pekín, tras la verificación de identidad real; active \"detener cuando se agote la cuota gratuita\" para evitar cargos por consumo",
+   "after_es": "Los nuevos usuarios obtienen cuotas gratuitas por modelo (por lo general, 1M de tokens por modelo, intransferibles) válidas por 90 días, solo en la región de Pekín, tras la verificación de identidad real; active \"detener cuando se agote la cuota gratuita\" para evitar cargos por consumo"
   },
   {
    "date": "2026-12-16",
@@ -966,7 +1095,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "AMD 中国站免费共享模型 API，每日积分北京时间 00:00 重置；兼容 OpenAI/Anthropic 接口",
-   "after_zh_tw": "AMD 中國站免費共享模型 API，每日積分北京時間 00:00 重置；相容 OpenAI/Anthropic 介面"
+   "after_zh_tw": "AMD 中國站免費共享模型 API，每日積分北京時間 00:00 重置；相容 OpenAI/Anthropic 介面",
+   "summary_es": "Agregado tras verificación con la página oficial del proveedor: API gratuita de modelos compartidos en el sitio de AMD en China con una asignación de puntos diarios específica para la cuenta que se reinicia a las 00:00 hora de Pekín; compatible con OpenAI y Anthropic",
+   "after_es": "API gratuita de modelos compartidos en el sitio de AMD en China con una asignación de puntos diarios específica para la cuenta que se reinicia a las 00:00 hora de Pekín; compatible con OpenAI y Anthropic"
   },
   {
    "date": "2026-12-16",
@@ -981,7 +1112,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "新账号 $10 一次性试用额度，免绑卡；有效期官网冲突（7 天 vs 三个月），按 7 天规划",
-   "after_zh_tw": "新賬號 $10 一次性試用額度，免綁卡；有效期官網衝突（7 天 vs 三個月），按 7 天規劃"
+   "after_zh_tw": "新賬號 $10 一次性試用額度，免綁卡；有效期官網衝突（7 天 vs 三個月），按 7 天規劃",
+   "summary_es": "Agregado tras verificación con la página oficial del proveedor: $10 de crédito de prueba único para cuentas nuevas, sin necesidad de tarjeta; conflicto de vencimiento entre las páginas oficiales (la página de precios indica 7 días frente a la documentación que indica tres meses); planifique contar con 7 días",
+   "after_es": "$10 de crédito de prueba único para cuentas nuevas, sin necesidad de tarjeta; conflicto de vencimiento entre las páginas oficiales (la página de precios indica 7 días frente a la documentación que indica tres meses); planifique contar con 7 días"
   },
   {
    "date": "2026-12-15",
@@ -996,7 +1129,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "首次付款前每 30 天 $5 免费额度；免费额度模型子集限速，可能需付款方式验证",
-   "after_zh_tw": "首次付款前每 30 天 $5 免費額度；免費額度模型子集限速，可能需付款方式驗證"
+   "after_zh_tw": "首次付款前每 30 天 $5 免費額度；免費額度模型子集限速，可能需付款方式驗證",
+   "summary_es": "Agregado tras verificación con la página oficial del proveedor: $5 en créditos gratuitos cada 30 días hasta el primer pago; subconjunto de modelos del nivel gratuito, con limitación de tasa (es posible que se requiera un método de pago para la verificación)",
+   "after_es": "$5 en créditos gratuitos cada 30 días hasta el primer pago; subconjunto de modelos del nivel gratuito, con limitación de tasa (es posible que se requiera un método de pago para la verificación)"
   },
   {
    "date": "2026-12-15",
@@ -1011,7 +1146,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "OpenCode 内免费模型，无需账号；限时轮换，每日限额未公布，仅 OpenCode 内可用",
-   "after_zh_tw": "OpenCode 內免費模型，無需賬號；限時輪換，每日限額未公佈，僅 OpenCode 內可用"
+   "after_zh_tw": "OpenCode 內免費模型，無需賬號；限時輪換，每日限額未公佈，僅 OpenCode 內可用",
+   "summary_es": "Agregado tras verificación con la página oficial del proveedor: Modelos gratuitos dentro del agente de programación OpenCode, sin necesidad de cuenta; lista rotativa por tiempo limitado, límite diario no publicado; los modelos gratuitos solo funcionan dentro de OpenCode",
+   "after_es": "Modelos gratuitos dentro del agente de programación OpenCode, sin necesidad de cuenta; lista rotativa por tiempo limitado, límite diario no publicado; los modelos gratuitos solo funcionan dentro de OpenCode"
   },
   {
    "date": "2026-12-15",
@@ -1026,7 +1163,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "入选研究团队最高 $20,000 Kimi API 额度（约 70 亿 token）；首期 2026-12-08 关闭，更多期次将开，申请审核制",
-   "after_zh_tw": "入選研究團隊最高 $20,000 Kimi API 額度（約 70 億 token）；首期 2026-12-08 關閉，更多期次將開，申請稽核制"
+   "after_zh_tw": "入選研究團隊最高 $20,000 Kimi API 額度（約 70 億 token）；首期 2026-12-08 關閉，更多期次將開，申請稽核制",
+   "summary_es": "Agregado tras verificación con la página oficial del proveedor: Hasta $20,000 en créditos de API de Kimi (~7B de tokens) para equipos de investigación seleccionados; el primer grupo cerró el 2026-12-08, próximamente se abrirán más grupos; sujeto a postulación y revisión",
+   "after_es": "Hasta $20,000 en créditos de API de Kimi (~7B de tokens) para equipos de investigación seleccionados; el primer grupo cerró el 2026-12-08, próximamente se abrirán más grupos; sujeto a postulación y revisión"
   },
   {
    "date": "2026-12-15",
@@ -1041,7 +1180,10 @@
    "before_zh": "无编程智能体标签",
    "before_zh_tw": "無程式設計智慧體標籤",
    "after_zh": "10 家已标注",
-   "after_zh_tw": "10 家已標註"
+   "after_zh_tw": "10 家已標註",
+   "summary_es": "Se agregaron etiquetas de compatibilidad con agentes de programación y Claude Code para 10 proveedores (OpenRouter, Groq, Cloudflare Workers AI, Google Gemini, Mistral, Zhipu GLM, Kilo AI Gateway, Cerebras, NVIDIA NIM, OpenCode Free Models), basadas en la documentación oficial.",
+   "before_es": "Sin etiquetas de agente de programación",
+   "after_es": "10 proveedores etiquetados"
   },
   {
    "date": "2026-12-14",
@@ -1056,7 +1198,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "免费版免费模型每天 200 次请求，免绑卡",
-   "after_zh_tw": "免費版免費模型每天 200 次請求，免綁卡"
+   "after_zh_tw": "免費版免費模型每天 200 次請求，免綁卡",
+   "summary_es": "Agregado tras la verificación en la página oficial del proveedor: Plan gratuito: 200 solicitudes/día en modelos gratuitos, sin tarjeta de crédito requerida",
+   "after_es": "Plan gratuito: 200 solicitudes/día en modelos gratuitos, sin tarjeta de crédito requerida"
   },
   {
    "date": "2026-12-14",
@@ -1071,7 +1215,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "匿名每 IP 每模型每分钟 2 次，无需账号/key；认证 key 需付款方式按 token 收费",
-   "after_zh_tw": "匿名每 IP 每模型每分鐘 2 次，無需賬號/key；認證 key 需付款方式按 token 收費"
+   "after_zh_tw": "匿名每 IP 每模型每分鐘 2 次，無需賬號/key；認證 key 需付款方式按 token 收費",
+   "summary_es": "Agregado tras la verificación en la página oficial del proveedor: Acceso anónimo: 2 solicitudes/minuto por IP por modelo, sin cuenta/clave; las claves autenticadas requieren un método de pago y se cobran por token",
+   "after_es": "Acceso anónimo: 2 solicitudes/minuto por IP por modelo, sin cuenta/clave; las claves autenticadas requieren un método de pago y se cobran por token"
   },
   {
    "date": "2026-12-14",
@@ -1086,7 +1232,9 @@
    "before_zh": null,
    "before_zh_tw": null,
    "after_zh": "免费社区图像/文本生成，允许匿名，队列优先级靠 kudos（不可买）",
-   "after_zh_tw": "免費社群影象/文字生成，允許匿名，佇列優先順序靠 kudos（不可買）"
+   "after_zh_tw": "免費社群影象/文字生成，允許匿名，佇列優先順序靠 kudos（不可買）",
+   "summary_es": "Agregado tras la verificación en la página oficial del proveedor: Generación gratuita de imágenes/texto gestionada por la comunidad; uso anónimo permitido, prioridad en cola mediante kudos (no se pueden comprar)",
+   "after_es": "Generación gratuita de imágenes/texto gestionada por la comunidad; uso anónimo permitido, prioridad en cola mediante kudos (no se pueden comprar)"
   },
   {
    "date": "2026-12-13",
@@ -1101,7 +1249,10 @@
    "before_zh": "免费试用",
    "before_zh_tw": "免費試用",
    "after_zh": "无免费试用；首次购买最低 $15",
-   "after_zh_tw": "無免費試用；首次購買最低 $15"
+   "after_zh_tw": "無免費試用；首次購買最低 $15",
+   "summary_es": "Sin prueba gratuita; compra de crédito inicial mínima de $15.",
+   "before_es": "Prueba gratuita",
+   "after_es": "Sin prueba gratuita; compra de crédito inicial mínima de $15"
   },
   {
    "date": "2026-12-13",
@@ -1116,7 +1267,10 @@
    "before_zh": "已公布免费 token 计划",
    "before_zh_tw": "已公佈免費 token 計劃",
    "after_zh": "免费计划已不再公布；限额页已移除",
-   "after_zh_tw": "免費計劃已不再公佈；限額頁已移除"
+   "after_zh_tw": "免費計劃已不再公佈；限額頁已移除",
+   "summary_es": "El plan de tokens gratuitos ya no se publica y no se puede verificar desde el 2026-12-13; movido al cementerio.",
+   "before_es": "Plan de tokens gratuitos publicado",
+   "after_es": "El plan gratuito ya no se publica; página de límites eliminada"
   },
   {
    "date": "2026-12-13",
@@ -1131,7 +1285,10 @@
    "before_zh": "新账号免费额度",
    "before_zh_tw": "新賬號免費額度",
    "after_zh": "2026-11-26 后新账号 0 免费额度",
-   "after_zh_tw": "2026-11-26 後新賬號 0 免費額度"
+   "after_zh_tw": "2026-11-26 後新賬號 0 免費額度",
+   "summary_es": "Las cuentas nuevas después del 2026-11-26 reciben 0 créditos gratuitos; las cuentas heredadas conservan los créditos semanales.",
+   "before_es": "Créditos gratuitos para cuentas nuevas",
+   "after_es": "0 créditos gratuitos para cuentas creadas después del 2026-11-26"
   },
   {
    "date": "2026-12-13",
@@ -1146,7 +1303,10 @@
    "before_zh": "免费推理层",
    "before_zh_tw": "免費推理層",
    "after_zh": "无免费额度；必须购买额度",
-   "after_zh_tw": "無免費額度；必須購買額度"
+   "after_zh_tw": "無免費額度；必須購買額度",
+   "summary_es": "Sin nivel de Proveedores de Inferencia gratuito: los usuarios gratuitos deben comprar créditos.",
+   "before_es": "Nivel de inferencia gratuito",
+   "after_es": "Sin nivel gratuito; se deben comprar créditos"
   },
   {
    "date": "2026-12-13",
@@ -1161,7 +1321,10 @@
    "before_zh": "Playground、目录与推理 API 可用",
    "before_zh_tw": "Playground、目錄與推理 API 可用",
    "after_zh": "2026-07-30 退役；所有客户不可用",
-   "after_zh_tw": "2026-07-30 退役；所有客戶不可用"
+   "after_zh_tw": "2026-07-30 退役；所有客戶不可用",
+   "summary_es": "GitHub Models retirado el 30-07-2026; fin verificado y trasladado al cementerio.",
+   "before_es": "Playground, catálogo y API de inferencia disponibles",
+   "after_es": "Retirado el 30-07-2026; no disponible para ningún cliente"
   },
   {
    "date": "2026-12-13",
@@ -1176,7 +1339,210 @@
    "before_zh": "永久免费额度",
    "before_zh_tw": "永久免費額度",
    "after_zh": "$5 绑卡试用额度",
-   "after_zh_tw": "$5 綁卡試用額度"
+   "after_zh_tw": "$5 綁卡試用額度",
+   "summary_es": "Nivel gratuito permanente reemplazado por una prueba de $5 que requiere tarjeta; el antiguo nivel gratuito finalizó.",
+   "before_es": "Nivel gratuito permanente",
+   "after_es": "Crédito de prueba de $5 que requiere tarjeta"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "added",
+   "vendor": "Articul8 Bivia",
+   "summary_en": "1 billion free tokens one-time, no subscription and no credit card; structured decision model API (not a general chat LLM), no expiry published",
+   "summary_zh": "一次性 10 亿免费 tokens，免订阅免绑卡；结构化决策模型 API（非通用聊天 LLM），有效期未公布",
+   "summary_zh_tw": "一次性 10 億免費 tokens，免訂閱免綁卡；結構化決策模型 API（非通用聊天 LLM），有效期未公布",
+   "summary_es": "1.000 millones de tokens gratuitos por única vez, sin suscripción ni tarjeta; API de modelo de decisión estructurada (no es un LLM de chat general), caducidad no publicada",
+   "source_url": "https://articul8.ai/bivia/"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "added",
+   "vendor": "Regolo.ai",
+   "summary_en": "30-day free trial with all Core Models, 1M tokens/day (model multipliers apply, frontier models use more); no credit card, no commitment",
+   "summary_zh": "30 天免费试用，Core Models 全部可用，1M tokens/天（按模型倍率扣减，前沿模型消耗更多）；免绑卡无承诺",
+   "summary_zh_tw": "30 天免費試用，Core Models 全部可用，1M tokens/天（按模型倍率扣減，前沿模型消耗更多）；免綁卡無承諾",
+   "summary_es": "Prueba gratuita de 30 días con todos los Core Models, 1M tokens/día (aplican multiplicadores por modelo); sin tarjeta ni compromiso",
+   "source_url": "https://regolo.ai/pricing/"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "added",
+   "vendor": "CLōD",
+   "summary_en": "Free text models: 50 requests + 200K tokens/day (8K input / 2K output per request), 3 free videos/day, 5 free images/day; no payment or card required",
+   "summary_zh": "免费文本模型 50 次请求 + 200K tokens/天（单请求 8K 输入/2K 输出上限），免费视频 3 个/天、图片 5 张/天；免支付免绑卡",
+   "summary_zh_tw": "免費文字模型 50 次請求 + 200K tokens/天（單請求 8K 輸入/2K 輸出上限），免費影片 3 個/天、圖片 5 張/天；免支付免綁卡",
+   "summary_es": "Modelos de texto gratuitos: 50 solicitudes + 200K tokens/día (8K entrada / 2K salida por solicitud), 3 vídeos y 5 imágenes gratis al día; sin pago ni tarjeta",
+   "source_url": "https://clod.io/pricing"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "added",
+   "vendor": "Hanzo AI",
+   "summary_en": "$5 free trial credits for new accounts, no card required; expiry not published",
+   "summary_zh": "新账号 $5 免费试用额度，免绑卡；有效期未公布",
+   "summary_zh_tw": "新帳號 $5 免費試用額度，免綁卡；有效期未公布",
+   "summary_es": "Créditos de prueba gratuitos de $5 para cuentas nuevas, sin tarjeta; caducidad no publicada",
+   "source_url": "https://docs.hanzo.ai/docs/startups"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "added",
+   "vendor": "Sarvam AI",
+   "summary_en": "₹100 free credits on signup for all APIs (TTS/STT/LLM/documents); credits do not expire; card requirement not stated on official page",
+   "summary_zh": "注册送 ₹100 额度，可用于全部 API（TTS/STT/LLM/文档）；额度不过期；官网未明示绑卡要求，故不计免绑卡",
+   "summary_zh_tw": "註冊送 ₹100 額度，可用於全部 API（TTS/STT/LLM/文件）；額度不過期；官網未明示綁卡要求，故不計免綁卡",
+   "summary_es": "₹100 en créditos gratuitos al registrarse para todas las API (TTS/STT/LLM/documentos); no caducan; requisito de tarjeta no indicado, no se cuenta como sin tarjeta",
+   "source_url": "https://www.sarvam.ai/api-pricing"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "added",
+   "vendor": "Krea",
+   "summary_en": "Free plan: 100 compute units/day, refills daily, no credit card; no commercial license, not all image/video models included",
+   "summary_zh": "免费计划 100 计算单位/天，每日刷新，免绑卡；无商业授权，不含全部图像/视频模型",
+   "summary_zh_tw": "免費計劃 100 計算單位/天，每日刷新，免綁卡；無商業授權，不含全部圖像/影片模型",
+   "summary_es": "Plan gratuito: 100 unidades de cómputo/día, se recarga a diario, sin tarjeta; sin licencia comercial, no incluye todos los modelos de imagen/vídeo",
+   "source_url": "https://www.krea.ai/pricing"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "added",
+   "vendor": "Inworld AI",
+   "summary_en": "On-Demand $0 plan: up to 70 minutes of TTS included, free accounts limited to 5 custom voices; card requirement not stated on official page",
+   "summary_zh": "On-Demand $0 计划含最高 70 分钟 TTS，免费账户限 5 个自定义声音；官网未明示绑卡，故不计免绑卡",
+   "summary_zh_tw": "On-Demand $0 計劃含最高 70 分鐘 TTS，免費帳戶限 5 個自訂聲音；官網未明示綁卡，故不計免綁卡",
+   "summary_es": "Plan On-Demand de $0: hasta 70 minutos de TTS incluidos, cuentas gratuitas limitadas a 5 voces personalizadas; tarjeta no indicada, no se cuenta como sin tarjeta",
+   "source_url": "https://inworld.ai/pricing"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "added",
+   "vendor": "Serper",
+   "summary_en": "2,500 free Google Search API queries on signup, no credit card; one-time allowance, paid packs from $50/50K queries",
+   "summary_zh": "注册送 2,500 次 Google Search API 查询，免绑卡；一次性额度，付费包 $50/5万次起",
+   "summary_zh_tw": "註冊送 2,500 次 Google Search API 查詢，免綁卡；一次性額度，付費包 $50/5萬次起",
+   "summary_es": "2.500 consultas gratuitas de Google Search API al registrarse, sin tarjeta; asignación única, paquetes desde $50/50K consultas",
+   "source_url": "https://serper.dev"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "added",
+   "vendor": "Mixedbread",
+   "summary_en": "Starter plan: $5 one-time credits, no card required; 3 users, 3 stores, 100 queries/min",
+   "summary_zh": "Starter 计划 $5 一次性额度，免绑卡；3 用户、3 stores、100 次查询/分钟",
+   "summary_zh_tw": "Starter 計劃 $5 一次性額度，免綁卡；3 使用者、3 stores、100 次查詢/分鐘",
+   "summary_es": "Plan Starter: $5 en créditos únicos, sin tarjeta; 3 usuarios, 3 stores, 100 consultas/min",
+   "source_url": "https://www.mixedbread.com/pricing"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "added",
+   "vendor": "Civo Sign-up Credit",
+   "summary_en": "$250 credit for new customers; add a card within 21 days of signup to activate (official docs), valid until end of following month; usable on all Civo services incl. GPU",
+   "summary_zh": "新客 $250 额度；注册后 21 天内绑卡激活（官方文档口径），有效至次月月底；可用于含 GPU 在内的全部 Civo 服务",
+   "summary_zh_tw": "新客 $250 額度；註冊後 21 天內綁卡啟動（官方文件口徑），有效至次月月底；可用於含 GPU 在內的全部 Civo 服務",
+   "summary_es": "Crédito de $250 para clientes nuevos; añade una tarjeta en 21 días para activarlo (docs oficiales), válido hasta fin del mes siguiente; usable en todos los servicios de Civo, incluida GPU",
+   "source_url": "https://www.civo.com/docs/faq"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "added",
+   "vendor": "MoArk (Gitee AI)",
+   "summary_en": "100 free model calls/day per account across selected open models (DeepSeek/Qwen/GLM etc.), resets daily; OpenAI-compatible API; card/real-name requirements not stated on official page",
+   "summary_zh": "每账号每日 100 次免费模型调用（精选开源模型，含 DeepSeek/Qwen/GLM 等），每日重置；OpenAI 兼容 API；官网未明示绑卡/实名要求",
+   "summary_zh_tw": "每帳號每日 100 次免費模型呼叫（精選開源模型，含 DeepSeek/Qwen/GLM 等），每日重置；OpenAI 相容 API；官網未明示綁卡/實名要求",
+   "summary_es": "100 llamadas gratuitas al día por cuenta en modelos abiertos seleccionados (DeepSeek/Qwen/GLM, etc.), se reinicia a diario; API compatible con OpenAI; tarjeta/identidad no indicadas",
+   "source_url": "https://moark.ai/docs/getting-started"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "added",
+   "vendor": "Ant Ling (Ant Group)",
+   "summary_en": "¥10 token voucher issued on the 1st each month (valid that month only) + ¥20 voucher for new users; Alipay binding and real-name verification required, QPS cap 2",
+   "summary_zh": "每月 1 日发 ¥10 Token 抵扣券（仅当月有效）+ 新用户 ¥20 券；需绑定支付宝并实名认证，QPS 上限 2",
+   "summary_zh_tw": "每月 1 日發 ¥10 Token 抵扣券（僅當月有效）+ 新使用者 ¥20 券；需綁定支付寶並實名認證，QPS 上限 2",
+   "summary_es": "Vale de ¥10 en tokens el día 1 de cada mes (solo ese mes) + vale de ¥20 para nuevos usuarios; requiere Alipay e identidad verificada, límite QPS 2",
+   "source_url": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "added",
+   "vendor": "Modal for Academics",
+   "summary_en": "Up to $20,000 compute credits for graduate students, postdocs and professors targeting select conferences (undergraduates excluded); payment method required, expires when conference decisions are out",
+   "summary_zh": "最高 $20,000 算力额度，面向投稿指定会议的研究生/博后/教授（本科生不含）；需绑支付方式，会议结果公布后过期",
+   "summary_zh_tw": "最高 $20,000 算力額度，面向投稿指定會議的研究生/博後/教授（大學生不含）；需綁支付方式，會議結果公布後過期",
+   "summary_es": "Hasta $20.000 en créditos de cómputo para estudiantes de posgrado, postdocs y profesores que envían a conferencias selectas (sin grado); requiere método de pago",
+   "source_url": "https://modal.com/academics"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "added",
+   "vendor": "Zed Student Plan",
+   "summary_en": "Free for 1 year for enrolled university students worldwide, incl. $10/month AI token credits and unlimited edit predictions",
+   "summary_zh": "全球在读大学生免费 1 年，含 $10/月 AI token 额度与无限 edit predictions",
+   "summary_zh_tw": "全球在學大學生免費 1 年，含 $10/月 AI token 額度與無限 edit predictions",
+   "summary_es": "Gratis 1 año para estudiantes universitarios en todo el mundo, con $10/mes en créditos de tokens de IA y predicciones de edición ilimitadas",
+   "source_url": "https://zed.dev/pricing"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "added",
+   "vendor": "BytePlus V-Start",
+   "summary_en": "Up to $100,000 cloud vouchers + $6.5K voice AI model credits + 10B+ LLM tokens for startups up to Series D; application-based",
+   "summary_zh": "最高 $100,000 云代金券 + $6.5K 语音 AI 模型额度 + 100 亿+ LLM tokens，面向 D 轮及以前创业公司；需申请审核",
+   "summary_zh_tw": "最高 $100,000 雲代金券 + $6.5K 語音 AI 模型額度 + 100 億+ LLM tokens，面向 D 輪及以前創業公司；需申請審核",
+   "summary_es": "Hasta $100.000 en vales cloud + $6.5K en créditos de IA de voz + 10.000M+ tokens LLM para startups hasta Serie D; con solicitud",
+   "source_url": "https://www.byteplus.com/en/contact-us/vstart"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "added",
+   "vendor": "E2B for Startups",
+   "summary_en": "$20,000 credits + 12 months Pro for startups <3 years old and <$5M raised, first-time E2B users; expires 12 months after acceptance",
+   "summary_zh": "$20,000 额度 + 12 个月 Pro，面向成立 <3 年、融资 <$5M、首次使用 E2B 的创业公司；接受后 12 个月过期",
+   "summary_zh_tw": "$20,000 額度 + 12 個月 Pro，面向成立 <3 年、融資 <$5M、首次使用 E2B 的創業公司；接受後 12 個月過期",
+   "summary_es": "$20.000 en créditos + 12 meses Pro para startups de <3 años y <$5M recaudados, nuevos en E2B; caduca 12 meses tras la aceptación",
+   "source_url": "https://e2b.dev/startups"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "added",
+   "vendor": "MongoDB for Startups",
+   "summary_en": "Up to $15,000 Atlas credits + Voyage AI tokens via Atlas API, for startups ≤7 years old, up to Series B; promo code must be activated within 30 days",
+   "summary_zh": "最高 $15,000 Atlas 额度 + 经 Atlas API 的 Voyage AI tokens，面向成立 ≤7 年、Series B 及以前创业公司；兑换码须 30 天内激活",
+   "summary_zh_tw": "最高 $15,000 Atlas 額度 + 經 Atlas API 的 Voyage AI tokens，面向成立 ≤7 年、Series B 及以前創業公司；兌換碼須 30 天內啟動",
+   "summary_es": "Hasta $15.000 en créditos Atlas + tokens Voyage AI vía Atlas API, para startups de ≤7 años hasta Serie B; el código debe activarse en 30 días",
+   "source_url": "https://www.mongodb.com/solutions/startups"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "added",
+   "vendor": "Sail for Startups",
+   "summary_en": "Up to $10,000 credits for open-model inference and Sailboxes sandboxes, bootstrapped or funded startups; reviewed individually, full amount not guaranteed",
+   "summary_zh": "最高 $10,000 额度，用于开源模型推理与 Sailboxes 沙箱，自筹或已融资创业公司均可申请；逐个审核，不保证满额",
+   "summary_zh_tw": "最高 $10,000 額度，用於開源模型推理與 Sailboxes 沙箱，自籌或已融資創業公司均可申請；逐個審核，不保證滿額",
+   "summary_es": "Hasta $10.000 en créditos para inferencia de modelos abiertos y sandboxes Sailboxes, startups bootstrapped o financiadas; revisión individual",
+   "source_url": "https://www.sailresearch.com/startups"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "changed",
+   "vendor": "Vercel AI Gateway",
+   "summary_en": "Coding-agent compatibility verified and tagged: OpenAI-compatible + Anthropic-compatible endpoints. $5 free credits every 30 days until first payment; free-tier model subset, rate-limited — light coding only",
+   "summary_zh": "编码 agent 兼容性已核实并标注：OpenAI-compatible + Anthropic-compatible endpoints。$5 free credits every 30 days until first payment; free-tier model subset, rate-limited — light coding only",
+   "summary_zh_tw": "編碼 agent 相容性已核實並標註：OpenAI-compatible + Anthropic-compatible endpoints。$5 free credits every 30 days until first payment; free-tier model subset, rate-limited — light coding only",
+   "summary_es": "Compatibilidad con agentes de código verificada y etiquetada: OpenAI-compatible + Anthropic-compatible endpoints. $5 free credits every 30 days until first payment; free-tier model subset, rate-limited — light coding only",
+   "source_url": "https://vercel.com/academy/ai-gateway/existing-ai-stack"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "changed",
+   "vendor": "Moonshot Kimi API",
+   "summary_en": "Coding-agent compatibility verified and tagged: Anthropic-compatible (Claude Code direct) + OpenAI-compatible. Official Claude Code guide uses a Kimi Platform API key; whether the ¥15 registration voucher covers that endpoint is not verified — treat as paid-balance route until confirmed",
+   "summary_zh": "编码 agent 兼容性已核实并标注：Anthropic-compatible (Claude Code direct) + OpenAI-compatible。Official Claude Code guide uses a Kimi Platform API key; whether the ¥15 registration voucher covers that endpoint is not verified — treat as paid-balance route until confirmed",
+   "summary_zh_tw": "編碼 agent 相容性已核實並標註：Anthropic-compatible (Claude Code direct) + OpenAI-compatible。Official Claude Code guide uses a Kimi Platform API key; whether the ¥15 registration voucher covers that endpoint is not verified — treat as paid-balance route until confirmed",
+   "summary_es": "Compatibilidad con agentes de código verificada y etiquetada: Anthropic-compatible (Claude Code direct) + OpenAI-compatible. Official Claude Code guide uses a Kimi Platform API key; whether the ¥15 registration voucher covers that endpoint is not verified — treat as paid-balance route until confirmed",
+   "source_url": "https://platform.kimi.ai/docs/guide/claude-code-kimi"
   }
  ]
 }
