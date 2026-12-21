@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "note": "Provider change timeline. Daily ops appends verified added/changed/expired entries here (date, type, vendor, summary_en, summary_zh, summary_zh_tw, before/after + before_zh/after_zh + before_zh_tw/after_zh_tw, source_url). Chinese fields must be full translations, never English body with a Chinese prefix. Only facts verified against official vendor pages; before/after omitted when unknown.",
  "changes": [
   {
@@ -1543,6 +1543,206 @@
    "summary_zh_tw": "編碼 agent 相容性已核實並標註：Anthropic-compatible (Claude Code direct) + OpenAI-compatible。Official Claude Code guide uses a Kimi Platform API key; whether the ¥15 registration voucher covers that endpoint is not verified — treat as paid-balance route until confirmed",
    "summary_es": "Compatibilidad con agentes de código verificada y etiquetada: Anthropic-compatible (Claude Code direct) + OpenAI-compatible. Official Claude Code guide uses a Kimi Platform API key; whether the ¥15 registration voucher covers that endpoint is not verified — treat as paid-balance route until confirmed",
    "source_url": "https://platform.kimi.ai/docs/guide/claude-code-kimi"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "added",
+   "vendor": "Deepgram for Startups",
+   "summary_en": "Direct applicants start at $1,000 in Startup Program credits, upgrade tiers up to $100,000; each grant expires 12 months from issue. Early-stage voice-AI startups in production or launching within 6 months; agencies excluded. Card requirement not stated on official page",
+   "summary_zh": "直申起步 $1,000 创业计划额度，可升级至最高 $100,000；每笔额度发放后 12 个月到期。面向已上线或 6 个月内上线的早期语音 AI 创业公司，代理商除外。官网未说明绑卡要求",
+   "summary_zh_tw": "直申起步 $1,000 創業計劃額度，可升級至最高 $100,000；每筆額度發放後 12 個月到期。面向已上線或 6 個月內上線的早期語音 AI 創業公司，代理商除外。官網未說明綁卡要求",
+   "summary_es": "Los solicitantes directos empiezan con $1.000 en créditos del programa para startups, con niveles de hasta $100.000; cada concesión caduca a los 12 meses. Startups de IA de voz en producción o a punto de lanzar; agencias excluidas",
+   "source_url": "https://deepgram.com/startup-program"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "added",
+   "vendor": "ElevenLabs Startup Grants",
+   "summary_en": "33,000,000 characters over a 12-month Scale grant (official page values it at $5,500+, 680+ hours of Agents usage). Fewer than 25 employees, valid business email and website, monetized product; personal/hobby projects and existing enterprise customers excluded. Card requirement not stated on official page",
+   "summary_zh": "12 个月 Scale 赠金共 33,000,000 字符（官网估值 $5,500+，约 680+ 小时 Agents 用量）。公司少于 25 人、需企业邮箱与官网、产品需有变现模式；个人/爱好项目与现有企业客户除外。官网未说明绑卡要求",
+   "summary_zh_tw": "12 個月 Scale 贈金共 33,000,000 字元（官網估值 $5,500+，約 680+ 小時 Agents 用量）。公司少於 25 人、需企業郵箱與官網、產品需有變現模式；個人/愛好項目與現有企業客戶除外。官網未說明綁卡要求",
+   "summary_es": "33.000.000 de caracteres en una subvención Scale de 12 meses (valorada en más de $5.500). Menos de 25 empleados, correo y web de empresa, producto monetizado; proyectos personales y clientes enterprise excluidos",
+   "source_url": "https://elevenlabs.io/startup-grants"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "added",
+   "vendor": "Databricks for Startups",
+   "summary_en": "Up to $200K in credits for Databricks and Neon combined; amount depends on qualification (self-funded under $1M funding, or VC-backed/accelerator). Official page does not publish the tier split. Card requirement not stated on official page",
+   "summary_zh": "Databricks 与 Neon 合计最高 $200K 额度，金额按资质定（自筹且融资 <$1M，或 VC 支持/加速器背景）。官网未公布分档金额与绑卡要求",
+   "summary_zh_tw": "Databricks 與 Neon 合計最高 $200K 額度，金額按資質定（自籌且融資 <$1M，或 VC 支持/加速器背景）。官網未公布分檔金額與綁卡要求",
+   "summary_es": "Hasta $200K en créditos para Databricks y Neon combinados; el importe depende de la cualificación. La página oficial no publica el desglose por niveles",
+   "source_url": "https://www.databricks.com/product/startups"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "added",
+   "vendor": "Vonage for Startups",
+   "summary_en": "Up to $75,000 in Vonage API credits (voice, messaging, video, verify), amount set during onboarding. Pre-Seed to Series A, founded within past 5 years, no VC backing required; existing managed customers excluded. Card requirement not stated on official page",
+   "summary_zh": "最高 $75,000 Vonage API 额度（语音、消息、视频、验证），金额在入驻时定。Pre-Seed 至 Series A、成立 5 年内，不要求 VC 背景；现有托管客户除外。官网未说明绑卡要求",
+   "summary_zh_tw": "最高 $75,000 Vonage API 額度（語音、訊息、影片、驗證），金額在入駐時定。Pre-Seed 至 Series A、成立 5 年內，不要求 VC 背景；現有託管客戶除外。官網未說明綁卡要求",
+   "summary_es": "Hasta $75.000 en créditos de la API de Vonage (voz, mensajería, vídeo, verificación), importe fijado en el onboarding. Pre-Seed a Series A, sin necesidad de VC",
+   "source_url": "https://developer.vonage.com/en/startups"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "added",
+   "vendor": "Runway Builders",
+   "summary_en": "Up to 500k complimentary API credits plus highest rate limits and Characters API access; expiry not published. Seed to Series C startups building generative video / real-time conversational AI. Card requirement not stated on official page",
+   "summary_zh": "最高 500k 免费 API credits，含最高限速与 Characters API 权限；有效期未公布。面向 Seed 至 Series C、做生成视频/实时对话 AI 的创业公司。官网未说明绑卡要求",
+   "summary_zh_tw": "最高 500k 免費 API credits，含最高限速與 Characters API 權限；有效期未公布。面向 Seed 至 Series C、做生成影片/即時對話 AI 的創業公司。官網未說明綁卡要求",
+   "summary_es": "Hasta 500k créditos API gratuitos, límites máximos y acceso a la API Characters; caducidad no publicada. Startups Seed a Series C de vídeo generativo / IA conversacional",
+   "source_url": "https://runway.com/news/introducing-runway-builders"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "added",
+   "vendor": "Customer.io for Startups",
+   "summary_en": "Up to 12 months free on the Startup plan (Essentials features), up to 30,000 customer profiles at no cost, no card required. Raised less than $10M total and never previously a Customer.io customer",
+   "summary_zh": "Startup 计划最长 12 个月免费（Essentials 功能），最高 30,000 个客户档案免费，明确免绑卡。总融资 <$10M 且从未是 Customer.io 客户",
+   "summary_zh_tw": "Startup 計劃最長 12 個月免費（Essentials 功能），最高 30,000 個客戶檔案免費，明確免綁卡。總融資 <$10M 且從未是 Customer.io 客戶",
+   "summary_es": "Hasta 12 meses gratis en el plan Startup, hasta 30.000 perfiles sin coste y sin tarjeta. Menos de $10M recaudados y nunca cliente anterior",
+   "source_url": "https://customer.io/solutions/startups"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "added",
+   "vendor": "Amplitude for Startups",
+   "summary_en": "One free year of the Growth plan (200,000 monthly tracked users, or 100M events/month alternative meter). Fewer than 20 full-time employees and less than $10M funding. Card requirement not stated on official page",
+   "summary_zh": "Growth 计划免费一年（20 万月活跟踪用户，或 1 亿事件/月备选计量）。全职员工 <20 且融资 <$10M。官网未说明绑卡要求",
+   "summary_zh_tw": "Growth 計劃免費一年（20 萬月活跟蹤用戶，或 1 億事件/月備選計量）。全職員工 <20 且融資 <$10M。官網未說明綁卡要求",
+   "summary_es": "Un año gratis del plan Growth (200.000 usuarios mensuales rastreados o 100M eventos/mes). Menos de 20 empleados y menos de $10M de financiación",
+   "source_url": "https://amplitude.com/startups-program-2"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "added",
+   "vendor": "Intercom Startup Partner Program",
+   "summary_en": "100% off Year 1, 50% off Year 2, 25% off Year 3, incl. 300 Fin AI Agent outcomes + 100 Fin Voice outcomes/month in Year 1. Series A or lower, fewer than 25 employees, partner referral required, not a current Intercom customer. Phone/SMS/WhatsApp at list price",
+   "summary_zh": "第 1 年 100% 免费、第 2 年 5 折、第 3 年 7.5 折，含第 1 年每月 300 次 Fin AI Agent + 100 次 Fin Voice 结果。Series A 及以下、<25 人，必须经合作伙伴推荐，非现有客户。电话/短信/WhatsApp 按原价",
+   "summary_zh_tw": "第 1 年 100% 免費、第 2 年 5 折、第 3 年 7.5 折，含第 1 年每月 300 次 Fin AI Agent + 100 次 Fin Voice 結果。Series A 及以下、<25 人，必須經合作夥伴推薦，非現有客戶。電話/簡訊/WhatsApp 按原價",
+   "summary_es": "100% de descuento el año 1, 50% el año 2 y 25% el año 3, con 300 resultados Fin AI Agent + 100 Fin Voice al mes el primer año. Series A o inferior, menos de 25 empleados, requiere recomendación de un partner",
+   "source_url": "https://www.intercom.com/startups-program"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "added",
+   "vendor": "Figma for Education",
+   "summary_en": "Free Education plan with Professional-plan features and unlimited Education teams for verified students and educators (structured classroom, school email verification, age 13+). Self-directed learning and early-stage startups do not qualify; access length not stated on official page checked",
+   "summary_zh": "免费 Education 计划，含 Professional 功能与无限 Education 团队，面向经验证的学生与教师（正规课堂、学校邮箱验证、13 岁以上）。自学与早期创业公司不符合；所查官网未说明有效时长",
+   "summary_zh_tw": "免費 Education 計劃，含 Professional 功能與無限 Education 團隊，面向經驗證的學生與教師（正規課堂、學校郵箱驗證、13 歲以上）。自學與早期創業公司不符合；所查官網未說明有效時長",
+   "summary_es": "Plan Education gratuito con funciones Professional y equipos ilimitados para estudiantes y docentes verificados (aula estructurada, correo escolar, 13+). El autoaprendizaje no cualifica",
+   "source_url": "https://www.figma.com/education/higher-education/"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "added",
+   "vendor": "Pinecone",
+   "summary_en": "Permanent free Starter plan: 2 GB storage, 2M write units/month, 1M read units/month (AWS us-east-1), renews monthly, no card required. Managed vector database with integrated embedding and hybrid search",
+   "summary_zh": "永久免费 Starter：2 GB 存储、200 万 write units/月、100 万 read units/月（AWS us-east-1），按月续，免绑卡。托管向量数据库，含集成 embedding 与混合搜索",
+   "summary_zh_tw": "永久免費 Starter：2 GB 儲存、200 萬 write units/月、100 萬 read units/月（AWS us-east-1），按月續，免綁卡。託管向量資料庫，含集成 embedding 與混合搜尋",
+   "summary_es": "Plan Starter gratuito permanente: 2 GB, 2M unidades de escritura/mes y 1M de lectura/mes (AWS us-east-1), sin tarjeta. Base de datos vectorial gestionada con embedding integrado",
+   "source_url": "https://www.pinecone.io/pinecone-answers/"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "added",
+   "vendor": "Weaviate Cloud",
+   "summary_en": "Always-free database: 100,000 objects, 1 GB memory, 10 GB disk, 1 collection, up to 3 tenants; Embeddings 2,000 requests/day and Query Agent 1,000 requests/month renew. No credit card required (official pricing page)",
+   "summary_zh": "永久免费数据库：100,000 objects、1 GB 内存、10 GB 磁盘、1 个 collection、最多 3 个 tenants；Embeddings 2,000 请求/天、Query Agent 1,000 请求/月续期。官网明示免绑卡",
+   "summary_zh_tw": "永久免費資料庫：100,000 objects、1 GB 記憶體、10 GB 磁碟、1 個 collection、最多 3 個 tenants；Embeddings 2,000 請求/天、Query Agent 1,000 請求/月續期。官網明示免綁卡",
+   "summary_es": "Base de datos siempre gratuita: 100.000 objetos, 1 GB de memoria, 10 GB de disco; Embeddings 2.000 solicitudes/día y Query Agent 1.000/mes. Sin tarjeta",
+   "source_url": "https://weaviate.io/pricing"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "added",
+   "vendor": "Zilliz Cloud",
+   "summary_en": "Free tier: 5 GB storage, 2.5M vCUs/month, up to 5 collections, renews monthly, no payment info for the free cluster. Managed Milvus vector database for semantic and hybrid search",
+   "summary_zh": "免费层：5 GB 存储、250 万 vCUs/月、最多 5 个 collections，按月续，免费集群不需付款信息。托管 Milvus 向量数据库，做语义与混合搜索",
+   "summary_zh_tw": "免費層：5 GB 儲存、250 萬 vCUs/月、最多 5 個 collections，按月續，免費集群不需付款資訊。託管 Milvus 向量資料庫，做語意與混合搜尋",
+   "summary_es": "Nivel gratuito: 5 GB, 2,5M vCUs/mes y hasta 5 colecciones, se renueva mensualmente y sin datos de pago. Milvus gestionado para búsqueda semántica e híbrida",
+   "source_url": "https://zilliz.com/lp/serverless"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "added",
+   "vendor": "TwelveLabs",
+   "summary_en": "Free $0/month plan: 3 GB cumulative asset storage, Basic workload allowance renews monthly (exact workload amount not published on official pricing page), Marengo up to 10 hours / 100 videos per index. No card for the free plan",
+   "summary_zh": "免费 $0/月计划：3 GB 累计资产存储，Basic workload 额度按月续（官网定价页未公布具体数值），Marengo 每索引上限 10 小时/100 个视频。免费计划免绑卡",
+   "summary_zh_tw": "免費 $0/月計劃：3 GB 累計資產儲存，Basic workload 額度按月續（官網定價頁未公布具體數值），Marengo 每索引上限 10 小時/100 個影片。免費計劃免綁卡",
+   "summary_es": "Plan gratuito $0/mes: 3 GB de almacenamiento, cuota Basic mensual (importe exacto no publicado), Marengo hasta 10 horas / 100 vídeos por índice. Sin tarjeta",
+   "source_url": "https://www.twelvelabs.io/pricing"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "added",
+   "vendor": "Cloudinary",
+   "summary_en": "Free forever: 25 credits/month renew (1 credit = 1,000 transformations, or 1 GB storage, or 1 GB image bandwidth; video rules vary by plan), no card required. AI image/video upload, transformation and CDN delivery API",
+   "summary_zh": "永久免费：25 credits/月续期（1 credit = 1,000 次变换，或 1 GB 存储，或 1 GB 图片带宽；视频规则随计划不同），免绑卡。AI 图片/视频上传、变换与 CDN 分发 API",
+   "summary_zh_tw": "永久免費：25 credits/月續期（1 credit = 1,000 次變換，或 1 GB 儲存，或 1 GB 圖片頻寬；影片規則隨計劃不同），免綁卡。AI 圖片/影片上傳、變換與 CDN 分發 API",
+   "summary_es": "Gratis para siempre: 25 créditos/mes renovables (1 crédito = 1.000 transformaciones, 1 GB de almacenamiento o 1 GB de ancho de banda de imagen), sin tarjeta",
+   "source_url": "https://cloudinary.com/pricing"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "added",
+   "vendor": "Algolia",
+   "summary_en": "Free plan: 10,000 search requests/month, 50,000 records, 5,000 recommendation requests/month, 5,000 crawls/month, renews monthly, no card required. Hosted search and discovery API (separate from Algolia Startup Program)",
+   "summary_zh": "免费计划：10,000 搜索请求/月、50,000 records、5,000 推荐请求/月、5,000 crawls/月，按月续，免绑卡。托管搜索与发现 API（与 Algolia 创业计划分开）",
+   "summary_zh_tw": "免費計劃：10,000 搜尋請求/月、50,000 records、5,000 推薦請求/月、5,000 crawls/月，按月續，免綁卡。託管搜尋與發現 API（與 Algolia 創業計劃分開）",
+   "summary_es": "Plan gratuito: 10.000 búsquedas/mes, 50.000 registros, 5.000 recomendaciones/mes y 5.000 crawls/mes, sin tarjeta. API de búsqueda alojada",
+   "source_url": "https://www.algolia.com/pricing/free-plan"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "added",
+   "vendor": "Apify",
+   "summary_en": "$5 free platform usage renews monthly, no credit card required; unused usage does not roll over and expires at the end of the billing cycle. Ready-made web scrapers and automation Actors for AI data collection",
+   "summary_zh": "每月续 $5 免费平台用量，明确免绑卡；未用完不结转、账期结束过期。现成网页抓取与自动化 Actors，用于 AI 数据采集",
+   "summary_zh_tw": "每月續 $5 免費平台用量，明確免綁卡；未用完不結轉、賬期結束過期。現成網頁抓取與自動化 Actors，用於 AI 資料採集",
+   "summary_es": "$5 de uso gratuito de la plataforma que se renueva cada mes, sin tarjeta; lo no usado no se acumula. Scrapers y Actors de automatización para datos de IA",
+   "source_url": "https://apify.com/pricing"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "added",
+   "vendor": "SerpApi",
+   "summary_en": "Free plan: 250 searches/month, 50 throughput per hour. Card requirement not stated on official pricing page. Structured search-results API returning JSON from Google and other search engines",
+   "summary_zh": "免费计划：250 次搜索/月，每小时上限 50 次。官网定价页未说明绑卡要求。结构化搜索结果 API，返回 Google 等搜索引擎的 JSON",
+   "summary_zh_tw": "免費計劃：250 次搜尋/月，每小時上限 50 次。官網定價頁未說明綁卡要求。結構化搜尋結果 API，返回 Google 等搜尋引擎的 JSON",
+   "summary_es": "Plan gratuito: 250 búsquedas/mes, 50 por hora. La página oficial no indica requisito de tarjeta. API de resultados de búsqueda en JSON",
+   "source_url": "https://serpapi.com/pricing"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "added",
+   "vendor": "PixVerse",
+   "summary_en": "60 sign-up credits + 30 free credits every day; daily credits expire at end of UTC day with no rollover, Basic output up to 540p with watermark, non-commercial. Chinese AI video generator, free account, no card for Basic",
+   "summary_zh": "注册送 60 credits + 每天 30 免费 credits；每日额度 UTC 当天结束过期不结转，Basic 输出最高 540p 带水印、非商用。中国 AI 视频生成，免费账号，Basic 免绑卡",
+   "summary_zh_tw": "註冊送 60 credits + 每天 30 免費 credits；每日額度 UTC 當天結束過期不結轉，Basic 輸出最高 540p 帶浮水印、非商用。中國 AI 影片生成，免費帳號，Basic 免綁卡",
+   "summary_es": "60 créditos al registrarte + 30 créditos gratis cada día; caducan al final del día UTC, salida Basic hasta 540p con marca de agua. Generador de vídeo con IA, sin tarjeta",
+   "source_url": "https://pixverse.ai/en"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "added",
+   "vendor": "Akash Network",
+   "summary_en": "$1 free trial credits with email signup, no card required; trial deployments auto-close after 24 hours and high-end GPUs (H100/H200/A100/RTX 4090/5090) are excluded from the trial. Decentralized GPU cloud for container/GPU deployments",
+   "summary_zh": "邮箱注册送 $1 试用额度，免绑卡；试用部署 24 小时后自动关闭，高端 GPU（H100/H200/A100/RTX 4090/5090）不在试用范围。去中心化 GPU 云，跑容器/GPU 部署",
+   "summary_zh_tw": "郵箱註冊送 $1 試用額度，免綁卡；試用部署 24 小時後自動關閉，高端 GPU（H100/H200/A100/RTX 4090/5090）不在試用範圍。去中心化 GPU 雲，跑容器/GPU 部署",
+   "summary_es": "$1 de crédito de prueba con registro por correo, sin tarjeta; los despliegues de prueba se cierran a las 24 horas y las GPU de gama alta están excluidas. Nube GPU descentralizada",
+   "source_url": "https://akash.network/docs/developers/deployment/akash-console/getting-started/"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "added",
+   "vendor": "Oracle Cloud Free Tier",
+   "summary_en": "$300 trial credit / 30 days (select countries) plus Always Free forever: Ampere A1 ARM 2 OCPU / 12 GB always-on equivalent, 2 AMD micro VMs, 200 GB block storage, home region only. Credit/debit card and phone required for identity; idle VMs may be reclaimed, A1 capacity often unavailable. CPU-only, no free GPU",
+   "summary_zh": "$300 试用额度/30 天（部分国家）+ 永久 Always Free：Ampere A1 ARM 约 2 OCPU/12 GB 常开、2 台 AMD 微型 VM、200 GB 块存储，仅限主区域。需信用卡/借记卡与手机验证身份；闲置 VM 可能被回收，A1 容量常缺货。仅 CPU，无免费 GPU",
+   "summary_zh_tw": "$300 試用額度/30 天（部分國家）+ 永久 Always Free：Ampere A1 ARM 約 2 OCPU/12 GB 常開、2 台 AMD 微型 VM、200 GB 區塊儲存，僅限主區域。需信用卡/借記卡與手機驗證身份；閒置 VM 可能被回收，A1 容量常缺貨。僅 CPU，無免費 GPU",
+   "summary_es": "Crédito de prueba de $300 / 30 días (países seleccionados) más Always Free para siempre: ARM Ampere A1 equivalente a 2 OCPU / 12 GB, 2 micro VM AMD y 200 GB. Tarjeta y teléfono requeridos; solo CPU, sin GPU gratuita",
+   "source_url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm"
   }
  ]
 }
