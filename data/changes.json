@@ -1743,6 +1743,186 @@
    "summary_zh_tw": "$300 試用額度/30 天（部分國家）+ 永久 Always Free：Ampere A1 ARM 約 2 OCPU/12 GB 常開、2 台 AMD 微型 VM、200 GB 區塊儲存，僅限主區域。需信用卡/借記卡與手機驗證身份；閒置 VM 可能被回收，A1 容量常缺貨。僅 CPU，無免費 GPU",
    "summary_es": "Crédito de prueba de $300 / 30 días (países seleccionados) más Always Free para siempre: ARM Ampere A1 equivalente a 2 OCPU / 12 GB, 2 micro VM AMD y 200 GB. Tarjeta y teléfono requeridos; solo CPU, sin GPU gratuita",
    "source_url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "added",
+   "vendor": "Agnes AI",
+   "summary_en": "$0 trial price on Flash models: agnes-3.0-flash text, agnes-image Flash (1K-4K) and agnes-video-2.5-flash 720P all $0 on the international platform (official pricing updated 2026-12-10); end date and daily limits not published, Pro/non-Flash models still paid. Card requirement not stated on official page, so not counted as no-card",
+   "summary_zh": "Flash 模型 $0 试用价：agnes-3.0-flash 文本、agnes-image Flash（1K–4K）、agnes-video-2.5-flash 720P 在国际站均为 $0（官网定价 2026-12-10 更新）；结束日期与每日上限未公布，Pro/非 Flash 模型仍收费。官网未说明绑卡，不计入免卡",
+   "summary_zh_tw": "Flash 模型 $0 試用價：agnes-3.0-flash 文字、agnes-image Flash（1K–4K）、agnes-video-2.5-flash 720P 在國際站均為 $0（官網定價 2026-12-10 更新）；結束日期與每日上限未公布，Pro/非 Flash 模型仍收費。官網未說明綁卡，不計入免卡",
+   "summary_es": "Precio de prueba $0 en modelos Flash: texto agnes-3.0-flash, imagen Flash (1K-4K) y vídeo agnes-video-2.5-flash 720P a $0 en la plataforma internacional; fecha de fin y límites diarios no publicados. Tarjeta no indicada en la página oficial",
+   "source_url": "https://www.agnes-ai.com/en/docs/pricing"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "added",
+   "vendor": "LangSearch",
+   "summary_en": "Free plan $0/month for the web search API with all features (full text, date/domain filters, up to 50 results per call); daily token quota resets 00:00 UTC but the exact daily number is not published (visible in console), new accounts 5 RPS, invites add 1M tokens/day each up to 10. Card requirement not stated on official pricing page, so not counted as no-card",
+   "summary_zh": "Web Search API 免费档 $0/月，全部功能开放（全文、日期/域名过滤、单次最高 50 条）；每日 token 额度 00:00 UTC 重置但具体数字未公布（控制台可见），新账号 5 RPS，邀请每人 +1M tokens/天、上限 10 人。官网定价页未说明绑卡，不计入免卡",
+   "summary_zh_tw": "Web Search API 免費檔 $0/月，全部功能開放（全文、日期/域名過濾、單次最高 50 條）；每日 token 額度 00:00 UTC 重置但具體數字未公布（控制台可見），新帳號 5 RPS，邀請每人 +1M tokens/天、上限 10 人。官網定價頁未說明綁卡，不計入免卡",
+   "summary_es": "Plan gratuito $0/mes para la API de búsqueda web con todas las funciones; cuota diaria de tokens con reinicio 00:00 UTC (cifra exacta no publicada), 5 RPS para cuentas nuevas. Tarjeta no indicada en la página oficial",
+   "source_url": "https://langsearch.com/pricing"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "added",
+   "vendor": "Fish Audio",
+   "summary_en": "API model s3-pro-free at $0 per M UTF-8 bytes under fair-use limits (exact cap not published), for testing/prototyping/development with no low-latency or DPA/ZDR guarantee; paid s3-pro is $15/M bytes. End date not stated in official docs, so treat as limited-time. Card requirement for signup not stated, so not counted as no-card",
+   "summary_zh": "API 模型 s3-pro-free 为 $0/M UTF-8 bytes，fair-use 限额（具体上限未公布），定位测试/原型/开发，无低延迟与 DPA/ZDR 保证；付费 s3-pro 为 $15/M bytes。官方文档未给结束日期，按限时看待。注册绑卡未说明，不计入免卡",
+   "summary_zh_tw": "API 模型 s3-pro-free 為 $0/M UTF-8 bytes，fair-use 限額（具體上限未公布），定位測試/原型/開發，無低延遲與 DPA/ZDR 保證；付費 s3-pro 為 $15/M bytes。官方文件未給結束日期，按限時看待。註冊綁卡未說明，不計入免卡",
+   "summary_es": "Modelo API s3-pro-free a $0 por M de bytes UTF-8 con límites de uso justo (tope exacto no publicado), para pruebas y prototipos. Fecha de fin no indicada; tarjeta no indicada en la página oficial",
+   "source_url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "added",
+   "vendor": "Upstash Vector",
+   "summary_en": "Free tier $0: 10K queries/updates per day, 1GB data, 200M vectors x dimensions, up to 1,536 dimensions and 100 namespaces. Official page states no credit card required; adding a card upgrades to pay-as-you-go, so do not add one",
+   "summary_zh": "免费档 $0：每日 10K 次查询/更新、1GB 数据、200M vectors×dimensions、最高 1,536 维、100 namespaces。官网明示免绑卡；录入卡会升级为按量付费，不要绑卡",
+   "summary_zh_tw": "免費檔 $0：每日 10K 次查詢/更新、1GB 資料、200M vectors×dimensions、最高 1,536 維、100 namespaces。官網明示免綁卡；錄入卡會升級為按量付費，不要綁卡",
+   "summary_es": "Nivel gratuito $0: 10K consultas/actualizaciones al día, 1GB, hasta 1.536 dimensiones y 100 namespaces. Sin tarjeta según la página oficial; añadir una tarjeta pasa a pago por uso",
+   "source_url": "https://upstash.com/pricing/vector"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "added",
+   "vendor": "Qdrant Cloud",
+   "summary_en": "Free forever single-node cluster: 0.5 vCPU / 1GB RAM / 4GB disk (roughly 1M 768-dim vectors); idle clusters pause after 1 week and are deleted after 4 weeks. Credit card required in Billing Details to create the free cluster, per official page",
+   "summary_zh": "永久免费单节点集群：0.5 vCPU / 1GB RAM / 4GB disk（约 100 万 768 维向量）；闲置 1 周暂停、4 周删除。官网明示创建免费集群须在 Billing Details 添加信用卡",
+   "summary_zh_tw": "永久免費單節點叢集：0.5 vCPU / 1GB RAM / 4GB disk（約 100 萬 768 維向量）；閒置 1 週暫停、4 週刪除。官網明示建立免費叢集須在 Billing Details 新增信用卡",
+   "summary_es": "Clúster gratuito permanente de un nodo: 0,5 vCPU / 1GB RAM / 4GB de disco; se pausa tras 1 semana inactivo y se elimina a las 4. Tarjeta requerida según la página oficial",
+   "source_url": "https://qdrant.tech/cloud/"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "added",
+   "vendor": "Hailuo AI",
+   "summary_en": "One-time welcome package of free credits for new accounts registered on/after 2025-06-18, expiring 3 days after grant, one package per user; amount not published in official terms, no monthly free refill, free downloads watermarked, queue limits apply. Card requirement not stated in official terms, so not counted as no-card",
+   "summary_zh": "2025-06-18 后注册新用户一次性 welcome 免费 credits 包，发放后 3 天过期、每人限 1 包；金额官方条款未公布，无每月免费补充，免费下载带水印、有队列上限。官方条款未说明绑卡，不计入免卡",
+   "summary_zh_tw": "2025-06-18 後註冊新用戶一次性 welcome 免費 credits 包，發放後 3 天過期、每人限 1 包；金額官方條款未公布，無每月免費補充，免費下載帶浮水印、有佇列上限。官方條款未說明綁卡，不計入免卡",
+   "summary_es": "Paquete único de créditos gratuitos de bienvenida para cuentas nuevas desde el 2025-06-18, caduca a los 3 días, uno por usuario; importe no publicado en los términos oficiales, sin recarga mensual, descargas con marca de agua",
+   "source_url": "https://hailuoai.video/doc/payment-policy.html"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "added",
+   "vendor": "LlamaParse",
+   "summary_en": "10,000 free credits per month, resetting monthly with no rollover; parsing costs 1-25 credits per page depending on mode, overage $1.25 per 1,000 credits. Card requirement not stated on official pricing page, so not counted as no-card",
+   "summary_zh": "每月 10,000 免费 credits，按月重置不结转；解析每页耗 1–25 credits（按模式），超额 $1.25/1,000 credits。官网定价页未说明绑卡，不计入免卡",
+   "summary_zh_tw": "每月 10,000 免費 credits，按月重置不結轉；解析每頁耗 1–25 credits（按模式），超額 $1.25/1,000 credits。官網定價頁未說明綁卡，不計入免卡",
+   "summary_es": "10.000 créditos gratis al mes, sin acumulación; el análisis cuesta 1-25 créditos por página. Tarjeta no indicada en la página oficial de precios",
+   "source_url": "https://www.llamaindex.ai/pricing"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "added",
+   "vendor": "Veryfi",
+   "summary_en": "Free plan $0 forever: 100 documents per month (up to 15 pages each, counted per document) for OCR/document extraction API, after an initial 14-day trial. Official FAQ states no credit card required",
+   "summary_zh": "免费档 $0 永久：每月 100 份文档（每份最多 15 页、按份计）的 OCR/文档提取 API，先 14 天 trial 后转免费档。官网 FAQ 明示免绑卡",
+   "summary_zh_tw": "免費檔 $0 永久：每月 100 份文件（每份最多 15 頁、按份計）的 OCR/文件提取 API，先 14 天 trial 後轉免費檔。官網 FAQ 明示免綁卡",
+   "summary_es": "Plan gratuito $0 para siempre: 100 documentos al mes (hasta 15 páginas cada uno) de API OCR/extracción, tras 14 días de prueba. Sin tarjeta según el FAQ oficial",
+   "source_url": "https://www.veryfi.com/pricing/"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "added",
+   "vendor": "Reducto",
+   "summary_en": "$150 free credits for document parsing/extraction, usable across endpoints; expiry not stated on official page. Official page states no credit card required",
+   "summary_zh": "$150 免费 credits 用于文档解析/提取，全部 endpoint 通用；有效期官网未说明。官网明示免绑卡",
+   "summary_zh_tw": "$150 免費 credits 用於文件解析/提取，全部 endpoint 通用；有效期官網未說明。官網明示免綁卡",
+   "summary_es": "$150 de créditos gratis para análisis y extracción de documentos, válidos en todos los endpoints; caducidad no indicada. Sin tarjeta según la página oficial",
+   "source_url": "https://reducto.ai/lp/signup"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "added",
+   "vendor": "Extend",
+   "summary_en": "10,000 free credits (officially valued at $100) for document processing API, then $0.01 per credit with no contract or monthly fee. Card requirement and expiry not stated on official page, so not counted as no-card",
+   "summary_zh": "10,000 免费 credits（官网标 $100）用于文档处理 API，之后 $0.01/credit，无合同/月费。官网未说明绑卡与有效期，不计入免卡",
+   "summary_zh_tw": "10,000 免費 credits（官網標 $100）用於文件處理 API，之後 $0.01/credit，無合約/月費。官網未說明綁卡與有效期，不計入免卡",
+   "summary_es": "10.000 créditos gratis (valor oficial $100) para la API de documentos, luego $0,01 por crédito sin contrato ni cuota mensual. Tarjeta no indicada en la página oficial",
+   "source_url": "https://www.extend.ai/pricing"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "added",
+   "vendor": "DeepL API Developer",
+   "summary_en": "One-time 1,000,000 characters total on the free Developer plan, no reset when used up, 1 API key, no speech-to-text; legacy API Free (500k/month) can no longer be purchased. No credit card required per official developers page. No direct official signup page exists: signup starts on the API tab of the official pricing page linked here",
+   "summary_zh": "免费 Developer 计划一次性总计 1,000,000 字符，用完不重置、1 个 API key、不含语音转文字；旧 API Free（500k/月）已停售。官网开发者页明示免绑卡。无直达官方注册页：从此处链接的官网定价页 API 标签开始注册",
+   "summary_zh_tw": "免費 Developer 計劃一次性總計 1,000,000 字元，用完不重置、1 個 API key、不含語音轉文字；舊 API Free（500k/月）已停售。官網開發者頁明示免綁卡。無直達官方註冊頁：從此處連結的官網定價頁 API 標籤開始註冊",
+   "summary_es": "1.000.000 de caracteres únicos en el plan Developer gratuito, sin reinicio, 1 clave API, sin voz a texto; el antiguo API Free ya no se vende. Sin tarjeta. No hay página oficial de registro directa: empieza en la pestaña API de precios enlazada",
+   "source_url": "https://support.deepl.com/hc/en-us/articles/360021200939-DeepL-API-plans"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "added",
+   "vendor": "Azure Translator F0",
+   "summary_en": "Free F0 tier: 2M characters per month combined for standard and custom translation. An Azure account is required and official free-account page states phone plus credit/debit card verification (possible $1 temporary authorization)",
+   "summary_zh": "免费 F0 档：标准+自定义翻译合计每月 2M 字符。需 Azure 账号，官网免费账号页明示需手机号+信用卡/借记卡验证（可能有 $1 临时授权）",
+   "summary_zh_tw": "免費 F0 檔：標準+自訂翻譯合計每月 2M 字元。需 Azure 帳號，官網免費帳號頁明示需手機號+信用卡/借記卡驗證（可能有 $1 臨時授權）",
+   "summary_es": "Nivel gratuito F0: 2M de caracteres al mes entre traducción estándar y personalizada. Cuenta Azure con verificación por teléfono y tarjeta según la página oficial",
+   "source_url": "https://azure.microsoft.com/en-us/pricing/details/translator/"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "added",
+   "vendor": "Isaacus",
+   "summary_en": "$100 free credits for new users (legal-domain embeddings, reranking and related APIs); expiry not stated on official page. Official quickstart states a payment method must be added after signup to claim the credits",
+   "summary_zh": "新用户 $100 免费 credits（法律领域 embedding、reranking 等 API）；有效期官网未说明。官方 quickstart 明示注册后须添加支付方式才能领取",
+   "summary_zh_tw": "新用戶 $100 免費 credits（法律領域 embedding、reranking 等 API）；有效期官網未說明。官方 quickstart 明示註冊後須新增支付方式才能領取",
+   "summary_es": "$100 de créditos gratis para usuarios nuevos (embeddings y reranking del ámbito legal); caducidad no indicada. Hay que añadir un método de pago para reclamarlos según la guía oficial",
+   "source_url": "https://isaacus.com/pricing"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "added",
+   "vendor": "Mixpanel for Startups",
+   "summary_en": "Free first year of the Startup Plan (officially valued at $145,000): 1B events/year, 1M Session Replays, full product suite. Eligibility: founded under 5 years ago, at most $8M raised, never on a paid plan or prior Mixpanel offer; start sending data within 90 days of acceptance. Official blog states no credit card to sign up",
+   "summary_zh": "Startup Plan 首年免费（官网估值 $145,000）：1B events/年、1M Session Replays、全产品套件。资格：成立<5 年、融资≤$8M、未用过付费计划/其他 Mixpanel offer，入选后 90 天内须开始发数据。官网博客称注册免绑卡",
+   "summary_zh_tw": "Startup Plan 首年免費（官網估值 $145,000）：1B events/年、1M Session Replays、全產品套件。資格：成立<5 年、融資≤$8M、未用過付費計劃/其他 Mixpanel offer，入選後 90 天內須開始發資料。官網部落格稱註冊免綁卡",
+   "summary_es": "Primer año gratis del Startup Plan (valor oficial $145.000): 1B de eventos/año y 1M de Session Replays. Menos de 5 años y máximo $8M captados; sin tarjeta según el blog oficial",
+   "source_url": "https://mixpanel.com/startups"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "added",
+   "vendor": "Retool for Startups",
+   "summary_en": "100% off monthly Team/Business plans for 1 year (value up to $60k), 25% off year 2. Eligibility: bootstrapped to Series A, under $10M raised, founded under 10 years, new customers on monthly Team/Business. Card required: upgrade and enter card first (official docs say not charged immediately), discount applies at end of first billing cycle, so a delayed/rejected application can be billed normally",
+   "summary_zh": "月付 Team/Business 100% off 1 年（价值最高 $60k），第 2 年 25% off。资格：bootstrapped 至 Series A、融资<$10M、成立<10 年、月付 Team/Business 新客户。须绑卡：先升级并输入卡（官方文档称不立即扣款），折扣在首个账单周期末生效，申请延迟/被拒可能被正常收费",
+   "summary_zh_tw": "月付 Team/Business 100% off 1 年（價值最高 $60k），第 2 年 25% off。資格：bootstrapped 至 Series A、融資<$10M、成立<10 年、月付 Team/Business 新客戶。須綁卡：先升級並輸入卡（官方文件稱不立即扣款），折扣在首個帳單週期末生效，申請延遲/被拒可能被正常收費",
+   "summary_es": "100% de descuento en planes mensuales Team/Business durante 1 año (hasta $60k), 25% el segundo año. Hasta Series A y menos de $10M captados. Tarjeta requerida: el descuento se aplica al final del primer ciclo",
+   "source_url": "https://docs.retool.com/support/discount-programs"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "added",
+   "vendor": "Miro Startup Program",
+   "summary_en": "Free Business plan with Miro AI, up to 100 licenses: 3 months applying directly, 6 months via a partner community with proof of affiliation. Eligibility: under 100 employees, company-domain email (no Gmail/Outlook), existing free Miro account with the same email, no prior Business/Enterprise trial. Card requirement not stated on official application page, so not counted as no-card",
+   "summary_zh": "Business + Miro AI 免费，最高 100 licenses：直申 3 个月，partner community 6 个月（须证明 affiliation）。资格：<100 员工、公司域名邮箱（非 Gmail/Outlook）、先有同邮箱免费 Miro 账户、未试用过 Business/Enterprise。官网申请页未说明绑卡，不计入免卡",
+   "summary_zh_tw": "Business + Miro AI 免費，最高 100 licenses：直申 3 個月，partner community 6 個月（須證明 affiliation）。資格：<100 員工、公司域名信箱（非 Gmail/Outlook）、先有同信箱免費 Miro 帳號、未試用過 Business/Enterprise。官網申請頁未說明綁卡，不計入免卡",
+   "summary_es": "Plan Business con Miro AI gratis, hasta 100 licencias: 3 meses directo, 6 vía partner. Menos de 100 empleados y correo de empresa. Tarjeta no indicada en la página oficial",
+   "source_url": "https://miro.com/startups/apply/"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "added",
+   "vendor": "Runware Startup Program",
+   "summary_en": "Up to $1,000 starting credits that never expire and work across all models, plus top-up matching up to $30,000 (top-ups of $2,500+). Eligibility: live real product and website, AI at the core, early traction, company-domain work email; MVP/waitlist/concepts do not qualify. No Runware account needed to apply; card requirement not stated on official page, so not counted as no-card",
+   "summary_zh": "最高 $1,000 起始 credits，不过期、全模型可用，后续 top-up 匹配最高 $30,000（单次≥$2,500）。资格：已上线真实产品+网站、AI 为核心、有早期 traction、公司域名工作邮箱；MVP/waitlist/概念不符合。申请不需 Runware 账户；官网未说明绑卡，不计入免卡",
+   "summary_zh_tw": "最高 $1,000 起始 credits，不過期、全模型可用，後續 top-up 匹配最高 $30,000（單次≥$2,500）。資格：已上線真實產品+網站、AI 為核心、有早期 traction、公司域名工作信箱；MVP/waitlist/概念不符合。申請不需 Runware 帳號；官網未說明綁卡，不計入免卡",
+   "summary_es": "Hasta $1.000 de créditos iniciales sin caducidad para todos los modelos, más igualación de recargas hasta $30.000. Producto real en vivo con IA central. Tarjeta no indicada en la página oficial",
+   "source_url": "https://runware.ai/startup-program"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "added",
+   "vendor": "Zendesk for Startups",
+   "summary_en": "Up to 2 years free for new Zendesk customers (exact months/agents depend on partner and funding stage, not fixed on the official registration page). Eligibility: externally funded Angel to Series B; up to 250 employees via partner referral, 50 without. Card requirement not stated on official page, so not counted as no-card",
+   "summary_zh": "新客户最高 2 年免费（具体月数/agent 数随 partner/融资情况，官网注册页未写死）。资格：已获外部融资 Angel 至 Series B；partner 推荐≤250 员工、非推荐≤50 员工。官网未说明绑卡，不计入免卡",
+   "summary_zh_tw": "新客戶最高 2 年免費（具體月數/agent 數隨 partner/融資情況，官網註冊頁未寫死）。資格：已獲外部融資 Angel 至 Series B；partner 推薦≤250 員工、非推薦≤50 員工。官網未說明綁卡，不計入免卡",
+   "summary_es": "Hasta 2 años gratis para clientes nuevos (meses/agentes según partner y financiación). Angel a Series B. Tarjeta no indicada en la página oficial",
+   "source_url": "https://www.zendesk.com/register/startups/?variant=magic_link"
   }
  ]
 }
