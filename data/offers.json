@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "note": "Verified 2026-12-13/14 against official vendor pages where possible. est_value_usd = estimated monthly-equivalent value for gamification/display only; one-time grants amortized. Barriers/region as stated on official pages; 'not stated' does not guarantee worldwide availability.",
  "offers": [
   {
@@ -11,7 +11,7 @@
     "coding"
    ],
    "est_value_usd": 15,
-   "url": "https://openrouter.ai/models?max_price=0",
+   "url": "https://openrouter.ai/settings/keys",
    "source_url": "https://openrouter.ai/models?max_price=0",
    "barriers": {
     "card_required": false,
@@ -117,7 +117,7 @@
     "coding"
    ],
    "est_value_usd": 10,
-   "url": "https://dash.cloudflare.com/",
+   "url": "https://dash.cloudflare.com/?to=/:account/ai/workers-ai",
    "source_url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
    "barriers": {
     "card_required": false,
@@ -224,7 +224,7 @@
     "Gemini"
    ],
    "est_value_usd": 40,
-   "url": "https://aistudio.google.com/rate-limit",
+   "url": "https://aistudio.google.com/apikey",
    "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
    "barriers": {
     "card_required": false,
@@ -1556,7 +1556,8 @@
     "text",
     "image",
     "audio",
-    "embedding"
+    "embedding",
+    "infra"
    ],
    "est_value_usd": 100,
    "url": "https://aws.amazon.com/startups/credits",
@@ -1587,7 +1588,8 @@
     "text",
     "image",
     "audio",
-    "embedding"
+    "embedding",
+    "infra"
    ],
    "est_value_usd": 100,
    "url": "https://www.microsoft.com/en-us/startups/apply",
@@ -1619,7 +1621,8 @@
     "image",
     "video",
     "audio",
-    "embedding"
+    "embedding",
+    "infra"
    ],
    "est_value_usd": 100,
    "url": "https://cloud.google.com/startup",
@@ -1650,7 +1653,8 @@
     "text",
     "image",
     "audio",
-    "embedding"
+    "embedding",
+    "infra"
    ],
    "est_value_usd": 100,
    "url": "https://www.cloudflare.com/forstartups/",
@@ -1764,7 +1768,9 @@
    "vendor": "Datadog for Startups",
    "quota": "Up to $100k credits / 1 year free; Series A or earlier, referral partner required",
    "category": "startup_program",
-   "categories": [],
+   "categories": [
+    "infra"
+   ],
    "est_value_usd": 100,
    "url": "https://www.datadoghq.com/partner/datadog-for-startups/",
    "source_url": "https://www.datadoghq.com/partner/datadog-for-startups/",
@@ -1790,7 +1796,8 @@
    "quota": "Up to $5,000 credits (12 months); founded <2yrs, raised <$5M, self-serve",
    "category": "startup_program",
    "categories": [
-    "coding"
+    "coding",
+    "infra"
    ],
    "est_value_usd": 100,
    "url": "https://sentry.io/for/startups/apply/",
@@ -1817,7 +1824,8 @@
    "quota": "1-6 months free Business Plan incl. AI credits (max $12,000); self-serve 3 months",
    "category": "startup_program",
    "categories": [
-    "text"
+    "text",
+    "infra"
    ],
    "est_value_usd": 50,
    "url": "https://www.notion.com/startups",
@@ -1843,7 +1851,9 @@
    "vendor": "PostHog for Startups",
    "quota": "$50,000 credits for 12 months + partner benefits; <2yrs, raised <$5m, self-serve",
    "category": "startup_program",
-   "categories": [],
+   "categories": [
+    "infra"
+   ],
    "est_value_usd": 100,
    "url": "https://posthog.com/startups",
    "source_url": "https://posthog.com/startups",
@@ -1869,7 +1879,8 @@
    "quota": "Up to $10,000 services over 12 months; incorporated ≤7yrs, raised <$15M, self-serve",
    "category": "startup_program",
    "categories": [
-    "search"
+    "search",
+    "infra"
    ],
    "est_value_usd": 100,
    "url": "https://www.algolia.com/industries/startups",
@@ -1955,7 +1966,8 @@
    "category": "startup_program",
    "categories": [
     "coding",
-    "text"
+    "text",
+    "infra"
    ],
    "models": [
     "Copilot"
@@ -1987,7 +1999,8 @@
    "categories": [
     "gpu",
     "text",
-    "coding"
+    "coding",
+    "infra"
    ],
    "est_value_usd": 100,
    "url": "https://vercel.com/startups/credits",
@@ -2014,7 +2027,8 @@
    "quota": "Pro discount + 50,000 monthly retained users free; early-stage, ≤$5M raised",
    "category": "startup_program",
    "categories": [
-    "coding"
+    "coding",
+    "infra"
    ],
    "est_value_usd": 10,
    "url": "https://clerk.com/startups",
@@ -2041,7 +2055,8 @@
    "quota": "Up to 1 year free Professional; ≤Series A, <20 employees, raised <$3M",
    "category": "startup_program",
    "categories": [
-    "coding"
+    "coding",
+    "infra"
    ],
    "est_value_usd": 25,
    "url": "https://www.convex.dev/startups",
@@ -2097,7 +2112,8 @@
    "categories": [
     "coding",
     "text",
-    "gpu"
+    "gpu",
+    "infra"
    ],
    "models": [
     "Copilot"
@@ -2131,7 +2147,8 @@
     "text",
     "image",
     "audio",
-    "embedding"
+    "embedding",
+    "infra"
    ],
    "est_value_usd": 8,
    "url": "https://azure.microsoft.com/en-us/free/students",
@@ -2158,7 +2175,8 @@
    "quota": "Free all IDEs license, 1 year renewable; accredited students, non-commercial",
    "category": "startup_program",
    "categories": [
-    "coding"
+    "coding",
+    "infra"
    ],
    "est_value_usd": 25,
    "url": "https://www.jetbrains.com/shop/eform/v2/students",
@@ -3489,7 +3507,8 @@
    "quota": "Free plan: 1 browser hour/month, 3 concurrent sessions (15-min max), 1,000 Search calls/month, 1,000 Fetch calls/month, 3 agent runs; no credit card needed (official docs)",
    "category": "renewable_credits",
    "categories": [
-    "search"
+    "search",
+    "infra"
    ],
    "est_value_usd": 5,
    "url": "https://www.browserbase.com/",
@@ -3516,7 +3535,8 @@
    "quota": "Hobby plan free: 50k units/month, 2 users, 30 days data access, no credit card (LLM observability/tracing, not model credits)",
    "category": "permanent_free",
    "categories": [
-    "text"
+    "text",
+    "infra"
    ],
    "est_value_usd": 4,
    "url": "https://cloud.langfuse.com/",
@@ -3576,7 +3596,8 @@
    "category": "startup_program",
    "categories": [
     "gpu",
-    "coding"
+    "coding",
+    "infra"
    ],
    "est_value_usd": 83,
    "url": "https://fly.io/startups/",
@@ -3603,7 +3624,8 @@
    "quota": "Cloud credits from $1,000 up to $50,000 for early-stage teams, application-based; tier criteria and expiry not stated on official page",
    "category": "startup_program",
    "categories": [
-    "gpu"
+    "gpu",
+    "infra"
    ],
    "est_value_usd": 83,
    "url": "https://www.civo.com/startups",
@@ -4431,7 +4453,8 @@
    "quota": "Up to $30k free compute credits (CPU + GPU instances) for early-stage startups; seed-stage, priority to accelerator members or $1M-$5M VC raised, bootstrapped may apply case-by-case; expiry not published",
    "category": "startup_program",
    "categories": [
-    "gpu"
+    "gpu",
+    "infra"
    ],
    "est_value_usd": 100,
    "url": "https://www.koyeb.com/pricing",
@@ -4518,7 +4541,8 @@
    "category": "startup_program",
    "categories": [
     "gpu",
-    "text"
+    "text",
+    "infra"
    ],
    "est_value_usd": 100,
    "url": "https://startup.ovhcloud.com/asia/",
@@ -4546,7 +4570,8 @@
    "category": "startup_program",
    "categories": [
     "gpu",
-    "text"
+    "text",
+    "infra"
    ],
    "est_value_usd": 100,
    "url": "https://www.scaleway.com/en/startup-program/",
@@ -4912,7 +4937,8 @@
    "quota": "$250 credit for new customers; add a card within 21 days of signup to activate (official docs), valid until end of following month; usable on all Civo services incl. GPU",
    "category": "one_time_trial",
    "categories": [
-    "gpu"
+    "gpu",
+    "infra"
    ],
    "est_value_usd": 21,
    "url": "https://www.civo.com/",
@@ -5139,7 +5165,8 @@
    "category": "startup_program",
    "categories": [
     "embedding",
-    "text"
+    "text",
+    "infra"
    ],
    "est_value_usd": 0,
    "url": "https://www.mongodb.com/lp/solutions/startups/register",
@@ -5252,7 +5279,8 @@
    "categories": [
     "text",
     "coding",
-    "embedding"
+    "embedding",
+    "infra"
    ],
    "est_value_usd": 100,
    "url": "https://www.databricks.com/product/startups",
@@ -5280,7 +5308,8 @@
    "category": "startup_program",
    "categories": [
     "audio",
-    "text"
+    "text",
+    "infra"
    ],
    "est_value_usd": 100,
    "url": "https://developer.vonage.com/en/startups",
@@ -5336,7 +5365,8 @@
    "quota": "Up to 12 months free on the Startup plan (Essentials features), up to 30,000 customer profiles at no cost, no card required. Raised less than $10M total and never previously a Customer.io customer",
    "category": "startup_program",
    "categories": [
-    "text"
+    "text",
+    "infra"
    ],
    "est_value_usd": 50,
    "url": "https://customer.io/solutions/startups",
@@ -5364,7 +5394,8 @@
    "category": "startup_program",
    "categories": [
     "text",
-    "coding"
+    "coding",
+    "infra"
    ],
    "est_value_usd": 50,
    "url": "https://amplitude.com/startups-program-2",
@@ -5392,7 +5423,8 @@
    "category": "startup_program",
    "categories": [
     "text",
-    "audio"
+    "audio",
+    "infra"
    ],
    "est_value_usd": 50,
    "url": "https://www.intercom.com/startups-program",
@@ -5420,7 +5452,8 @@
    "category": "startup_program",
    "categories": [
     "image",
-    "coding"
+    "coding",
+    "infra"
    ],
    "est_value_usd": 25,
    "url": "https://figma.com/education/apply",
@@ -5449,7 +5482,8 @@
    "categories": [
     "embedding",
     "search",
-    "text"
+    "text",
+    "infra"
    ],
    "est_value_usd": 5,
    "url": "https://app.pinecone.io",
@@ -5478,7 +5512,8 @@
    "categories": [
     "embedding",
     "search",
-    "text"
+    "text",
+    "infra"
    ],
    "est_value_usd": 5,
    "url": "https://console.weaviate.cloud",
@@ -5506,7 +5541,8 @@
    "category": "permanent_free",
    "categories": [
     "embedding",
-    "search"
+    "search",
+    "infra"
    ],
    "est_value_usd": 12,
    "url": "https://cloud.zilliz.com/signup",
@@ -5565,7 +5601,8 @@
    "category": "renewable_credits",
    "categories": [
     "image",
-    "video"
+    "video",
+    "infra"
    ],
    "est_value_usd": 10,
    "url": "https://cloudinary.com/users/register_free",
@@ -5593,7 +5630,8 @@
    "category": "permanent_free",
    "categories": [
     "search",
-    "text"
+    "text",
+    "infra"
    ],
    "est_value_usd": 5,
    "url": "https://dashboard.algolia.com/users/sign_up",
@@ -5622,7 +5660,8 @@
    "categories": [
     "search",
     "text",
-    "coding"
+    "coding",
+    "infra"
    ],
    "est_value_usd": 5,
    "url": "https://console.apify.com/sign-up",
@@ -5734,7 +5773,8 @@
    "category": "permanent_free",
    "categories": [
     "gpu",
-    "coding"
+    "coding",
+    "infra"
    ],
    "est_value_usd": 10,
    "url": "https://signup.oraclecloud.com",
@@ -5845,7 +5885,8 @@
    "quota": "Free tier $0: 10K queries/updates per day, 1GB data, 200M vectors x dimensions, up to 1,536 dimensions and 100 namespaces. Official page states no credit card required; adding a card upgrades to pay-as-you-go, so do not add one",
    "category": "permanent_free",
    "categories": [
-    "embedding"
+    "embedding",
+    "infra"
    ],
    "est_value_usd": 5,
    "url": "https://console.upstash.com/",
@@ -5872,7 +5913,8 @@
    "quota": "Free forever single-node cluster: 0.5 vCPU / 1GB RAM / 4GB disk (roughly 1M 768-dim vectors); idle clusters pause after 1 week and are deleted after 4 weeks. Credit card required in Billing Details to create the free cluster, per official page",
    "category": "permanent_free",
    "categories": [
-    "embedding"
+    "embedding",
+    "infra"
    ],
    "est_value_usd": 5,
    "url": "https://cloud.qdrant.io/signup",
@@ -6121,7 +6163,8 @@
    "quota": "Free first year of the Startup Plan (officially valued at $145,000): 1B events/year, 1M Session Replays, full product suite. Eligibility: founded under 5 years ago, at most $8M raised, never on a paid plan or prior Mixpanel offer; start sending data within 90 days of acceptance. Official blog states no credit card to sign up",
    "category": "startup_program",
    "categories": [
-    "coding"
+    "coding",
+    "infra"
    ],
    "est_value_usd": 100,
    "url": "https://mixpanel.com/startups-apply/",
@@ -6148,7 +6191,8 @@
    "quota": "100% off monthly Team/Business plans for 1 year (value up to $60k), 25% off year 2. Eligibility: bootstrapped to Series A, under $10M raised, founded under 10 years, new customers on monthly Team/Business. Card required: upgrade and enter card first (official docs say not charged immediately), discount applies at end of first billing cycle, so a delayed/rejected application can be billed normally",
    "category": "startup_program",
    "categories": [
-    "coding"
+    "coding",
+    "infra"
    ],
    "est_value_usd": 100,
    "url": "https://retool.com/startups",
@@ -6176,7 +6220,8 @@
    "category": "startup_program",
    "categories": [
     "image",
-    "coding"
+    "coding",
+    "infra"
    ],
    "est_value_usd": 50,
    "url": "https://miro.com/startups/apply/",
@@ -6233,7 +6278,8 @@
    "category": "startup_program",
    "categories": [
     "text",
-    "coding"
+    "coding",
+    "infra"
    ],
    "est_value_usd": 100,
    "url": "https://www.zendesk.com/register/startups/?variant=magic_link",
@@ -6262,7 +6308,8 @@
    "categories": [
     "coding",
     "text",
-    "image"
+    "image",
+    "infra"
    ],
    "est_value_usd": 100,
    "url": "https://offers.hubspot.com/gtm-tech-stack-2026",
@@ -6293,7 +6340,8 @@
    "categories": [
     "audio",
     "video",
-    "text"
+    "text",
+    "infra"
    ],
    "est_value_usd": 50,
    "url": "https://livekit.com/startups",
@@ -6348,7 +6396,9 @@
    "vendor": "Aiven for Startups",
    "quota": "$12,000-$100,000 in Aiven credits over 12 months, tier by stage/funding. Eligibility: founded within 7 years, external funding pre-seed to Series B (unfunded only via partner accelerator/incubator), VC/ecosystem-partner affiliation proof, company website and business email. Card requirement not stated on official page, so not counted as no-card",
    "category": "startup_program",
-   "categories": [],
+   "categories": [
+    "infra"
+   ],
    "est_value_usd": 50,
    "url": "https://aiven.io/startups",
    "source_url": "https://aiven.io/startups",
@@ -6373,7 +6423,9 @@
    "vendor": "Auth0 for Startups",
    "quota": "1 year of B2B Professional plan free, up to 100,000 MAU. Eligibility: venture-backed with <$5M funding, <$1M ARR, incorporated <2 years ago, not an existing paid Auth0/Okta customer. Card requirement not stated on official page, so not counted as no-card",
    "category": "startup_program",
-   "categories": [],
+   "categories": [
+    "infra"
+   ],
    "est_value_usd": 50,
    "url": "https://auth0.com/startups",
    "source_url": "https://auth0.com/startups",
@@ -6484,7 +6536,8 @@
    "category": "startup_program",
    "categories": [
     "text",
-    "coding"
+    "coding",
+    "infra"
    ],
    "est_value_usd": 50,
    "url": "https://www.langchain.com/startups",
@@ -6788,7 +6841,8 @@
    "category": "permanent_free",
    "categories": [
     "text",
-    "search"
+    "search",
+    "infra"
    ],
    "est_value_usd": 5,
    "url": "https://twelvedata.com/register",
@@ -6926,9 +6980,11 @@
    "vendor": "Railway",
    "quota": "Free plan $0/month with $5 of resource usage every month, no credit card, resets each billing cycle with no rollover; 1 project, up to 3 services, 1 vCPU / 0.5 GB RAM per service, services sleep when idle. New accounts also get a one-time $5 trial grant for 30 days",
    "category": "renewable_credits",
-   "categories": [],
+   "categories": [
+    "infra"
+   ],
    "est_value_usd": 5,
-   "url": "https://railway.com",
+   "url": "https://railway.com/login",
    "source_url": "https://docs.railway.com/pricing/free-plan",
    "barriers": {
     "card_required": false,
@@ -6951,7 +7007,9 @@
    "vendor": "Render for Startups",
    "quota": "Startup credits valid 1 year from approval: Prototype $500, Build $2,500 (up to $5K via partner), Scale $10K (under $1M funding) / $25K ($1M+), AI $100K. Build/Scale/AI tiers go through a registered accelerator or VC partner. Card requirement not stated on official page, so not counted as no-card",
    "category": "startup_program",
-   "categories": [],
+   "categories": [
+    "infra"
+   ],
    "est_value_usd": 50,
    "url": "https://render.com/startups",
    "source_url": "https://render.com/startups",
@@ -6976,7 +7034,9 @@
    "vendor": "Netlify",
    "quota": "Free plan $0 forever with a 300-credit monthly limit covering production deploys, compute, bandwidth and web requests; add-on credits are not available on Free. Card requirement not stated on official pricing page, so not counted as no-card",
    "category": "renewable_credits",
-   "categories": [],
+   "categories": [
+    "infra"
+   ],
    "est_value_usd": 2,
    "url": "https://app.netlify.com/signup",
    "source_url": "https://www.netlify.com/pricing/",
@@ -7001,7 +7061,9 @@
    "vendor": "Turso",
    "quota": "Free plan $0/month, no credit card required: 100 databases, 5 GB storage, 500M rows read and 10M rows written per month, 3 GB syncs, 1-day point-in-time restore. Exceeding any single limit blocks databases until upgrade or next cycle",
    "category": "permanent_free",
-   "categories": [],
+   "categories": [
+    "infra"
+   ],
    "est_value_usd": 0,
    "url": "https://app.turso.tech/signup",
    "source_url": "https://turso.tech/pricing?frequency=monthly",
@@ -7026,7 +7088,9 @@
    "vendor": "Supabase",
    "quota": "Free plan: 2 active free projects, each with a 500 MB database on shared CPU / 500 MB RAM; free projects pause after about a week of low activity. Card requirement not stated on official pages checked, so not counted as no-card",
    "category": "permanent_free",
-   "categories": [],
+   "categories": [
+    "infra"
+   ],
    "est_value_usd": 0,
    "url": "https://supabase.com/dashboard",
    "source_url": "https://supabase.com/kb/faqs/platform/database-only-cost",
@@ -7051,7 +7115,9 @@
    "vendor": "Supabase via AWS Activate",
    "quota": "$300 in Supabase credits through AWS Activate for eligible startups: VC-backed with less than $5M total funding and an active AWS account; applications reviewed within 5 business days. Card requirement not stated on official offer page, so not counted as no-card",
    "category": "startup_program",
-   "categories": [],
+   "categories": [
+    "infra"
+   ],
    "est_value_usd": 50,
    "url": "https://supabase.com/go/aws-activate-offer",
    "source_url": "https://supabase.com/go/aws-activate-offer",
@@ -7078,7 +7144,8 @@
    "category": "permanent_free",
    "categories": [
     "search",
-    "text"
+    "text",
+    "infra"
    ],
    "est_value_usd": 5,
    "url": "https://www.alphavantage.co/support/#api-key",
@@ -7158,7 +7225,9 @@
    "vendor": "Prisma Postgres",
    "quota": "Free plan $0 forever, no credit card: 200K operations per month, 2 GB storage, 50 databases, 12-hour point-in-time recovery, no daily backups on Free",
    "category": "permanent_free",
-   "categories": [],
+   "categories": [
+    "infra"
+   ],
    "est_value_usd": 0,
    "url": "https://console.prisma.io/sign-up",
    "source_url": "https://www.prisma.io/pricing",
@@ -7183,7 +7252,9 @@
    "vendor": "Neon",
    "quota": "Free plan $0, no credit card required: 100 projects, 100 CU-hours per project per month, 1 GB storage per project (20 GB account-wide), 5 GB egress per project, scale-to-zero. Note: AI Gateway on Free needs a card and prepaid credits",
    "category": "permanent_free",
-   "categories": [],
+   "categories": [
+    "infra"
+   ],
    "est_value_usd": 0,
    "url": "https://console.neon.tech/signup",
    "source_url": "https://neon.com/pricing",
@@ -7208,7 +7279,9 @@
    "vendor": "Firebase Spark",
    "quota": "Spark plan is no-cost and needs no payment information: Firestore free quota includes 1 GiB stored data, 50K reads/day, 20K writes/day, 20K deletes/day and 10 GiB/month egress; Auth no-cost tier covers 50K MAU",
    "category": "permanent_free",
-   "categories": [],
+   "categories": [
+    "infra"
+   ],
    "est_value_usd": 0,
    "url": "https://console.firebase.google.com",
    "source_url": "https://firebase.google.com/pricing",
@@ -7315,7 +7388,8 @@
    "quota": "Free plan never asks for payment details: 100 requests per day, up to 10 articles per request, 12-hour delay, last 30 days of history, 1 request/second, CORS localhost only. Personal, academic and non-commercial use only",
    "category": "permanent_free",
    "categories": [
-    "search"
+    "search",
+    "infra"
    ],
    "est_value_usd": 5,
    "url": "https://gnews.io/register",
@@ -7336,6 +7410,561 @@
    "description_zh": "Free 计划从不要求支付信息：100 请求/天、每请求最多 10 篇、12 小时延迟、近 30 天历史、1 请求/秒、CORS 仅 localhost。仅限个人/学术/非商用",
    "description_zh_tw": "Free 計劃從不要求支付資訊：100 請求/天、每請求最多 10 篇、12 小時延遲、近 30 天曆史、1 請求/秒、CORS 僅 localhost。僅限個人/學術/非商用",
    "description_es": "Plan Free sin datos de pago nunca: 100 peticiones al día, 10 artículos por petición, retraso de 12 h, 30 días de historial, 1 petición/s, CORS solo localhost. Uso personal/académico no comercial"
+  },
+  {
+   "vendor": "SpeechifyAI",
+   "quota": "Free $0/month TTS API: 500K characters/month (333K on Simba 3.5), commercial use included, pauses until next month when used up, no credit card",
+   "category": "permanent_free",
+   "categories": [
+    "audio",
+    "text"
+   ],
+   "est_value_usd": 5,
+   "url": "https://platform.speechify.ai/signup",
+   "source_url": "https://speechify.ai/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "免费 TTS API 每月 50 万字符（Simba 3.5 为 33.3 万），含商用，用完暂停到下月，不绑卡",
+   "description_zh_tw": "免費 TTS API 每月 50 萬字元（Simba 3.5 為 33.3 萬），含商用，用完暫停到下月，不綁卡",
+   "description_es": "API TTS gratuita: 500.000 caracteres/mes (333.000 con Simba 3.5), uso comercial incluido, sin tarjeta"
+  },
+  {
+   "vendor": "Valyu",
+   "quota": "Free search credits every month: work email 2,000 credits/month with no card, personal/university email 1,000/month (card needed after first month); 1 credit = web search returning 10 results, unused credits do not roll over",
+   "category": "renewable_credits",
+   "categories": [
+    "search",
+    "text"
+   ],
+   "est_value_usd": 12,
+   "url": "https://platform.valyu.ai/",
+   "source_url": "https://docs.valyu.ai/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "每月免费搜索 credits：工作邮箱 2,000/月免绑卡，个人/大学邮箱 1,000/月（次月起需绑卡）；1 credit = 一次 10 结果网页搜索，不结转",
+   "description_zh_tw": "每月免費搜尋 credits：工作郵箱 2,000/月免綁卡，個人/大學郵箱 1,000/月（次月起需綁卡）；1 credit = 一次 10 結果網頁搜尋，不結轉",
+   "description_es": "Créditos de búsqueda gratis al mes: correo laboral 2.000/mes sin tarjeta, personal/universitario 1.000/mes; 1 crédito = búsqueda web de 10 resultados, sin acumulación"
+  },
+  {
+   "vendor": "TinyFish",
+   "quota": "Hobby free: TinySearch 500 requests/hour and TinyFetch 1,000 URLs/day free, resets 00:00 UTC, no credit card to get started; new accounts also start with $8 in Wallet funds",
+   "category": "permanent_free",
+   "categories": [
+    "search",
+    "text"
+   ],
+   "est_value_usd": 15,
+   "url": "https://agent.tinyfish.ai/sign-up",
+   "source_url": "https://www.tinyfish.ai/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "Hobby 免费：搜索 500 次/小时、抓取 1,000 URL/天，UTC 零点重置，不绑卡；新账号另送 $8 Wallet",
+   "description_zh_tw": "Hobby 免費：搜尋 500 次/小時、抓取 1,000 URL/天，UTC 零點重置，不綁卡；新賬號另送 $8 Wallet",
+   "description_es": "Hobby gratis: búsqueda 500/hora y extracción 1.000 URL/día, reinicio 00:00 UTC, sin tarjeta; cuentas nuevas con $8 de saldo"
+  },
+  {
+   "vendor": "Nanonets",
+   "quota": "$50 in free credits to start automating document extraction, no card required, credits never expire, API access included; then Starter $100/month",
+   "category": "one_time_trial",
+   "categories": [
+    "text",
+    "image"
+   ],
+   "est_value_usd": 5,
+   "url": "https://accounts.nanonets.com/signup",
+   "source_url": "https://nanonets.com/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "新账号 $50 免费 credits 做文档抽取，含 API 访问，不过期，不绑卡；之后 Starter $100/月",
+   "description_zh_tw": "新賬號 $50 免費 credits 做文件抽取，含 API 訪問，不過期，不綁卡；之後 Starter $100/月",
+   "description_es": "$50 en créditos gratis para extracción documental con API, sin tarjeta y sin vencimiento"
+  },
+  {
+   "vendor": "Mindee",
+   "quota": "14-day free trial of document OCR API with up to 200 credits, API calls and all model types included, no credit card required",
+   "category": "one_time_trial",
+   "categories": [
+    "text",
+    "image"
+   ],
+   "est_value_usd": 2,
+   "url": "https://app.mindee.com",
+   "source_url": "https://www.mindee.com/tools/image-to-json-converter",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "文档 OCR API 14 天免费试用含 200 credits，可调 API，不绑卡",
+   "description_zh_tw": "文件 OCR API 14 天免費試用含 200 credits，可調 API，不綁卡",
+   "description_es": "API OCR de documentos: prueba gratuita de 14 días con 200 créditos, sin tarjeta"
+  },
+  {
+   "vendor": "Photoroom API",
+   "quota": "Sandbox: up to 1,000 free Image Editing API calls a month with watermark on output, no card needed — for testing the full integration, not production use",
+   "category": "renewable_credits",
+   "categories": [
+    "image"
+   ],
+   "est_value_usd": 5,
+   "url": "https://app.photoroom.com/api-dashboard",
+   "source_url": "https://www.photoroom.com/api/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "沙盒每月 1,000 次免费图片编辑 API 调用（输出带水印），供测全流程非生产用，不绑卡",
+   "description_zh_tw": "沙盒每月 1,000 次免費圖片編輯 API 呼叫（輸出帶水印），供測全流程非生產用，不綁卡",
+   "description_es": "Sandbox: 1.000 llamadas gratis al mes a la API de edición de imágenes (con marca de agua), sin tarjeta"
+  },
+  {
+   "vendor": "Claid.ai",
+   "quota": "Free trial: 50 web credits plus 50 API credits for product-image AI (background removal, AI scenes, upscaling), no credit card required",
+   "category": "one_time_trial",
+   "categories": [
+    "image",
+    "video"
+   ],
+   "est_value_usd": 1,
+   "url": "https://claid.ai/signup",
+   "source_url": "https://claid.ai/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "免费试用送网页 50 + API 50 credits（商品图抠图/AI 场景/超分），不绑卡",
+   "description_zh_tw": "免費試用送網頁 50 + API 50 credits（商品圖摳圖/AI 場景/超分），不綁卡",
+   "description_es": "Prueba gratuita: 50 créditos web + 50 créditos de API para fotos de producto, sin tarjeta"
+  },
+  {
+   "vendor": "Bria AI",
+   "quota": "Free: 100 free generations, access to all models by API/MCP/SDK, 10 requests/min, no credit card needed",
+   "category": "one_time_trial",
+   "categories": [
+    "image",
+    "video",
+    "embedding"
+   ],
+   "est_value_usd": 1,
+   "url": "https://platform.bria.ai/console/account/api-keys",
+   "source_url": "https://bria.ai/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "免费 100 次生成，全模型 API 可用，10 请求/分钟，不绑卡",
+   "description_zh_tw": "免費 100 次生成，全模型 API 可用，10 請求/分鐘，不綁卡",
+   "description_es": "100 generaciones gratis, todos los modelos por API, 10 peticiones/min, sin tarjeta"
+  },
+  {
+   "vendor": "Epochal",
+   "quota": "$10 free credit every month for Live Search/Fetch and Time Portal, no card; hosted MCP allows 200 live requests/day without an account",
+   "category": "renewable_credits",
+   "categories": [
+    "search",
+    "infra"
+   ],
+   "est_value_usd": 10,
+   "url": "https://console.epochal.com/",
+   "source_url": "https://epochal.com/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "每月 $10 免费额度（Live Search/Fetch + Time Portal），免绑卡；免账号 hosted MCP 每天 200 次实时请求",
+   "description_zh_tw": "每月 $10 免費額度（Live Search/Fetch + Time Portal），免綁卡；免賬號 hosted MCP 每天 200 次實時請求",
+   "description_es": "$10 de crédito gratis al mes (Live Search/Fetch + Time Portal), sin tarjeta; MCP alojado con 200 solicitudes en vivo/día sin cuenta"
+  },
+  {
+   "vendor": "SignalShelf",
+   "quota": "1,000 free credits on sign-up (plus 5,000 more to earn), no card, credits never expire; most endpoints cost 1 credit and failed calls are free",
+   "category": "one_time_trial",
+   "categories": [
+    "search"
+   ],
+   "est_value_usd": 1,
+   "url": "https://signalshelf.dev/",
+   "source_url": "https://signalshelf.dev/",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "注册送 1,000 免费 credits（另有 5,000 可赚取），免绑卡，永不过期；多数接口 1 credit/次，失败不扣费",
+   "description_zh_tw": "註冊送 1,000 免費 credits（另有 5,000 可賺取），免綁卡，永不過期；多數介面 1 credit/次，失敗不扣費",
+   "description_es": "1.000 créditos gratis al registrarse (+5.000 más por ganar), sin tarjeta, nunca caducan; la mayoría de endpoints cuesta 1 crédito"
+  },
+  {
+   "vendor": "Altare",
+   "quota": "Always Free hosting: 1 app, 4 GiB RAM, 125% CPU, 15 GiB disk, 10 GB object storage, 1 GB KV, one Postgres/MySQL/Valkey each, no expiry and no card. AI Token Plan is NOT included on the free plan",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 5,
+   "url": "https://console.altare.gg",
+   "source_url": "https://altare.gg/en/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "Always Free 托管：1 应用、4 GiB 内存、125% CPU、15 GiB 磁盘、10 GB 对象存储、1 GB KV、Postgres/MySQL/Valkey 各 1，无到期免绑卡。免费档不含 AI Token Plan",
+   "description_zh_tw": "Always Free 託管：1 應用、4 GiB 記憶體、125% CPU、15 GiB 磁碟、10 GB 物件儲存、1 GB KV、Postgres/MySQL/Valkey 各 1，無到期免綁卡。免費檔不含 AI Token Plan",
+   "description_es": "Alojamiento Always Free: 1 app, 4 GiB RAM, 125% CPU, 15 GiB disco, 10 GB objetos, 1 GB KV, sin caducidad ni tarjeta. No incluye Token Plan de IA"
+  },
+  {
+   "vendor": "Hoody",
+   "quota": "Free server $0, no card: up to 3 Linux computers sharing 2 cores / 3 GB RAM / 20 GB disk at 10 Mbit/s, plus Hoody AI free models with per-server limits (exact numbers not published); one Free per person, subject to eligibility and capacity",
+   "category": "permanent_free",
+   "categories": [
+    "infra",
+    "text",
+    "audio",
+    "search"
+   ],
+   "est_value_usd": 5,
+   "url": "https://hoody.com/",
+   "source_url": "https://hoody.com/pricing/",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "免费服务器 $0 免绑卡：最多 3 台 Linux 共享 2 核/3 GB/20 GB、10 Mbit/s；Hoody AI 免费模型按服务器限额（数字未公开）；每人一个，视资格与容量",
+   "description_zh_tw": "免費伺服器 $0 免綁卡：最多 3 臺 Linux 共享 2 核/3 GB/20 GB、10 Mbit/s；Hoody AI 免費模型按伺服器限額（數字未公開）；每人一個，視資格與容量",
+   "description_es": "Servidor gratis $0 sin tarjeta: hasta 3 Linux que comparten 2 núcleos/3 GB/20 GB, 10 Mbit/s; modelos Hoody AI gratis con límites por servidor; uno por persona"
+  },
+  {
+   "vendor": "Tencent WorkBuddy Code (CodeBuddy)",
+   "quota": "Free plan: 100 Credits/month on selected models (Hy4/Hy3/DeepSeek/GLM/Kimi, no GPT/Gemini/Grok) plus 250 welcome Credits for new users (14-day validity) and 25 Credits/day check-in. Card requirement not stated on official page, so not counted as no-card",
+   "category": "renewable_credits",
+   "categories": [
+    "coding",
+    "text"
+   ],
+   "est_value_usd": 2,
+   "url": "https://www.codebuddy.ai/pricing",
+   "source_url": "https://www.workbuddy.ai/docs/ide/Account/Subscription",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "免费档每月 100 Credits（限 Hy4/Hy3/DeepSeek/GLM/Kimi，不含 GPT/Gemini/Grok）+ 新用户 250 欢迎 Credits（14 天）+ 每日签到 25。官网未明示绑卡，不计免卡",
+   "description_zh_tw": "免費檔每月 100 Credits（限 Hy4/Hy3/DeepSeek/GLM/Kimi，不含 GPT/Gemini/Grok）+ 新使用者 250 歡迎 Credits（14 天）+ 每日簽到 25。官網未明示綁卡，不計免卡",
+   "description_es": "Plan gratuito: 100 créditos/mes en modelos seleccionados (Hy4/Hy3/DeepSeek/GLM/Kimi) + 250 de bienvenida (14 días) + 25/día. Tarjeta no indicada"
+  },
+  {
+   "vendor": "Moore Threads Coding Plan",
+   "quota": "Free trial 30 days, 100 spots released daily, usage comparable to Lite Plan (¥120/quarter), GLM-4.7, works with Claude Code/Cursor/OpenCode. Card requirement not stated on official page, so not counted as no-card",
+   "category": "one_time_trial",
+   "categories": [
+    "coding",
+    "text"
+   ],
+   "est_value_usd": 5,
+   "url": "https://code.mthreads.com",
+   "source_url": "https://code.mthreads.com",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "China (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "免费试用 30 天，每日限量 100 名，用量与 Lite 套餐（¥120/季度）相当，GLM-4.7，兼容 Claude Code/Cursor/OpenCode。官网未明示绑卡，不计免卡",
+   "description_zh_tw": "免費試用 30 天，每日限量 100 名，用量與 Lite 套餐（¥120/季度）相當，GLM-4.7，相容 Claude Code/Cursor/OpenCode。官網未明示綁卡，不計免卡",
+   "description_es": "Prueba gratuita de 30 días, 100 plazas al día, uso comparable al plan Lite (¥120/trimestre), GLM-4.7. Tarjeta no indicada"
+  },
+  {
+   "vendor": "360 AI Platform",
+   "quota": "¥50 free credit for new users on registration, usable for the 360 search API (from ¥12 per 1,000 queries). Card requirement not stated on official page, so not counted as no-card",
+   "category": "one_time_trial",
+   "categories": [
+    "search",
+    "text"
+   ],
+   "est_value_usd": 2,
+   "url": "https://ai.360.com/platform",
+   "source_url": "https://skillhub.360.com/skills/360-web-search",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "China (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "新注册赠 ¥50 体验金，可用于 360 搜索 API（¥12/千次起）。官网未明示绑卡，不计免卡",
+   "description_zh_tw": "新註冊贈 ¥50 體驗金，可用於 360 搜尋 API（¥12/千次起）。官網未明示綁卡，不計免卡",
+   "description_es": "¥50 de crédito gratis para nuevos usuarios, para la API de búsqueda de 360 (desde ¥12/1.000 consultas). Tarjeta no indicada"
+  },
+  {
+   "vendor": "Grafana Cloud",
+   "quota": "Free forever, no credit card required: 10k metrics billable series, 50 GB each logs/traces/profiles, 3 active users, 500 k6 virtual user hours, 14-day retention",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 10,
+   "url": "https://grafana.com/auth/sign-up/create-user",
+   "source_url": "https://grafana.com/get/",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "永久免费免绑卡：1 万指标序列、日志/链路/性能各 50 GB、3 活跃用户、500 k6 虚拟用户小时，保留 14 天",
+   "description_zh_tw": "永久免費免綁卡：1 萬指標序列、日誌/鏈路/效能各 50 GB、3 活躍使用者、500 k6 虛擬使用者小時，保留 14 天",
+   "description_es": "Gratis para siempre sin tarjeta: 10k series de métricas, 50 GB de logs/trazas/perfiles, 3 usuarios, retención 14 días"
+  },
+  {
+   "vendor": "Appwrite Cloud",
+   "quota": "Free plan: serverless TablesDB, auth for 75,000 monthly active users, storage, functions and hosting included. Card requirement not stated on official pricing page, so not counted as no-card",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 10,
+   "url": "https://cloud.appwrite.io",
+   "source_url": "https://appwrite.io/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "免费版：无服务器 TablesDB、75,000 月活认证、存储/函数/托管。官网定价页未明示绑卡，不计免卡",
+   "description_zh_tw": "免費版：無伺服器 TablesDB、75,000 月活認證、儲存/函式/託管。官網定價頁未明示綁卡，不計免卡",
+   "description_es": "Plan gratuito: TablesDB serverless, autenticación para 75.000 MAU, almacenamiento, funciones y hosting. Tarjeta no indicada"
+  },
+  {
+   "vendor": "Resend",
+   "quota": "Free-forever plan: 3,000 emails/month (max 100/day), 3 domains, 3 inboxes, 10,000 automation runs, 30-day retention. Card requirement not stated on official pricing page, so not counted as no-card",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 5,
+   "url": "https://resend.com/signup",
+   "source_url": "https://resend.com/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "永久免费：3,000 封邮件/月（上限 100/天）、3 域名、3 收件箱、10,000 次自动化，保留 30 天。官网未明示绑卡，不计免卡",
+   "description_zh_tw": "永久免費：3,000 封郵件/月（上限 100/天）、3 域名、3 收件箱、10,000 次自動化，保留 30 天。官網未明示綁卡，不計免卡",
+   "description_es": "Plan gratuito permanente: 3.000 correos/mes (máx. 100/día), 3 dominios, 10.000 automatizaciones. Tarjeta no indicada"
+  },
+  {
+   "vendor": "Axiom",
+   "quota": "Personal plan $0/month permanent, no credit card required: 500 GB/month data loading, 10 GB-hours query compute, 25 GB storage, 30-day retention",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 10,
+   "url": "https://axiom.co/pricing",
+   "source_url": "https://axiom.co/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "Personal 版永久 $0/月免绑卡：500 GB/月数据加载、10 GB-小时查询、25 GB 存储，保留 30 天",
+   "description_zh_tw": "Personal 版永久 $0/月免綁卡：500 GB/月資料載入、10 GB-小時查詢、25 GB 儲存，保留 30 天",
+   "description_es": "Plan Personal $0/mes permanente sin tarjeta: 500 GB/mes de carga, 10 GB-horas de consultas, 25 GB, retención 30 días"
+  },
+  {
+   "vendor": "CockroachDB Cloud",
+   "quota": "$400 in free trial credits for a new organization's first account, no credit card required for the trial; Basic clusters also get $15/month free resource use (that part requires a payment method)",
+   "category": "one_time_trial",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 20,
+   "url": "https://cockroachlabs.cloud/signup",
+   "source_url": "https://docs.cockroachlabs.com/docs/cockroachcloud/free-trial",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Global (not stated on official page)",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "新组织首个账号 $400 免费试用额度，试用免绑卡；Basic 集群另有 $15/月免费资源（该部分需绑卡）",
+   "description_zh_tw": "新組織首個賬號 $400 免費試用額度，試用免綁卡；Basic 叢集另有 $15/月免費資源（該部分需綁卡）",
+   "description_es": "$400 en créditos de prueba para la primera cuenta de una organización nueva, sin tarjeta; Basic: $15/mes gratis (requiere método de pago)"
   }
  ]
 }

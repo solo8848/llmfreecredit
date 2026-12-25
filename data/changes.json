@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "note": "Provider change timeline. Daily ops appends verified added/changed/expired entries here (date, type, vendor, summary_en, summary_zh, summary_zh_tw, before/after + before_zh/after_zh + before_zh_tw/after_zh_tw, source_url). Chinese fields must be full translations, never English body with a Chinese prefix. Only facts verified against official vendor pages; before/after omitted when unknown.",
  "changes": [
   {
@@ -2313,6 +2313,206 @@
    "summary_zh_tw": "Free 計劃從不要求支付資訊：100 請求/天、每請求最多 10 篇、12 小時延遲、近 30 天曆史、1 請求/秒、CORS 僅 localhost。僅限個人/學術/非商用",
    "summary_es": "Plan Free sin datos de pago nunca: 100 peticiones al día, 10 artículos por petición, retraso de 12 h, 30 días de historial, 1 petición/s, CORS solo localhost. Uso personal/académico no comercial",
    "source_url": "https://gnews.io/faq"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "added",
+   "vendor": "SpeechifyAI",
+   "summary_en": "Free $0/month TTS API: 500K characters/month (333K on Simba 3.5), commercial use included, pauses until next month when used up, no credit card",
+   "summary_zh": "免费 TTS API 每月 50 万字符（Simba 3.5 为 33.3 万），含商用，用完暂停到下月，不绑卡",
+   "summary_zh_tw": "免費 TTS API 每月 50 萬字元（Simba 3.5 為 33.3 萬），含商用，用完暫停到下月，不綁卡",
+   "summary_es": "API TTS gratuita: 500.000 caracteres/mes (333.000 con Simba 3.5), uso comercial incluido, sin tarjeta",
+   "source_url": "https://speechify.ai/pricing"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "added",
+   "vendor": "Valyu",
+   "summary_en": "Free search credits every month: work email 2,000 credits/month with no card, personal/university email 1,000/month (card needed after first month); 1 credit = web search returning 10 results, unused credits do not roll over",
+   "summary_zh": "每月免费搜索 credits：工作邮箱 2,000/月免绑卡，个人/大学邮箱 1,000/月（次月起需绑卡）；1 credit = 一次 10 结果网页搜索，不结转",
+   "summary_zh_tw": "每月免費搜尋 credits：工作郵箱 2,000/月免綁卡，個人/大學郵箱 1,000/月（次月起需綁卡）；1 credit = 一次 10 結果網頁搜尋，不結轉",
+   "summary_es": "Créditos de búsqueda gratis al mes: correo laboral 2.000/mes sin tarjeta, personal/universitario 1.000/mes; 1 crédito = búsqueda web de 10 resultados, sin acumulación",
+   "source_url": "https://docs.valyu.ai/pricing"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "added",
+   "vendor": "TinyFish",
+   "summary_en": "Hobby free: TinySearch 500 requests/hour and TinyFetch 1,000 URLs/day free, resets 00:00 UTC, no credit card to get started; new accounts also start with $8 in Wallet funds",
+   "summary_zh": "Hobby 免费：搜索 500 次/小时、抓取 1,000 URL/天，UTC 零点重置，不绑卡；新账号另送 $8 Wallet",
+   "summary_zh_tw": "Hobby 免費：搜尋 500 次/小時、抓取 1,000 URL/天，UTC 零點重置，不綁卡；新賬號另送 $8 Wallet",
+   "summary_es": "Hobby gratis: búsqueda 500/hora y extracción 1.000 URL/día, reinicio 00:00 UTC, sin tarjeta; cuentas nuevas con $8 de saldo",
+   "source_url": "https://www.tinyfish.ai/pricing"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "added",
+   "vendor": "Nanonets",
+   "summary_en": "$50 in free credits to start automating document extraction, no card required, credits never expire, API access included; then Starter $100/month",
+   "summary_zh": "新账号 $50 免费 credits 做文档抽取，含 API 访问，不过期，不绑卡；之后 Starter $100/月",
+   "summary_zh_tw": "新賬號 $50 免費 credits 做文件抽取，含 API 訪問，不過期，不綁卡；之後 Starter $100/月",
+   "summary_es": "$50 en créditos gratis para extracción documental con API, sin tarjeta y sin vencimiento",
+   "source_url": "https://nanonets.com/pricing"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "added",
+   "vendor": "Mindee",
+   "summary_en": "14-day free trial of document OCR API with up to 200 credits, API calls and all model types included, no credit card required",
+   "summary_zh": "文档 OCR API 14 天免费试用含 200 credits，可调 API，不绑卡",
+   "summary_zh_tw": "文件 OCR API 14 天免費試用含 200 credits，可調 API，不綁卡",
+   "summary_es": "API OCR de documentos: prueba gratuita de 14 días con 200 créditos, sin tarjeta",
+   "source_url": "https://www.mindee.com/tools/image-to-json-converter"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "added",
+   "vendor": "Photoroom API",
+   "summary_en": "Sandbox: up to 1,000 free Image Editing API calls a month with watermark on output, no card needed — for testing the full integration, not production use",
+   "summary_zh": "沙盒每月 1,000 次免费图片编辑 API 调用（输出带水印），供测全流程非生产用，不绑卡",
+   "summary_zh_tw": "沙盒每月 1,000 次免費圖片編輯 API 呼叫（輸出帶水印），供測全流程非生產用，不綁卡",
+   "summary_es": "Sandbox: 1.000 llamadas gratis al mes a la API de edición de imágenes (con marca de agua), sin tarjeta",
+   "source_url": "https://www.photoroom.com/api/pricing"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "added",
+   "vendor": "Claid.ai",
+   "summary_en": "Free trial: 50 web credits plus 50 API credits for product-image AI (background removal, AI scenes, upscaling), no credit card required",
+   "summary_zh": "免费试用送网页 50 + API 50 credits（商品图抠图/AI 场景/超分），不绑卡",
+   "summary_zh_tw": "免費試用送網頁 50 + API 50 credits（商品圖摳圖/AI 場景/超分），不綁卡",
+   "summary_es": "Prueba gratuita: 50 créditos web + 50 créditos de API para fotos de producto, sin tarjeta",
+   "source_url": "https://claid.ai/pricing"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "added",
+   "vendor": "Bria AI",
+   "summary_en": "Free: 100 free generations, access to all models by API/MCP/SDK, 10 requests/min, no credit card needed",
+   "summary_zh": "免费 100 次生成，全模型 API 可用，10 请求/分钟，不绑卡",
+   "summary_zh_tw": "免費 100 次生成，全模型 API 可用，10 請求/分鐘，不綁卡",
+   "summary_es": "100 generaciones gratis, todos los modelos por API, 10 peticiones/min, sin tarjeta",
+   "source_url": "https://bria.ai/pricing"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "added",
+   "vendor": "Epochal",
+   "summary_en": "$10 free credit every month for Live Search/Fetch and Time Portal, no card; hosted MCP allows 200 live requests/day without an account",
+   "summary_zh": "每月 $10 免费额度（Live Search/Fetch + Time Portal），免绑卡；免账号 hosted MCP 每天 200 次实时请求",
+   "summary_zh_tw": "每月 $10 免費額度（Live Search/Fetch + Time Portal），免綁卡；免賬號 hosted MCP 每天 200 次實時請求",
+   "summary_es": "$10 de crédito gratis al mes (Live Search/Fetch + Time Portal), sin tarjeta; MCP alojado con 200 solicitudes en vivo/día sin cuenta",
+   "source_url": "https://epochal.com/pricing"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "added",
+   "vendor": "SignalShelf",
+   "summary_en": "1,000 free credits on sign-up (plus 5,000 more to earn), no card, credits never expire; most endpoints cost 1 credit and failed calls are free",
+   "summary_zh": "注册送 1,000 免费 credits（另有 5,000 可赚取），免绑卡，永不过期；多数接口 1 credit/次，失败不扣费",
+   "summary_zh_tw": "註冊送 1,000 免費 credits（另有 5,000 可賺取），免綁卡，永不過期；多數介面 1 credit/次，失敗不扣費",
+   "summary_es": "1.000 créditos gratis al registrarse (+5.000 más por ganar), sin tarjeta, nunca caducan; la mayoría de endpoints cuesta 1 crédito",
+   "source_url": "https://signalshelf.dev/"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "added",
+   "vendor": "Altare",
+   "summary_en": "Always Free hosting: 1 app, 4 GiB RAM, 125% CPU, 15 GiB disk, 10 GB object storage, 1 GB KV, one Postgres/MySQL/Valkey each, no expiry and no card. AI Token Plan is NOT included on the free plan",
+   "summary_zh": "Always Free 托管：1 应用、4 GiB 内存、125% CPU、15 GiB 磁盘、10 GB 对象存储、1 GB KV、Postgres/MySQL/Valkey 各 1，无到期免绑卡。免费档不含 AI Token Plan",
+   "summary_zh_tw": "Always Free 託管：1 應用、4 GiB 記憶體、125% CPU、15 GiB 磁碟、10 GB 物件儲存、1 GB KV、Postgres/MySQL/Valkey 各 1，無到期免綁卡。免費檔不含 AI Token Plan",
+   "summary_es": "Alojamiento Always Free: 1 app, 4 GiB RAM, 125% CPU, 15 GiB disco, 10 GB objetos, 1 GB KV, sin caducidad ni tarjeta. No incluye Token Plan de IA",
+   "source_url": "https://altare.gg/en/pricing"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "added",
+   "vendor": "Hoody",
+   "summary_en": "Free server $0, no card: up to 3 Linux computers sharing 2 cores / 3 GB RAM / 20 GB disk at 10 Mbit/s, plus Hoody AI free models with per-server limits (exact numbers not published); one Free per person, subject to eligibility and capacity",
+   "summary_zh": "免费服务器 $0 免绑卡：最多 3 台 Linux 共享 2 核/3 GB/20 GB、10 Mbit/s；Hoody AI 免费模型按服务器限额（数字未公开）；每人一个，视资格与容量",
+   "summary_zh_tw": "免費伺服器 $0 免綁卡：最多 3 臺 Linux 共享 2 核/3 GB/20 GB、10 Mbit/s；Hoody AI 免費模型按伺服器限額（數字未公開）；每人一個，視資格與容量",
+   "summary_es": "Servidor gratis $0 sin tarjeta: hasta 3 Linux que comparten 2 núcleos/3 GB/20 GB, 10 Mbit/s; modelos Hoody AI gratis con límites por servidor; uno por persona",
+   "source_url": "https://hoody.com/pricing/"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "added",
+   "vendor": "Tencent WorkBuddy Code (CodeBuddy)",
+   "summary_en": "Free plan: 100 Credits/month on selected models (Hy4/Hy3/DeepSeek/GLM/Kimi, no GPT/Gemini/Grok) plus 250 welcome Credits for new users (14-day validity) and 25 Credits/day check-in. Card requirement not stated on official page, so not counted as no-card",
+   "summary_zh": "免费档每月 100 Credits（限 Hy4/Hy3/DeepSeek/GLM/Kimi，不含 GPT/Gemini/Grok）+ 新用户 250 欢迎 Credits（14 天）+ 每日签到 25。官网未明示绑卡，不计免卡",
+   "summary_zh_tw": "免費檔每月 100 Credits（限 Hy4/Hy3/DeepSeek/GLM/Kimi，不含 GPT/Gemini/Grok）+ 新使用者 250 歡迎 Credits（14 天）+ 每日簽到 25。官網未明示綁卡，不計免卡",
+   "summary_es": "Plan gratuito: 100 créditos/mes en modelos seleccionados (Hy4/Hy3/DeepSeek/GLM/Kimi) + 250 de bienvenida (14 días) + 25/día. Tarjeta no indicada",
+   "source_url": "https://www.workbuddy.ai/docs/ide/Account/Subscription"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "added",
+   "vendor": "Moore Threads Coding Plan",
+   "summary_en": "Free trial 30 days, 100 spots released daily, usage comparable to Lite Plan (¥120/quarter), GLM-4.7, works with Claude Code/Cursor/OpenCode. Card requirement not stated on official page, so not counted as no-card",
+   "summary_zh": "免费试用 30 天，每日限量 100 名，用量与 Lite 套餐（¥120/季度）相当，GLM-4.7，兼容 Claude Code/Cursor/OpenCode。官网未明示绑卡，不计免卡",
+   "summary_zh_tw": "免費試用 30 天，每日限量 100 名，用量與 Lite 套餐（¥120/季度）相當，GLM-4.7，相容 Claude Code/Cursor/OpenCode。官網未明示綁卡，不計免卡",
+   "summary_es": "Prueba gratuita de 30 días, 100 plazas al día, uso comparable al plan Lite (¥120/trimestre), GLM-4.7. Tarjeta no indicada",
+   "source_url": "https://code.mthreads.com"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "added",
+   "vendor": "360 AI Platform",
+   "summary_en": "¥50 free credit for new users on registration, usable for the 360 search API (from ¥12 per 1,000 queries). Card requirement not stated on official page, so not counted as no-card",
+   "summary_zh": "新注册赠 ¥50 体验金，可用于 360 搜索 API（¥12/千次起）。官网未明示绑卡，不计免卡",
+   "summary_zh_tw": "新註冊贈 ¥50 體驗金，可用於 360 搜尋 API（¥12/千次起）。官網未明示綁卡，不計免卡",
+   "summary_es": "¥50 de crédito gratis para nuevos usuarios, para la API de búsqueda de 360 (desde ¥12/1.000 consultas). Tarjeta no indicada",
+   "source_url": "https://skillhub.360.com/skills/360-web-search"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "added",
+   "vendor": "Grafana Cloud",
+   "summary_en": "Free forever, no credit card required: 10k metrics billable series, 50 GB each logs/traces/profiles, 3 active users, 500 k6 virtual user hours, 14-day retention",
+   "summary_zh": "永久免费免绑卡：1 万指标序列、日志/链路/性能各 50 GB、3 活跃用户、500 k6 虚拟用户小时，保留 14 天",
+   "summary_zh_tw": "永久免費免綁卡：1 萬指標序列、日誌/鏈路/效能各 50 GB、3 活躍使用者、500 k6 虛擬使用者小時，保留 14 天",
+   "summary_es": "Gratis para siempre sin tarjeta: 10k series de métricas, 50 GB de logs/trazas/perfiles, 3 usuarios, retención 14 días",
+   "source_url": "https://grafana.com/get/"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "added",
+   "vendor": "Appwrite Cloud",
+   "summary_en": "Free plan: serverless TablesDB, auth for 75,000 monthly active users, storage, functions and hosting included. Card requirement not stated on official pricing page, so not counted as no-card",
+   "summary_zh": "免费版：无服务器 TablesDB、75,000 月活认证、存储/函数/托管。官网定价页未明示绑卡，不计免卡",
+   "summary_zh_tw": "免費版：無伺服器 TablesDB、75,000 月活認證、儲存/函式/託管。官網定價頁未明示綁卡，不計免卡",
+   "summary_es": "Plan gratuito: TablesDB serverless, autenticación para 75.000 MAU, almacenamiento, funciones y hosting. Tarjeta no indicada",
+   "source_url": "https://appwrite.io/pricing"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "added",
+   "vendor": "Resend",
+   "summary_en": "Free-forever plan: 3,000 emails/month (max 100/day), 3 domains, 3 inboxes, 10,000 automation runs, 30-day retention. Card requirement not stated on official pricing page, so not counted as no-card",
+   "summary_zh": "永久免费：3,000 封邮件/月（上限 100/天）、3 域名、3 收件箱、10,000 次自动化，保留 30 天。官网未明示绑卡，不计免卡",
+   "summary_zh_tw": "永久免費：3,000 封郵件/月（上限 100/天）、3 域名、3 收件箱、10,000 次自動化，保留 30 天。官網未明示綁卡，不計免卡",
+   "summary_es": "Plan gratuito permanente: 3.000 correos/mes (máx. 100/día), 3 dominios, 10.000 automatizaciones. Tarjeta no indicada",
+   "source_url": "https://resend.com/pricing"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "added",
+   "vendor": "Axiom",
+   "summary_en": "Personal plan $0/month permanent, no credit card required: 500 GB/month data loading, 10 GB-hours query compute, 25 GB storage, 30-day retention",
+   "summary_zh": "Personal 版永久 $0/月免绑卡：500 GB/月数据加载、10 GB-小时查询、25 GB 存储，保留 30 天",
+   "summary_zh_tw": "Personal 版永久 $0/月免綁卡：500 GB/月資料載入、10 GB-小時查詢、25 GB 儲存，保留 30 天",
+   "summary_es": "Plan Personal $0/mes permanente sin tarjeta: 500 GB/mes de carga, 10 GB-horas de consultas, 25 GB, retención 30 días",
+   "source_url": "https://axiom.co/pricing"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "added",
+   "vendor": "CockroachDB Cloud",
+   "summary_en": "$400 in free trial credits for a new organization's first account, no credit card required for the trial; Basic clusters also get $15/month free resource use (that part requires a payment method)",
+   "summary_zh": "新组织首个账号 $400 免费试用额度，试用免绑卡；Basic 集群另有 $15/月免费资源（该部分需绑卡）",
+   "summary_zh_tw": "新組織首個賬號 $400 免費試用額度，試用免綁卡；Basic 叢集另有 $15/月免費資源（該部分需綁卡）",
+   "summary_es": "$400 en créditos de prueba para la primera cuenta de una organización nueva, sin tarjeta; Basic: $15/mes gratis (requiere método de pago)",
+   "source_url": "https://docs.cockroachlabs.com/docs/cockroachcloud/free-trial"
   }
  ]
 }
