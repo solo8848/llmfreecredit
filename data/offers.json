@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "note": "Verified 2026-12-13/14 against official vendor pages where possible. est_value_usd = estimated monthly-equivalent value for gamification/display only; one-time grants amortized. Barriers/region as stated on official pages; 'not stated' does not guarantee worldwide availability.",
  "offers": [
   {
@@ -253,20 +253,19 @@
   },
   {
    "vendor": "Mistral",
-   "quota": "Experiment plan free; limits in console",
+   "quota": "Free mode: monthly allowance for Vibe chat/coding and Studio only — no API usage (API keys return HTTP 402 until pay-as-you-go prepaid credits or a paid plan). No credit card required for Free mode",
    "category": "permanent_free",
    "categories": [
     "text",
     "coding",
-    "embedding",
     "image"
    ],
    "models": [
     "Mistral"
    ],
-   "est_value_usd": 15,
-   "url": "https://console.mistral.ai/",
-   "source_url": "https://console.mistral.ai/",
+   "est_value_usd": 5,
+   "url": "https://chat.mistral.ai",
+   "source_url": "https://docs.mistral.ai/admin/billing-usage/usage-limits",
    "barriers": {
     "card_required": false,
     "application_required": false,
@@ -276,7 +275,7 @@
    "card_required": false,
    "verify": "console",
    "status": "active",
-   "verified_date": "2026-12-13",
+   "verified_date": "2026-12-26",
    "affiliate_url": null,
    "affiliate_program": "none_found",
    "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
@@ -284,9 +283,9 @@
     "compatible": true,
     "interface": "OpenAI-compatible",
     "tools": "Cursor/Cline-style tools with custom OpenAI endpoint; Codestral for code",
-    "free_tier_note": "Experiment plan free; limits in console",
-    "source_url": "https://docs.mistral.ai/resources/migration-guides",
-    "verified_date": "2026-12-15"
+    "free_tier_note": "Free mode covers Vibe coding in Mistral's own tools only; third-party tools via API need prepaid credits or a paid plan",
+    "source_url": "https://docs.mistral.ai/admin/billing-usage/usage-limits",
+    "verified_date": "2026-12-26"
    },
    "specialty": {
     "open_weight_budget": true,
@@ -301,9 +300,9 @@
     "china_llm": false,
     "specialty_class": "open_model"
    },
-   "description_zh": "Experiment 计划免费；限额见控制台",
-   "description_zh_tw": "Experiment 方案免費；限額見主控台",
-   "description_es": "Plan de experimentación gratuito; límites en la consola"
+   "description_zh": "Free mode 每月含 Vibe 对话/编程与 Studio 额度，但不含 API 用量（API Key 调用返回 402，须预付充值或付费计划）。Free mode 免绑卡",
+   "description_zh_tw": "Free mode 每月含 Vibe 對話/程式設計與 Studio 額度，但不含 API 用量（API Key 呼叫返回 402，須預付充值或付費計劃）。Free mode 免綁卡",
+   "description_es": "Modo Free: cuota mensual para Vibe y Studio, sin uso de API (las claves devuelven HTTP 402 hasta activar créditos prepago o un plan de pago). Sin tarjeta"
   },
   {
    "vendor": "NVIDIA NIM",
@@ -7965,6 +7964,703 @@
    "description_zh": "新组织首个账号 $400 免费试用额度，试用免绑卡；Basic 集群另有 $15/月免费资源（该部分需绑卡）",
    "description_zh_tw": "新組織首個賬號 $400 免費試用額度，試用免綁卡；Basic 叢集另有 $15/月免費資源（該部分需綁卡）",
    "description_es": "$400 en créditos de prueba para la primera cuenta de una organización nueva, sin tarjeta; Basic: $15/mes gratis (requiere método de pago)"
+  },
+  {
+   "vendor": "Claude for Open Source",
+   "quota": "Approved open-source maintainers/contributors get 6 months of Claude Ultra free (normally $200/month; capped at 10,000 recipients, rolling review, no fixed deadline). High bar: e.g. 500+ dependent repos, 100+ dependent packages, 200k+ monthly downloads, foundation committer, or 100+ merged PRs in 12 months; GitHub account 2+ years with activity in last 90 days. Not API credits; overages may be charged",
+   "category": "startup_program",
+   "categories": [
+    "text",
+    "coding"
+   ],
+   "est_value_usd": 100,
+   "url": "https://claude.com/open-source-max",
+   "source_url": "https://www.anthropic.com/claude-for-oss-terms",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "Where Claude.ai is offered; individual maintainers/contributors only",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "获批的开源维护者/贡献者免费 6 个月 Claude Ultra（原价 $200/月；上限 10,000 人，滚动审核，无固定截止）。门槛高：如 500+ 依赖仓库、100+ 依赖包、月下载 20 万+、基金会 committer 或 12 个月合并 100+ PR；GitHub 账号需 2 年以上且近 90 天有活动。非 API 额度，超额可能收费。官网未明示绑卡，不计免卡",
+   "description_zh_tw": "獲批的開源維護者/貢獻者免費 6 個月 Claude Ultra（原價 $200/月；上限 10,000 人，滾動稽核，無固定截止）。門檻高：如 500+ 依賴倉庫、100+ 依賴包、月下載 20 萬+、基金會 committer 或 12 個月合併 100+ PR；GitHub 賬號需 2 年以上且近 90 天有活動。非 API 額度，超額可能收費。官網未明示綁卡，不計免卡",
+   "description_es": "Mantenedores/contribuidores de código abierto aprobados: 6 meses gratis de Claude Ultra (normalmente $200/mes; tope 10.000, revisión continua). Umbral alto: 500+ repos dependientes, 100+ paquetes dependientes, 200.000+ descargas/mes o 100+ PR fusionados en 12 meses; GitHub de 2+ años con actividad en 90 días. No son créditos de API"
+  },
+  {
+   "vendor": "Codex for Open Source",
+   "quota": "Selected core maintainers of widely used public projects get 6 months of ChatGPT Pro with Codex, plus possible API credits via the Codex Open Source Fund and conditional Codex Security access. Application reviewed by OpenAI; no published deadline, tier or credit amount",
+   "category": "startup_program",
+   "categories": [
+    "coding",
+    "text"
+   ],
+   "est_value_usd": 50,
+   "url": "https://openai.com/form/codex-for-oss",
+   "source_url": "https://learn.chatgpt.com/community/codex-for-oss",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "Core maintainers of public open-source projects; region not stated",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "获选的知名公开项目核心维护者可得 6 个月 ChatGPT Pro（含 Codex），另可能有 Codex Open Source Fund 的 API 额度与 Codex Security 条件访问。OpenAI 审核选拔；截止时间、套餐档位与额度金额未公布。官网未明示绑卡，不计免卡",
+   "description_zh_tw": "獲選的知名公開專案核心維護者可得 6 個月 ChatGPT Pro（含 Codex），另可能有 Codex Open Source Fund 的 API 額度與 Codex Security 條件訪問。OpenAI 稽核選拔；截止時間、套餐檔位與額度金額未公佈。官網未明示綁卡，不計免卡",
+   "description_es": "Mantenedores principales seleccionados de proyectos públicos muy usados: 6 meses de ChatGPT Pro con Codex, posibles créditos de API del Codex Open Source Fund y acceso condicional a Codex Security. Revisión de OpenAI; sin fecha límite ni montos publicados"
+  },
+  {
+   "vendor": "Grok Premium Referral Trial",
+   "quota": "2-week free trial of Grok Premium ($30/month plan) only via a US paid subscriber's referral link; friend must be new to Grok, located in the US, and start with a US-issued credit/debit card. Reminder 7 days before first charge; cancel before trial ends or it renews paid",
+   "category": "one_time_trial",
+   "categories": [
+    "text",
+    "image",
+    "video",
+    "coding"
+   ],
+   "est_value_usd": 5,
+   "url": "https://docs.grok.com/x-subscription/referral-program",
+   "source_url": "https://docs.grok.com/x-subscription/referral-program",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "US only (both referrer and friend); referral link required",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "Grok Premium（$30/月）2 周免费试用，仅限美国付费订阅者的邀请链接；受邀人须为 Grok 新用户、位于美国并用美国发行的信用卡/借记卡开通。首次扣费前 7 天提醒，不取消则转付费续费",
+   "description_zh_tw": "Grok Premium（$30/月）2 周免費試用，僅限美國付費訂閱者的邀請連結；受邀人須為 Grok 新使用者、位於美國並用美國發行的信用卡/簽帳金融卡開通。首次扣費前 7 天提醒，不取消則轉付費續費",
+   "description_es": "Prueba gratuita de 2 semanas de Grok Premium ($30/mes) solo con enlace de referido de un suscriptor de pago de EE. UU.; amigo nuevo en Grok, en EE. UU., con tarjeta emitida en EE. UU. Aviso 7 días antes del primer cargo"
+  },
+  {
+   "vendor": "Google Cloud Free Trial",
+   "quota": "New customers get $300 Welcome credit valid 90 days on most Google Cloud products; never-paying users only (Google Cloud/Maps/Firebase) and one trial per user. Payment method required for identity verification (temporary hold, no charge unless you manually upgrade). Credit cannot pay for Gemini API in AI Studio, nor Gemini platform on Vertex AI for sign-ups on/after Nov 16, 2026",
+   "category": "one_time_trial",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 20,
+   "url": "https://cloud.google.com/free",
+   "source_url": "https://cloud.google.com/signup-faqs",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "New Google Cloud customers; regions per Google Cloud availability",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "新用户 $300 欢迎额度，90 天内可用于多数 Google Cloud 产品；仅限从未付费用户（Google Cloud/Maps/Firebase），每人一次。需绑付款方式验身份（临时预授权，不手动升级不扣费）。额度不能付 AI Studio 的 Gemini API，2026 年 11 月 16 日后注册也不能付 Vertex AI 的 Gemini 平台",
+   "description_zh_tw": "新使用者 $300 歡迎額度，90 天內可用於多數 Google Cloud 產品；僅限從未付費使用者（Google Cloud/Maps/Firebase），每人一次。需綁付款方式驗身份（臨時預授權，不手動升級不扣費）。額度不能付 AI Studio 的 Gemini API，2026 年 11 月 16 日後註冊也不能付 Vertex AI 的 Gemini 平臺",
+   "description_es": "Clientes nuevos: $300 de crédito de bienvenida válido 90 días en la mayoría de productos de Google Cloud; solo quienes nunca pagaron (Cloud/Maps/Firebase), una vez por usuario. Se requiere método de pago para verificar identidad (sin cargo salvo actualización manual). No cubre la API de Gemini en AI Studio"
+  },
+  {
+   "vendor": "ChatGPT Plus for Veterans",
+   "quota": "One free year of ChatGPT Plus for verified US service members, veterans and retirees who left active duty within the past 12 months, or will transition within the next 12 months. ID.me verification required, personal account only; auto-renews at standard Plus rate after the free year unless cancelled",
+   "category": "startup_program",
+   "categories": [
+    "text",
+    "coding",
+    "image"
+   ],
+   "est_value_usd": 20,
+   "url": "https://chatgpt.com/veterans-claim",
+   "source_url": "https://help.openai.com/en/articles/12803158-chatgpt-plus-for-service-members-veterans-retirees-terms-of-service?silentLogin=done",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "US service members/veterans/retirees in transition window only",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-25",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-25; claim link goes to official site.",
+   "description_zh": "美国军人/退伍军人/退休人员免费 1 年 ChatGPT Plus：限过去 12 个月内退役或未来 12 个月内将退役者，需 ID.me 验证、仅个人账号；免费年后未取消按 Plus 标准价自动续费。官网未明示绑卡，不计免卡",
+   "description_zh_tw": "美國軍人/退伍軍人/退休人員免費 1 年 ChatGPT Plus：限過去 12 個月內退役或未來 12 個月內將退役者，需 ID.me 驗證、僅個人賬號；免費年後未取消按 Plus 標準價自動續費。官網未明示綁卡，不計免卡",
+   "description_es": "Un año gratis de ChatGPT Plus para militares, veteranos y retirados de EE. UU. que dejaron el servicio activo en los últimos 12 meses o lo dejarán en los próximos 12. Verificación ID.me, solo cuenta personal; renovación automática al precio estándar tras el año gratis"
+  },
+  {
+   "vendor": "Synthesia",
+   "quota": "Basic free plan: 500 credits/month and 10 minutes of Studio avatar video creation or dubbing per month; free videos carry a watermark. Card requirement not stated on official pricing page, so not counted as no-card",
+   "category": "renewable_credits",
+   "categories": [
+    "video",
+    "audio"
+   ],
+   "est_value_usd": 5,
+   "url": "https://app.synthesia.io/#/welcome?paymentPlanType=free",
+   "source_url": "https://www.synthesia.io/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-26",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-26; claim link goes to official site.",
+   "description_zh": "Basic 免费版每月 500 credits + 10 分钟数字人视频/配音，免费视频带水印。官网定价页未明示绑卡，不计免卡",
+   "description_zh_tw": "Basic 免費版每月 500 credits + 10 分鐘數字人影片/配音，免費影片帶水印。官網定價頁未明示綁卡，不計免卡",
+   "description_es": "Plan Basic gratis: 500 créditos/mes y 10 minutos de video con avatar o doblaje al mes; los videos gratis llevan marca de agua. Tarjeta no indicada en la página oficial"
+  },
+  {
+   "vendor": "Otter.ai",
+   "quota": "Free Basic plan: 300 transcription minutes/month, 30-minute cap per conversation, 3 lifetime file imports. Card requirement not stated on official page, so not counted as no-card",
+   "category": "renewable_credits",
+   "categories": [
+    "audio",
+    "text"
+   ],
+   "est_value_usd": 2,
+   "url": "https://otter.ai",
+   "source_url": "https://get.otter.ai/meeting-notes/",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-26",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-26; claim link goes to official site.",
+   "description_zh": "免费 Basic 版每月 300 分钟转写，单次上限 30 分钟，文件导入终身 3 次。官网未明示绑卡，不计免卡",
+   "description_zh_tw": "免費 Basic 版每月 300 分鐘轉寫，單次上限 30 分鐘，檔案匯入終身 3 次。官網未明示綁卡，不計免卡",
+   "description_es": "Plan Basic gratis: 300 minutos de transcripción/mes, máximo 30 minutos por conversación y 3 importaciones de archivos en total. Tarjeta no indicada en la página oficial"
+  },
+  {
+   "vendor": "Descript",
+   "quota": "Free plan: 1 media hour/month for transcription and editing, plus 100 one-time AI credits; exports 720p with watermark. No credit card required",
+   "category": "renewable_credits",
+   "categories": [
+    "video",
+    "audio",
+    "text"
+   ],
+   "est_value_usd": 1,
+   "url": "https://web.descript.com",
+   "source_url": "https://www.descript.com/features",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-26",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-26; claim link goes to official site.",
+   "description_zh": "免费版每月 1 小时媒体转写/编辑，另有一次性 100 AI credits；720p 水印导出。免绑卡",
+   "description_zh_tw": "免費版每月 1 小時媒體轉寫/編輯，另有一次性 100 AI credits；720p 水印匯出。免綁卡",
+   "description_es": "Plan gratis: 1 hora de medios/mes para transcripción y edición, más 100 créditos de IA por única vez; exportación 720p con marca de agua. Sin tarjeta"
+  },
+  {
+   "vendor": "LTX Studio",
+   "quota": "Free plan with no billing: 800 one-time credits (no monthly refresh), personal-use license only",
+   "category": "one_time_trial",
+   "categories": [
+    "video",
+    "image"
+   ],
+   "est_value_usd": 1,
+   "url": "https://app.ltx.studio",
+   "source_url": "https://ltx.io/studio/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-26",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-26; claim link goes to official site.",
+   "description_zh": "免费版无需绑卡：一次性 800 credits（不刷新），仅限个人项目",
+   "description_zh_tw": "免費版無需綁卡：一次性 800 credits（不重新整理），僅限個人專案",
+   "description_es": "Plan gratis sin facturación: 800 créditos por única vez (sin renovación mensual), solo uso personal"
+  },
+  {
+   "vendor": "TiDB Cloud Starter",
+   "quota": "Free MySQL-compatible Starter: up to 5 instances per org, each with 5 GiB row storage + 5 GiB columnar storage + 50M Request Units/month. No credit card required; overage pauses connections instead of charging",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 10,
+   "url": "https://tidbcloud.com/tidbs",
+   "source_url": "https://docs.tidb.io/tidbcloud/select-cluster-tier/",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-26",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-26; claim link goes to official site.",
+   "description_zh": "免费 MySQL 兼容 Starter：每组织最多 5 个实例，各 5 GiB 行存 + 5 GiB 列存 + 每月 5000 万 Request Units。免绑卡，超额停连不扣费",
+   "description_zh_tw": "免費 MySQL 相容 Starter：每組織最多 5 個例項，各 5 GiB 行存 + 5 GiB 列存 + 每月 5000 萬 Request Units。免綁卡，超額停連不扣費",
+   "description_es": "Starter gratis compatible con MySQL: hasta 5 instancias por organización, cada una con 5 GiB + 5 GiB de almacenamiento y 50M de Request Units/mes. Sin tarjeta; al superar el límite se pausa, no se cobra"
+  },
+  {
+   "vendor": "MongoDB Atlas Free (M0)",
+   "quota": "Free-forever M0 cluster: 512 MB storage, shared RAM/vCPU, 1 free cluster per project. No payment method required",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 5,
+   "url": "https://www.mongodb.com/cloud/atlas/register",
+   "source_url": "https://www.mongodb.com/resources/products/platform/mongodb-atlas-tutorial",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "AWS/Azure/GCP regions",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-26",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-26; claim link goes to official site.",
+   "description_zh": "永久免费 M0 集群：512 MB 存储、共享内存/CPU、每项目 1 个免费集群。免绑卡",
+   "description_zh_tw": "永久免費 M0 叢集：512 MB 儲存、共享記憶體/CPU、每專案 1 個免費叢集。免綁卡",
+   "description_es": "Clúster M0 gratis para siempre: 512 MB, RAM/vCPU compartidos, 1 clúster gratis por proyecto. Sin método de pago"
+  },
+  {
+   "vendor": "Redis Cloud Essentials Free",
+   "quota": "Free 30 MB database: 30 connections, 100 ops/sec, 5 GB bandwidth/month; no replication or backups. No credit card required",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 2,
+   "url": "https://redis.io/try-free/",
+   "source_url": "https://redis.io/docs/latest/operate/rc/subscriptions/view-essentials-subscription/essentials-plan-details/",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "AWS/Azure/GCP regions",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-26",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-26; claim link goes to official site.",
+   "description_zh": "免费 30 MB 数据库：30 连接、100 ops/秒、每月 5 GB 带宽；无复制无备份。免绑卡",
+   "description_zh_tw": "免費 30 MB 資料庫：30 連線、100 ops/秒、每月 5 GB 頻寬；無複製無備份。免綁卡",
+   "description_es": "Base de datos gratis de 30 MB: 30 conexiones, 100 ops/s, 5 GB de ancho de banda/mes; sin réplica ni copias. Sin tarjeta"
+  },
+  {
+   "vendor": "Northflank Sandbox",
+   "quota": "Free Sandbox: 2 always-on services + 2 jobs + 1 database, up to $20/month of Northflank Cloud resources; no GPU. A valid payment method is required to prevent abuse",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 20,
+   "url": "https://app.northflank.com/signup",
+   "source_url": "https://northflank.com/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-26",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-26; claim link goes to official site.",
+   "description_zh": "免费 Sandbox：2 个常开服务 + 2 个 job + 1 个数据库，每月最高 $20 云资源；无 GPU。须加有效支付方式防滥用",
+   "description_zh_tw": "免費 Sandbox：2 個常開服務 + 2 個 job + 1 個資料庫，每月最高 $20 雲資源；無 GPU。須加有效支付方式防濫用",
+   "description_es": "Sandbox gratis: 2 servicios siempre activos + 2 jobs + 1 base de datos, hasta $20/mes en recursos; sin GPU. Se requiere método de pago válido"
+  },
+  {
+   "vendor": "Brevo",
+   "quota": "Free forever: 300 emails/day (~9,000/month), up to 100,000 contacts, email API + SMTP included; daily allowance does not roll over and mail carries Brevo branding. No credit card required",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 9,
+   "url": "https://app.brevo.com/",
+   "source_url": "https://help.brevo.com/hc/en-us/articles/208589409-About-Brevo-s-pricing-plans",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Data hosted in France/Germany per official FAQ",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-26",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-26; claim link goes to official site.",
+   "description_zh": "永久免费：每天 300 封邮件（约 9000/月）、10 万联系人、含邮件 API + SMTP；日额度不结转，邮件带 Brevo 标识。免绑卡",
+   "description_zh_tw": "永久免費：每天 300 封郵件（約 9000/月）、10 萬聯絡人、含郵件 API + SMTP；日額度不結轉，郵件帶 Brevo 標識。免綁卡",
+   "description_es": "Gratis para siempre: 300 correos/día (~9.000/mes), hasta 100.000 contactos, API de correo + SMTP incluidos; sin tarjeta"
+  },
+  {
+   "vendor": "Mailjet",
+   "quota": "Free plan: 6,000 emails/month, max 200/day, 1,000 contacts, email API + SMTP relay included. No credit card required",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 7,
+   "url": "https://app.mailjet.com/signup",
+   "source_url": "https://www.mailjet.com/lander/transactional-email/",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-26",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-26; claim link goes to official site.",
+   "description_zh": "免费版每月 6000 封邮件、每天上限 200 封、1000 联系人，含邮件 API + SMTP 中继。免绑卡",
+   "description_zh_tw": "免費版每月 6000 封郵件、每天上限 200 封、1000 聯絡人，含郵件 API + SMTP 中繼。免綁卡",
+   "description_es": "Plan gratis: 6.000 correos/mes, máximo 200/día, 1.000 contactos, API de correo + SMTP incluidos. Sin tarjeta"
+  },
+  {
+   "vendor": "Umami Cloud Hobby",
+   "quota": "Free Hobby analytics: 100K events/month, 1 website, 6-month data retention; collection pauses when the cap is hit. Card requirement not stated on official pricing page, so not counted as no-card",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 3,
+   "url": "https://cloud.umami.is/signup",
+   "source_url": "https://umami.is/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "US or EU region",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-26",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-26; claim link goes to official site.",
+   "description_zh": "免费 Hobby 网站分析：每月 10 万事件、1 个网站、数据保留 6 个月；超额暂停采集。官网未明示绑卡，不计免卡",
+   "description_zh_tw": "免費 Hobby 網站分析：每月 10 萬事件、1 個網站、資料保留 6 個月；超額暫停採集。官網未明示綁卡，不計免卡",
+   "description_es": "Analítica Hobby gratis: 100K eventos/mes, 1 sitio web, retención de 6 meses. Tarjeta no indicada en la página oficial"
+  },
+  {
+   "vendor": "Diffbot",
+   "quota": "Free plan: 10,000 credits/month across Extract, NLP, Knowledge Graph and Web Search APIs, 1 thread; overage returns 429 instead of charging. No credit card required",
+   "category": "permanent_free",
+   "categories": [
+    "infra",
+    "search"
+   ],
+   "est_value_usd": 10,
+   "url": "https://app.diffbot.com/get-started/",
+   "source_url": "https://www.diffbot.com/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-26",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-26; claim link goes to official site.",
+   "description_zh": "免费版每月 1 万 credits，覆盖 Extract/NLP/知识图谱/网页搜索 API，1 线程；超额返回 429 不扣费。免绑卡",
+   "description_zh_tw": "免費版每月 1 萬 credits，覆蓋 Extract/NLP/知識圖譜/網頁搜尋 API，1 執行緒；超額返回 429 不扣費。免綁卡",
+   "description_es": "Plan gratis: 10.000 créditos/mes para las API Extract, NLP, Knowledge Graph y Web Search, 1 hilo. Sin tarjeta"
+  },
+  {
+   "vendor": "Cursor Hobby",
+   "quota": "Free Hobby plan: Composer access, limited Agent requests and limited Tab completions (counts not published). Card requirement not stated on official page, so not counted as no-card",
+   "category": "permanent_free",
+   "categories": [
+    "coding",
+    "text"
+   ],
+   "est_value_usd": 5,
+   "url": "https://cursor.com/start",
+   "source_url": "https://cursor.com/start",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-26",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-26; claim link goes to official site.",
+   "description_zh": "免费 Hobby 版：Composer 访问、有限 Agent 请求与 Tab 补全（数量未公布）。官网未明示绑卡，不计免卡",
+   "description_zh_tw": "免費 Hobby 版：Composer 訪問、有限 Agent 請求與 Tab 補全（數量未公佈）。官網未明示綁卡，不計免卡",
+   "description_es": "Plan Hobby gratis: acceso a Composer, solicitudes de Agent y completados Tab limitados (cantidades no publicadas). Tarjeta no indicada en la página oficial"
+  },
+  {
+   "vendor": "Devin Desktop Free",
+   "quota": "Free $0 plan (formerly Windsurf): light agent quota, limited models, unlimited inline edits and unlimited Tab completions. Card requirement not stated on official pricing page, so not counted as no-card",
+   "category": "permanent_free",
+   "categories": [
+    "coding",
+    "text"
+   ],
+   "est_value_usd": 5,
+   "url": "https://devin.ai/download",
+   "source_url": "https://devin.ai/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-26",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-26; claim link goes to official site.",
+   "description_zh": "免费 $0 版（原 Windsurf）：轻量 Agent 额度、有限模型、内联编辑与 Tab 补全不限量。官网未明示绑卡，不计免卡",
+   "description_zh_tw": "免費 $0 版（原 Windsurf）：輕量 Agent 額度、有限模型、內聯編輯與 Tab 補全不限量。官網未明示綁卡，不計免卡",
+   "description_es": "Plan gratis $0 (antes Windsurf): cuota ligera de agente, modelos limitados, ediciones en línea y Tab ilimitados. Tarjeta no indicada en la página oficial"
+  },
+  {
+   "vendor": "Google Antigravity for Individuals",
+   "quota": "Free $0/month for individuals with a baseline agent quota (exact counts not published on the pricing page). Card requirement not stated on official page, so not counted as no-card",
+   "category": "permanent_free",
+   "categories": [
+    "coding",
+    "text"
+   ],
+   "est_value_usd": 5,
+   "url": "https://antigravity.google/download/",
+   "source_url": "https://antigravity.google/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-26",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-26; claim link goes to official site.",
+   "description_zh": "个人免费 $0/月，含基础 Agent 额度（定价页未公布具体数量）。官网未明示绑卡，不计免卡",
+   "description_zh_tw": "個人免費 $0/月，含基礎 Agent 額度（定價頁未公佈具體數量）。官網未明示綁卡，不計免卡",
+   "description_es": "Gratis $0/mes para personas con una cuota base de agente (cantidades no publicadas). Tarjeta no indicada en la página oficial"
+  },
+  {
+   "vendor": "AWS Free Tier",
+   "quota": "New customers get $100 in credits immediately plus up to $100 more for exploring key services — up to $200 over 6 months on the Free plan; the account closes after 6 months or when credits run out unless upgraded to Paid. Card requirement not stated on the official Free Tier page, so not counted as no-card",
+   "category": "one_time_trial",
+   "categories": [
+    "infra",
+    "gpu"
+   ],
+   "est_value_usd": 20,
+   "url": "https://signin.aws.amazon.com/signup?request_type=builderId",
+   "source_url": "https://aws.amazon.com/free/",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "New AWS customers; regions per AWS availability",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-26",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-26; claim link goes to official site.",
+   "description_zh": "新用户立即得 $100 额度，探索关键服务再赚最高 $100，Free 计划 6 个月内最高 $200；6 个月到期或额度用完账号关闭，不升级 Paid 不扣费。官网未明示绑卡，不计免卡",
+   "description_zh_tw": "新使用者立即得 $100 額度，探索關鍵服務再賺最高 $100，Free 計劃 6 個月內最高 $200；6 個月到期或額度用完賬號關閉，不升級 Paid 不扣費。官網未明示綁卡，不計免卡",
+   "description_es": "Clientes nuevos: $100 de crédito al instante y hasta $100 más explorando servicios, hasta $200 en 6 meses con el plan Free. Tarjeta no indicada en la página oficial"
+  },
+  {
+   "vendor": "Vultr Open Source Credits",
+   "quota": "Open-source projects: $500/year (100+ GitHub stars), $2,500/year (1,000+), up to $30,000/year (10,000+); valid 12 months, core cloud only, GPU excluded; public OSI-licensed repo with recent commits and a Vultr logo link in the README required",
+   "category": "startup_program",
+   "categories": [
+    "infra",
+    "coding"
+   ],
+   "est_value_usd": 500,
+   "url": "https://discover.vultr.com/open-source-credits",
+   "source_url": "https://discover.vultr.com/open-source-credits",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "Credits usable in any Vultr region",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-26",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-26; claim link goes to official site.",
+   "description_zh": "开源项目额度：100+ stars 每年 $500、1000+ 每年 $2500、10000+ 最高每年 $30000；有效期 12 个月，仅核心云、GPU 除外；须公开 OSI 许可仓库、近期提交、README 放 Vultr logo 链接。官网未明示绑卡",
+   "description_zh_tw": "開源專案額度：100+ stars 每年 $500、1000+ 每年 $2500、10000+ 最高每年 $30000；有效期 12 個月，僅核心雲、GPU 除外；須公開 OSI 許可倉庫、近期提交、README 放 Vultr logo 連結。官網未明示綁卡",
+   "description_es": "Proyectos open source: $500/año (100+ estrellas), $2.500/año (1.000+), hasta $30.000/año (10.000+); 12 meses, sin GPU; repo público con licencia OSI y logo de Vultr en el README"
+  },
+  {
+   "vendor": "1Password for Open Source",
+   "quota": "Free 1Password Teams account for core contributors of eligible open-source projects (30+ days old, active, permissive license, non-commercial); membership does not expire while the project remains eligible",
+   "category": "startup_program",
+   "categories": [
+    "infra",
+    "coding"
+   ],
+   "est_value_usd": 50,
+   "url": "https://github.com/1Password/for-open-source",
+   "source_url": "https://github.com/1Password/for-open-source",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-26",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-26; claim link goes to official site.",
+   "description_zh": "开源项目核心贡献者免费 1Password Teams 账号（项目 30 天以上、活跃、宽松许可、非商业）；项目持续合格则不过期。官网未明示绑卡",
+   "description_zh_tw": "開源專案核心貢獻者免費 1Password Teams 賬號（專案 30 天以上、活躍、寬鬆許可、非商業）；專案持續合格則不過期。官網未明示綁卡",
+   "description_es": "Cuenta Teams de 1Password gratis para contribuidores principales de proyectos open source elegibles; no caduca mientras el proyecto siga siendo elegible"
+  },
+  {
+   "vendor": "Notion Education Plan",
+   "quota": "Free Education Plan for students and educators at WHED-listed institutions: 1-member workspace, 10 GB storage, 100 guests, 30-day history; school email required and re-verified yearly; K-12 not eligible",
+   "category": "startup_program",
+   "categories": [
+    "text",
+    "infra"
+   ],
+   "est_value_usd": 10,
+   "url": "https://www.notion.com/en-gb/help/notion-for-education",
+   "source_url": "https://www.notion.com/en-gb/help/notion-for-education",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "WHED-listed institutions worldwide",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-26",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-26; claim link goes to official site.",
+   "description_zh": "WHED 名录院校学生/教师免费 Education 版：单人工作区、10 GB 存储、100 访客、30 天历史；须学校邮箱并每年复验，K-12 不合格。官网未明示绑卡",
+   "description_zh_tw": "WHED 名錄院校學生/教師免費 Education 版：單人工作區、10 GB 儲存、100 訪客、30 天曆史；須學校郵箱並每年複驗，K-12 不合格。官網未明示綁卡",
+   "description_es": "Plan Education gratis para estudiantes y docentes de instituciones WHED: 10 GB, 100 invitados, historial de 30 días; correo escolar y reverificación anual; K-12 no elegible"
+  },
+  {
+   "vendor": "Akamai Cloud Rise (Linode)",
+   "quota": "Startup program: $500-$120,000 in cloud credits in year 1 of a 3-year program (discounts in years 2-3, credits do not roll over monthly). For-profit early-stage companies under 7 years old; company-domain email and a valid credit card required",
+   "category": "startup_program",
+   "categories": [
+    "infra",
+    "gpu",
+    "coding"
+   ],
+   "est_value_usd": 500,
+   "url": "https://www.akamai.com/cloud/start-ups/rise",
+   "source_url": "https://www.akamai.com/cloud/start-ups/rise",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "Not stated on official page",
+    "company_required": true
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-26",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-26; claim link goes to official site.",
+   "description_zh": "创业计划：3 年期首年 $500-$120,000 云额度（2-3 年折扣，额度不按月滚存）。限 7 年内营利早期公司，须公司域名邮箱 + 有效信用卡",
+   "description_zh_tw": "創業計劃：3 年期首年 $500-$120,000 雲額度（2-3 年折扣，額度不按月滾存）。限 7 年內營利早期公司，須公司域名郵箱 + 有效信用卡",
+   "description_es": "Programa para startups: $500-$120.000 en créditos cloud el primer año de un programa de 3 años. Empresas de menos de 7 años; correo corporativo y tarjeta válida obligatorios"
   }
  ]
 }
