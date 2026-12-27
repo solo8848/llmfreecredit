@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "note": "Provider change timeline. Daily ops appends verified added/changed/expired entries here (date, type, vendor, summary_en, summary_zh, summary_zh_tw, before/after + before_zh/after_zh + before_zh_tw/after_zh_tw, source_url). Chinese fields must be full translations, never English body with a Chinese prefix. Only facts verified against official vendor pages; before/after omitted when unknown.",
  "changes": [
   {
@@ -2773,6 +2773,156 @@
    "summary_zh_tw": "更正：Free mode 僅含 Vibe/Studio 額度，不含 API 用量（未預付充值或付費計劃時 Key 呼叫返回 402）；舊 Experiment API 免費層已取消",
    "summary_es": "Corrección: el modo Free solo incluye cuota de Vibe/Studio, sin uso de API (las claves devuelven 402 sin créditos prepago o plan de pago)",
    "source_url": "https://docs.mistral.ai/admin/billing-usage/usage-limits"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "added",
+   "vendor": "New Relic",
+   "summary_en": "Free tier: 100 GB data ingest/month, 1 full platform user, unlimited basic users, 500 synthetic checks. No credit card required",
+   "summary_zh": "免费层：每月 100 GB 数据摄入、1 个全功能用户、无限基础用户、500 次合成检查。免绑卡",
+   "summary_zh_tw": "免費層：每月 100 GB 資料攝入、1 個全功能使用者、無限基礎使用者、500 次合成檢查。免綁卡",
+   "summary_es": "Nivel gratis: 100 GB de ingesta de datos/mes, 1 usuario completo, usuarios básicos ilimitados, 500 chequeos sintéticos. Sin tarjeta",
+   "source_url": "https://newrelic.com/pricing/free-tier"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "added",
+   "vendor": "Better Stack",
+   "summary_en": "Free for personal use: 10 monitors + 10 heartbeats (3-minute checks), 1 status page, 100,000 exceptions/month, 5,000 session replays/month, 3 GB logs and 3 GB traces. No credit card required",
+   "summary_zh": "个人免费：10 个监控 + 10 个心跳（3 分钟检查）、1 个状态页、每月 10 万 exceptions、5000 次 session replay、3 GB 日志 + 3 GB traces。免绑卡",
+   "summary_zh_tw": "個人免費：10 個監控 + 10 個心跳（3 分鐘檢查）、1 個狀態頁、每月 10 萬 exceptions、5000 次 session replay、3 GB 日誌 + 3 GB traces。免綁卡",
+   "summary_es": "Gratis para uso personal: 10 monitores + 10 heartbeats, 1 página de estado, 100.000 excepciones/mes, 5.000 replays/mes, 3 GB de logs y traces. Sin tarjeta",
+   "source_url": "https://betterstack.com/pricing"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "added",
+   "vendor": "UptimeRobot",
+   "summary_en": "Free plan: 50 monitors at 5-minute intervals, 5 integrations, 1 basic status page, 3-month data retention. No credit card required",
+   "summary_zh": "免费版：50 个监控（5 分钟间隔）、5 个集成、1 个基础状态页、数据保留 3 个月。免绑卡",
+   "summary_zh_tw": "免費版：50 個監控（5 分鐘間隔）、5 個整合、1 個基礎狀態頁、資料保留 3 個月。免綁卡",
+   "summary_es": "Plan gratis: 50 monitores cada 5 minutos, 5 integraciones, 1 página de estado básica, retención de 3 meses. Sin tarjeta",
+   "source_url": "https://uptimerobot.com/pricing/"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "added",
+   "vendor": "Checkly",
+   "summary_en": "Free Hobby plan: 10 uptime monitors, 10,000 API check runs/month, 1,000 browser check runs/month, 6 locations, 1 status page. Hard caps stop runs instead of charging. No credit card required",
+   "summary_zh": "免费 Hobby 版：10 个 uptime 监控、每月 1 万次 API 检查、1000 次浏览器检查、6 个地区、1 个状态页。超额停跑不扣费。免绑卡",
+   "summary_zh_tw": "免費 Hobby 版：10 個 uptime 監控、每月 1 萬次 API 檢查、1000 次瀏覽器檢查、6 個地區、1 個狀態頁。超額停跑不扣費。免綁卡",
+   "summary_es": "Plan Hobby gratis: 10 monitores, 10.000 chequeos API/mes, 1.000 chequeos de navegador/mes, 6 ubicaciones. Sin tarjeta; al superar el límite se detiene, no se cobra",
+   "source_url": "https://www.checklyhq.com/pricing/"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "added",
+   "vendor": "PostHog",
+   "summary_en": "Free tier renewing monthly: 1M analytics events, 5K session recordings, 1M feature-flag requests, 100K exceptions, 1,500 survey responses, 100K AI observability events, 10 GB logs; 1 project, unlimited members. No credit card, not a trial; overage pauses instead of charging",
+   "summary_zh": "免费层每月刷新：100 万分析事件、5000 次 session 录制、100 万 feature flag 请求、10 万 exceptions、1500 份问卷回复、10 万 AI 可观测事件、10 GB 日志；1 个项目、成员不限。免绑卡、非试用，超额暂停不扣费",
+   "summary_zh_tw": "免費層每月重新整理：100 萬分析事件、5000 次 session 錄製、100 萬 feature flag 請求、10 萬 exceptions、1500 份問卷回覆、10 萬 AI 可觀測事件、10 GB 日誌；1 個專案、成員不限。免綁卡、非試用，超額暫停不扣費",
+   "summary_es": "Nivel gratis mensual: 1M eventos de analítica, 5K grabaciones, 1M solicitudes de feature flags, 100K excepciones, 10 GB de logs; 1 proyecto. Sin tarjeta, no es prueba",
+   "source_url": "https://posthog.com/pricing"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "added",
+   "vendor": "Clerk",
+   "summary_en": "Free Hobby plan: 50,000 monthly retained users per app, unlimited applications, 100 retained organizations per app, 3 dashboard seats, up to 3 social connections; carries Clerk branding, no MFA/passkeys. No credit card required",
+   "summary_zh": "免费 Hobby 版：每应用 5 万月留存用户、应用不限、每应用 100 个留存组织、3 个后台席位、最多 3 个社交登录；带 Clerk 标识，无 MFA/passkey。免绑卡",
+   "summary_zh_tw": "免費 Hobby 版：每應用 5 萬月留存使用者、應用不限、每應用 100 個留存組織、3 個後臺席位、最多 3 個社交登入；帶 Clerk 標識，無 MFA/passkey。免綁卡",
+   "summary_es": "Plan Hobby gratis: 50.000 usuarios retenidos/mes por app, aplicaciones ilimitadas, 100 organizaciones, 3 asientos; con marca Clerk, sin MFA. Sin tarjeta",
+   "source_url": "https://clerk.com/pricing"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "added",
+   "vendor": "Deno Deploy",
+   "summary_en": "Free plan: 1M requests/month, 20 GiB egress, 10 hours active CPU, 10 apps, 5 custom domains, KV 1 GiB storage. Full free limits unlock only after linking a credit card to verify the organization; without a card limits are restricted, so not counted as no-card",
+   "summary_zh": "免费版：每月 100 万请求、20 GiB 出站流量、10 小时 Active CPU、10 个应用、5 个自定义域名、KV 1 GiB。完整免费限额须绑信用卡验证组织后解锁，未绑卡为受限限额，不计免卡",
+   "summary_zh_tw": "免費版：每月 100 萬請求、20 GiB 出站流量、10 小時 Active CPU、10 個應用、5 個自定義域名、KV 1 GiB。完整免費限額須綁信用卡驗證組織後解鎖，未綁卡為受限限額，不計免卡",
+   "summary_es": "Plan gratis: 1M solicitudes/mes, 20 GiB de salida, 10 horas de CPU, 10 apps, 5 dominios, KV 1 GiB. Los límites completos requieren vincular una tarjeta; sin tarjeta son restringidos",
+   "source_url": "https://deno.com/deploy/pricing"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "added",
+   "vendor": "Streamlit Community Cloud",
+   "summary_en": "Free hosting for Streamlit apps (no paid tier): public apps, 1 private app per workspace; requires a GitHub account with admin access to the repo, all apps hosted in the United States. Card requirement not stated on official page, so not counted as no-card",
+   "summary_zh": "免费托管 Streamlit 应用（无付费档）：公开应用 + 每 workspace 1 个私有应用；须 GitHub 账号且对仓库有 admin 权限，全部托管在美国。官网未明示绑卡，不计免卡",
+   "summary_zh_tw": "免費託管 Streamlit 應用（無付費檔）：公開應用 + 每 workspace 1 個私有應用；須 GitHub 賬號且對倉庫有 admin 許可權，全部託管在美國。官網未明示綁卡，不計免卡",
+   "summary_es": "Alojamiento gratis de apps Streamlit: apps públicas y 1 privada por workspace; requiere GitHub con admin, todo alojado en EE. UU. Tarjeta no indicada en la página oficial",
+   "source_url": "https://docs.streamlit.io/deploy/streamlit-community-cloud"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "added",
+   "vendor": "MotherDuck",
+   "summary_en": "Free Lite plan: 10 GB storage, 10 hours Pulse compute/month, up to 3 internal active users + 2 service accounts. No credit card required for the Lite plan or the 7-day Business trial",
+   "summary_zh": "免费 Lite 版：10 GB 存储、每月 10 小时 Pulse 计算、最多 3 个内部活跃用户 + 2 个 service account。Lite 版与 7 天 Business 试用均免绑卡",
+   "summary_zh_tw": "免費 Lite 版：10 GB 儲存、每月 10 小時 Pulse 計算、最多 3 個內部活躍使用者 + 2 個 service account。Lite 版與 7 天 Business 試用均免綁卡",
+   "summary_es": "Plan Lite gratis: 10 GB, 10 horas de cómputo Pulse/mes, hasta 3 usuarios internos + 2 cuentas de servicio. Sin tarjeta",
+   "source_url": "https://motherduck.com/product/pricing/"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "added",
+   "vendor": "Tinybird",
+   "summary_en": "Free plan with no time limit: 0.25 vCPU, 1,000 requests/day per organization, 10 GB storage, plus $25 LLM credits per billing cycle for its AI tools. No credit card required",
+   "summary_zh": "免费版无时间限制：0.25 vCPU、每组织每天 1000 请求、10 GB 存储，另有每计费周期 $25 LLM credits（其 AI 工具用）。免绑卡",
+   "summary_zh_tw": "免費版無時間限制：0.25 vCPU、每組織每天 1000 請求、10 GB 儲存，另有每計費週期 $25 LLM credits（其 AI 工具用）。免綁卡",
+   "summary_es": "Plan gratis sin límite de tiempo: 0,25 vCPU, 1.000 solicitudes/día, 10 GB, más $25 en créditos LLM por ciclo. Sin tarjeta",
+   "source_url": "https://www.tinybird.co/pricing"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "added",
+   "vendor": "Nhost",
+   "summary_en": "Free Starter plan: 1 project, 1 GB database, 1 GB storage, 5 GB egress, 10 functions, realtime APIs, unlimited users; project pauses after 1 week of inactivity. Card requirement not stated on official pricing page, so not counted as no-card",
+   "summary_zh": "免费 Starter 版：1 个项目、1 GB 数据库、1 GB 存储、5 GB 出站流量、10 个 Functions、Realtime API、用户不限；项目闲置 1 周暂停。官网未明示绑卡，不计免卡",
+   "summary_zh_tw": "免費 Starter 版：1 個專案、1 GB 資料庫、1 GB 儲存、5 GB 出站流量、10 個 Functions、Realtime API、使用者不限；專案閒置 1 周暫停。官網未明示綁卡，不計免卡",
+   "summary_es": "Plan Starter gratis: 1 proyecto, 1 GB de base de datos, 1 GB de almacenamiento, 5 GB de salida, usuarios ilimitados; se pausa tras 1 semana sin actividad. Tarjeta no indicada",
+   "source_url": "https://nhost.io/pricing"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "added",
+   "vendor": "Fliki",
+   "summary_en": "Free plan: 3 credits/month (about 3 minutes of 720p watermarked video or up to 12 minutes of voiceover), 300 voices in 80+ languages, no commercial rights. No credit card required",
+   "summary_zh": "免费版每月 3 credits（约 3 分钟 720p 水印视频，或最长 12 分钟配音），300 个声音/80+ 语言，无商用权。免绑卡",
+   "summary_zh_tw": "免費版每月 3 credits（約 3 分鐘 720p 水印影片，或最長 12 分鐘配音），300 個聲音/80+ 語言，無商用權。免綁卡",
+   "summary_es": "Plan gratis: 3 créditos/mes (unos 3 minutos de video 720p con marca de agua o 12 minutos de voz), sin derechos comerciales. Sin tarjeta",
+   "source_url": "https://fliki.ai/pricing"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "added",
+   "vendor": "VEED",
+   "summary_en": "Free plan: 50 AI credits/month (about 6 seconds of 720p AI video; AI credits may vary by region), watermarked exports with unlimited export count, 10 minutes/month auto subtitles. Sign up without a credit card",
+   "summary_zh": "免费版每月 50 AI credits（约 6 秒 720p AI 视频，AI credits 可能因地区而异），水印导出不限次数，自动字幕每月 10 分钟。注册免绑卡",
+   "summary_zh_tw": "免費版每月 50 AI credits（約 6 秒 720p AI 影片，AI credits 可能因地區而異），水印匯出不限次數，自動字幕每月 10 分鐘。註冊免綁卡",
+   "summary_es": "Plan gratis: 50 créditos de IA/mes (unos 6 segundos de video 720p; puede variar por región), exportación con marca de agua, subtítulos 10 min/mes. Sin tarjeta",
+   "source_url": "https://www.veed.io/pricing"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "added",
+   "vendor": "D-ID",
+   "summary_en": "14-day free trial only (no permanent free plan): up to 3 minutes of avatar video and up to 10 minutes streaming, full watermark, personal license only. Card requirement not stated on official page, so not counted as no-card",
+   "summary_zh": "仅 14 天免费试用（无永久免费版）：最多 3 分钟数字人视频 + 10 分钟 streaming，全屏水印，仅个人许可。官网未明示绑卡，不计免卡",
+   "summary_zh_tw": "僅 14 天免費試用（無永久免費版）：最多 3 分鐘數字人影片 + 10 分鐘 streaming，全屏水印，僅個人許可。官網未明示綁卡，不計免卡",
+   "summary_es": "Solo prueba de 14 días (sin plan gratis permanente): hasta 3 minutos de video con avatar y 10 de streaming, marca de agua, licencia personal. Tarjeta no indicada",
+   "source_url": "https://www.d-id.com/pricing/api/"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "added",
+   "vendor": "Sanity",
+   "summary_en": "Free plan $0 forever: 20 seats, 2 public-only datasets, 10k documents, 250k API requests/month, 1M CDN requests/month, 100 GB assets and 100 GB bandwidth/month, plus 1,000 AI credits/month in Sanity Context; overage hard-stops instead of billing. Card requirement not stated on official pricing page, so not counted as no-card",
+   "summary_zh": "免费版 $0 永久：20 席位、2 个仅公开 dataset、1 万文档、每月 25 万 API 请求、100 万 CDN 请求、100 GB 资源 + 100 GB 带宽，Sanity Context 另含每月 1000 AI credits；超限硬停不扣费。官网未明示绑卡，不计免卡",
+   "summary_zh_tw": "免費版 $0 永久：20 席位、2 個僅公開 dataset、1 萬文件、每月 25 萬 API 請求、100 萬 CDN 請求、100 GB 資源 + 100 GB 頻寬，Sanity Context 另含每月 1000 AI credits；超限硬停不扣費。官網未明示綁卡，不計免卡",
+   "summary_es": "Plan gratis $0 para siempre: 20 asientos, 2 datasets públicos, 10k documentos, 250k solicitudes API/mes, 1M CDN/mes, 100 GB; más 1.000 créditos de IA/mes. Tarjeta no indicada",
+   "source_url": "https://www.sanity.io/pricing"
   }
  ]
 }
