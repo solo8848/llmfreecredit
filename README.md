@@ -4,13 +4,13 @@ Daily-verified directory of free AI API credits and LLM free tiers.
 
 **Live site: https://llmfreecredit.com** · [中文](https://llmfreecredit.com/zh/) · [繁體](https://llmfreecredit.com/zh-tw/)
 
-## Current figures (2026-12-27)
+## Current figures (2026-12-28)
 
-- **282** active listings, verified daily against official vendor pages
-- **201** daily-claimable offers, estimated **~$1508/month** combined
-- **146** no-credit-card offers among daily-claimable
+- **299** active listings, verified daily against official vendor pages
+- **218** daily-claimable offers, estimated **~$1653/month** combined
+- **154** no-credit-card offers among daily-claimable
 - **81** startup/student programs (counted separately)
-- **6** ended offers kept in the graveyard for the record
+- **7** ended offers kept in the graveyard for the record
 
 ## Highlights
 

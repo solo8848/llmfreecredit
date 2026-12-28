@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "note": "Verified 2026-12-13/14 against official vendor pages where possible. est_value_usd = estimated monthly-equivalent value for gamification/display only; one-time grants amortized. Barriers/region as stated on official pages; 'not stated' does not guarantee worldwide availability.",
  "offers": [
   {
@@ -6892,13 +6892,13 @@
   },
   {
    "vendor": "Inception Labs (Mercury)",
-   "quota": "100 million free tokens for every new account/API key, no payment details required — but this is a service shutdown, not a claim deadline: the Mercury API shuts down on Dec 28, 2026 and data becomes inaccessible after that date, so tokens cannot be used after Dec 28",
+   "quota": "Ended 2026-12-28: the Mercury API shut down on Dec 28, 2026 and data became inaccessible after that date; the former 100M free tokens can no longer be used",
    "category": "one_time_trial",
    "categories": [
     "text",
     "coding"
    ],
-   "est_value_usd": 10,
+   "est_value_usd": 0,
    "url": "https://platform.inceptionlabs.ai/",
    "source_url": "https://www.inceptionlabs.ai/blog/mercury-2-10x-free-tokens",
    "barriers": {
@@ -6909,17 +6909,14 @@
    },
    "card_required": false,
    "verify": "official_page",
-   "status": "active",
-   "verified_date": "2026-12-23",
+   "status": "ended",
+   "verified_date": "2026-12-28",
    "affiliate_url": null,
    "affiliate_program": "none_found",
    "commission_note": "No public affiliate/referral program found as of 2026-12-23; claim link goes to official site.",
-   "description_zh": "每个新账户/API key 送 1 亿免费 tokens，无需支付信息——但这是服务关停，不是领取截止：Mercury API 于 2026-12-28 关停，之后数据不可访问，tokens 在 12-28 后无法使用",
-   "description_zh_tw": "每個新賬戶/API key 送 1 億免費 tokens，無需支付資訊——但這是服務關停，不是領取截止：Mercury API 於 2026-12-28 關停，之後資料不可訪問，tokens 在 12-28 後無法使用",
-   "description_es": "100 millones de tokens gratis por cuenta/clave nueva, sin datos de pago, pero es un cierre del servicio, no una fecha límite de reclamo: la API Mercury cierra el 28 dic 2026 y los datos dejan de ser accesibles, así que los tokens no podrán usarse después del 28 dic",
-   "claim_deadline": "2026-12-28",
-   "deadline_scope": "offer",
-   "deadline_kind": "service_shutdown"
+   "description_zh": "已于 2026-12-28 结束：Mercury API 于 2026-12-28 关停，之后数据不可访问，原 1 亿免费 tokens 无法再使用",
+   "description_zh_tw": "已於 2026-12-28 結束：Mercury API 於 2026-12-28 關停，之後資料不可訪問，原 1 億免費 tokens 無法再使用",
+   "description_es": "Terminado el 2026-12-28: la API Mercury cerró el 28 dic 2026 y los datos dejaron de ser accesibles; los anteriores 100M tokens gratis ya no se pueden usar"
   },
   {
    "vendor": "PixAI",
@@ -9069,6 +9066,496 @@
    "description_zh": "免费版 $0 永久：20 席位、2 个仅公开 dataset、1 万文档、每月 25 万 API 请求、100 万 CDN 请求、100 GB 资源 + 100 GB 带宽，Sanity Context 另含每月 1000 AI credits；超限硬停不扣费。官网未明示绑卡，不计免卡",
    "description_zh_tw": "免費版 $0 永久：20 席位、2 個僅公開 dataset、1 萬文件、每月 25 萬 API 請求、100 萬 CDN 請求、100 GB 資源 + 100 GB 頻寬，Sanity Context 另含每月 1000 AI credits；超限硬停不扣費。官網未明示綁卡，不計免卡",
    "description_es": "Plan gratis $0 para siempre: 20 asientos, 2 datasets públicos, 10k documentos, 250k solicitudes API/mes, 1M CDN/mes, 100 GB; más 1.000 créditos de IA/mes. Tarjeta no indicada"
+  },
+  {
+   "vendor": "LiveTerminal",
+   "quota": "1 month of Mini free (2 vCPUs, 4 GB RAM, 15 GB disk; normally $4.99/month) with a card — $4.99 held for 4 days then released, nothing charged. Official page says active use during the trial upgrades you to 1 year free (criteria not stated); then continues at $4.99/month unless auto-renewal is turned off in Billing. Identity check not mentioned on official pricing page",
+   "category": "one_time_trial",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 0.5,
+   "url": "https://liveterminal.ai/",
+   "source_url": "https://liveterminal.ai/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-27",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-27; claim link goes to official site.",
+   "description_zh": "Mini 免费试用 1 个月（2 vCPU、4 GB 内存、15 GB 磁盘，原价 $4.99/月）：须绑卡，$4.99 预授权冻结 4 天后释放、不扣费。官网称试用期活跃使用可升级为免费 1 年（标准未公布）；之后按 $4.99/月自动续费，可在 Billing 关闭。官网定价页未提身份验证",
+   "description_zh_tw": "Mini 免費試用 1 個月（2 vCPU、4 GB 記憶體、15 GB 磁碟，原價 $4.99/月）：須綁卡，$4.99 預授權凍結 4 天後釋放、不扣費。官網稱試用期活躍使用可升級為免費 1 年（標準未公佈）；之後按 $4.99/月自動續費，可在 Billing 關閉。官網定價頁未提身份驗證",
+   "description_es": "Prueba gratis de 1 mes de Mini (2 vCPU, 4 GB RAM, 15 GB disco; normalmente $4.99/mes): requiere tarjeta, retención de $4.99 por 4 días sin cargo. La página oficial dice que el uso activo durante la prueba lo amplía a 1 año gratis (criterios no publicados); después sigue a $4.99/mes salvo desactivar la renovación en Billing"
+  },
+  {
+   "vendor": "GitHub Codespaces",
+   "quota": "Free for personal GitHub accounts: 120 core-hours of compute and 15 GB-month storage per month (60 wall-clock hours on a 2-core machine). No payment method needed; usage is blocked once the free quota is used up. Organization/enterprise plans include no free quota",
+   "category": "permanent_free",
+   "categories": [
+    "coding",
+    "infra"
+   ],
+   "est_value_usd": 10,
+   "url": "https://github.com/codespaces",
+   "source_url": "https://docs.github.com/en/enterprise-cloud@latest/billing/concepts/product-billing/github-codespaces",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Personal accounts only; not for repos owned by managed user accounts",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-28",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-28; claim link goes to official site.",
+   "description_zh": "个人 GitHub 账号免费：每月 120 core-hours 计算 + 15 GB-month 存储（2 核机器约 60 小时）。无需绑支付方式，免费额度用完即停。组织/企业计划无免费额度",
+   "description_zh_tw": "個人 GitHub 賬號免費：每月 120 core-hours 計算 + 15 GB-month 儲存（2 核機器約 60 小時）。無需綁支付方式，免費額度用完即停。組織/企業計劃無免費額度",
+   "description_es": "Gratis para cuentas personales de GitHub: 120 horas-núcleo de cómputo y 15 GB-mes de almacenamiento al mes (unas 60 horas en máquina de 2 núcleos). Sin método de pago; al agotar la cuota se bloquea. Planes de organización/empresa sin cuota gratis"
+  },
+  {
+   "vendor": "Sentry",
+   "quota": "Free Developer plan: 1 user, 5,000 errors, 5M spans, 50 session replays, 5 GB logs, 1 GB attachments, 1 uptime monitor, 1 cron monitor, 10 custom dashboards. New accounts start with a 14-day trial, then move to the free Developer plan. Card requirement not stated on official pricing page, so not counted as no-card",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 15,
+   "url": "https://sentry.io/signup/?plan=am3_f",
+   "source_url": "https://sentry.io/pricing/?",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-28",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-28; claim link goes to official site.",
+   "description_zh": "免费 Developer 版：1 用户、5000 errors、500 万 spans、50 次 session replay、5 GB 日志、1 GB 附件、1 个 uptime 监控、1 个 cron 监控、10 个自定义仪表盘。新账号先 14 天试用，之后转免费 Developer 版。官网定价页未明示绑卡，不计免卡",
+   "description_zh_tw": "免費 Developer 版：1 使用者、5000 errors、500 萬 spans、50 次 session replay、5 GB 日誌、1 GB 附件、1 個 uptime 監控、1 個 cron 監控、10 個自定義儀表盤。新賬號先 14 天試用，之後轉免費 Developer 版。官網定價頁未明示綁卡，不計免卡",
+   "description_es": "Plan Developer gratis: 1 usuario, 5.000 errores, 5M spans, 50 replays de sesión, 5 GB de logs, 1 GB de adjuntos, 1 monitor uptime, 1 monitor cron, 10 paneles. Las cuentas nuevas empiezan con 14 días de prueba y luego pasan al plan gratis. Tarjeta no indicada en la página oficial"
+  },
+  {
+   "vendor": "Honeycomb",
+   "quota": "Free forever plan: up to 20M events/month and 100M metrics data points/month, 2 triggers, distributed tracing, 60-day data retention; counter resets on the 1st of each month, no rollover. No credit card required",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 20,
+   "url": "https://ui.honeycomb.io/signup",
+   "source_url": "https://www.honeycomb.io/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-28",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-28; claim link goes to official site.",
+   "description_zh": "永久免费版：每月最高 2000 万 events + 1 亿 metrics 数据点、2 个 triggers、分布式追踪、数据保留 60 天；每月 1 日重置、不结转。免绑卡",
+   "description_zh_tw": "永久免費版：每月最高 2000 萬 events + 1 億 metrics 資料點、2 個 triggers、分散式追蹤、資料保留 60 天；每月 1 日重置、不結轉。免綁卡",
+   "description_es": "Plan gratis para siempre: hasta 20M eventos/mes y 100M puntos de métricas/mes, 2 triggers, trazado distribuido, retención de 60 días; se reinicia el día 1 de cada mes. Sin tarjeta"
+  },
+  {
+   "vendor": "Microsoft Clarity",
+   "quota": "Free forever with no traffic limits and no paid upgrade: unlimited heatmaps, websites and team members, session recordings, rage/dead click detection, 40+ filters and Copilot insights. Card requirement not stated on official pricing page, so not counted as no-card",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 10,
+   "url": "https://clarity.microsoft.com",
+   "source_url": "https://clarity.microsoft.com/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-28",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-28; claim link goes to official site.",
+   "description_zh": "永久免费、无流量上限、无付费升级：无限热力图、网站与团队成员、会话录制、rage/dead click 检测、40+ 过滤器与 Copilot insights。官网定价页未明示绑卡，不计免卡",
+   "description_zh_tw": "永久免費、無流量上限、無付費升級：無限熱力圖、網站與團隊成員、會話錄製、rage/dead click 檢測、40+ 過濾器與 Copilot insights。官網定價頁未明示綁卡，不計免卡",
+   "description_es": "Gratis para siempre sin límites de tráfico ni versión de pago: mapas de calor, sitios y miembros ilimitados, grabaciones de sesión, detección de rage/dead clicks, más de 40 filtros e insights de Copilot. Tarjeta no indicada en la página oficial"
+  },
+  {
+   "vendor": "Flagsmith",
+   "quota": "Free plan: 50,000 requests/month, 1 team member, 1 project, unlimited feature flags, environments, identities and segments, API access. No credit card required",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 5,
+   "url": "https://app.flagsmith.com/signup/",
+   "source_url": "https://www.flagsmith.com/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-28",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-28; claim link goes to official site.",
+   "description_zh": "免费版：每月 5 万 requests、1 名团队成员、1 个项目，无限 feature flags/环境/identities/segments，含 API 访问。免绑卡",
+   "description_zh_tw": "免費版：每月 5 萬 requests、1 名團隊成員、1 個專案，無限 feature flags/環境/identities/segments，含 API 訪問。免綁卡",
+   "description_es": "Plan gratis: 50.000 solicitudes/mes, 1 miembro, 1 proyecto, feature flags, entornos, identidades y segmentos ilimitados, acceso API. Sin tarjeta"
+  },
+  {
+   "vendor": "GrowthBook",
+   "quota": "Free Starter plan: up to 3 users, 1 project, unlimited feature flags, experiments and traffic, plus 1M managed warehouse events/month, 1M event forwarder events/month and 1M CDN requests/month. No credit card required",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 10,
+   "url": "https://app.growthbook.io/",
+   "source_url": "https://www.growthbook.io/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-28",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-28; claim link goes to official site.",
+   "description_zh": "免费 Starter 版：最多 3 用户、1 个项目，无限 feature flags/实验/流量，另含每月 100 万 managed warehouse events、100 万 event forwarder events、100 万 CDN requests。免绑卡",
+   "description_zh_tw": "免費 Starter 版：最多 3 使用者、1 個專案，無限 feature flags/實驗/流量，另含每月 100 萬 managed warehouse events、100 萬 event forwarder events、100 萬 CDN requests。免綁卡",
+   "description_es": "Plan Starter gratis: hasta 3 usuarios, 1 proyecto, feature flags, experimentos y tráfico ilimitados, más 1M eventos de warehouse/mes, 1M de event forwarder/mes y 1M solicitudes CDN/mes. Sin tarjeta"
+  },
+  {
+   "vendor": "Inngest",
+   "quota": "Free plan: 5 seats, 50k executions/month, 500k events/month, 5 concurrent steps, 100k queue depth, 50 realtime connections; execution pauses at quota instead of charging overage. No credit card required",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 10,
+   "url": "https://app.inngest.com/sign-up?ref=pricing-card-hobby",
+   "source_url": "https://www.inngest.com/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-28",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-28; claim link goes to official site.",
+   "description_zh": "免费版：5 席位、每月 5 万 executions、50 万 events、5 并发 steps、10 万队列深度、50 实时连接；超额暂停执行不扣费。免绑卡",
+   "description_zh_tw": "免費版：5 席位、每月 5 萬 executions、50 萬 events、5 併發 steps、10 萬佇列深度、50 實時連線；超額暫停執行不扣費。免綁卡",
+   "description_es": "Plan gratis: 5 asientos, 50k ejecuciones/mes, 500k eventos/mes, 5 pasos concurrentes, cola de 100k, 50 conexiones en tiempo real; al llegar a la cuota se pausa, no se cobra. Sin tarjeta"
+  },
+  {
+   "vendor": "Render Free Tier",
+   "quota": "Free tier: 750 free instance hours per workspace per month for web services (512 MB RAM, sleeps after 15 minutes idle), free static sites, and 1 free Postgres (1 GB, expires 30 days after creation). No payment required; official docs say do not use for production",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 10,
+   "url": "https://dashboard.render.com/register",
+   "source_url": "https://render.com/docs/free",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-28",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-28; claim link goes to official site.",
+   "description_zh": "免费层：每 workspace 每月 750 免费实例小时跑 web 服务（512 MB 内存，闲置 15 分钟休眠）、免费静态站、1 个免费 Postgres（1 GB，创建后 30 天过期）。无需付款；官网明示不要用于生产",
+   "description_zh_tw": "免費層：每 workspace 每月 750 免費例項小時跑 web 服務（512 MB 記憶體，閒置 15 分鐘休眠）、免費靜態站、1 個免費 Postgres（1 GB，建立後 30 天過期）。無需付款；官網明示不要用於生產",
+   "description_es": "Nivel gratis: 750 horas de instancia gratis por workspace al mes para servicios web (512 MB RAM, duerme tras 15 minutos sin uso), sitios estáticos gratis y 1 Postgres gratis (1 GB, caduca a los 30 días). Sin pago; la documentación oficial dice no usarlo en producción"
+  },
+  {
+   "vendor": "Koyeb",
+   "quota": "Free tier: 1 free web service per organization (512 MB RAM, 0.1 vCPU, 2 GB SSD; Frankfurt or Washington, D.C. only) plus 1 free PostgreSQL (5 compute hours/month, 1 GB storage). Credit card required with a $29 pre-authorization hold that is cancelled immediately (release takes 7-21 days by bank)",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 5,
+   "url": "https://app.koyeb.com/auth/signup",
+   "source_url": "https://www.koyeb.com/docs/faqs/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Free service only in Frankfurt or Washington, D.C.",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-28",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-28; claim link goes to official site.",
+   "description_zh": "免费层：每 organization 1 个免费 web 服务（512 MB 内存、0.1 vCPU、2 GB SSD；仅法兰克福或华盛顿特区）+ 1 个免费 PostgreSQL（每月 5 计算小时、1 GB 存储）。须绑信用卡，$29 预授权冻结后立即取消（释放视银行 7-21 天）",
+   "description_zh_tw": "免費層：每 organization 1 個免費 web 服務（512 MB 記憶體、0.1 vCPU、2 GB SSD；僅法蘭克福或華盛頓特區）+ 1 個免費 PostgreSQL（每月 5 計算小時、1 GB 儲存）。須綁信用卡，$29 預授權凍結後立即取消（釋放視銀行 7-21 天）",
+   "description_es": "Nivel gratis: 1 servicio web gratis por organización (512 MB RAM, 0,1 vCPU, 2 GB SSD; solo Fráncfort o Washington D.C.) más 1 PostgreSQL gratis (5 horas de cómputo/mes, 1 GB). Requiere tarjeta con retención de $29 que se cancela de inmediato (liberación en 7-21 días según el banco)"
+  },
+  {
+   "vendor": "DigitalOcean Signup Credit",
+   "quota": "$5 signup credit automatically added when you create your first team (the old $200 trial is gone from official pages), valid 90 days, applies to all products except SaaS Add-Ons. A valid payment method is required before creating resources",
+   "category": "one_time_trial",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 1.7,
+   "url": "https://try.digitalocean.com/cloud/",
+   "source_url": "https://docs.digitalocean.com/platform/billing/signup-credit/",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "New customers only; first team only",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-28",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-28; claim link goes to official site.",
+   "description_zh": "创建第一个 team 时自动发放 $5 注册赠金（旧 $200 试用官网已无此口径），90 天有效，适用于除 SaaS Add-Ons 外所有产品。创建资源前须绑有效支付方式",
+   "description_zh_tw": "建立第一個 team 時自動發放 $5 註冊贈金（舊 $200 試用官網已無此口徑），90 天有效，適用於除 SaaS Add-Ons 外所有產品。建立資源前須綁有效支付方式",
+   "description_es": "$5 de crédito de registro al crear tu primer equipo (la antigua prueba de $200 ya no aparece en las páginas oficiales), válido 90 días, para todos los productos excepto SaaS Add-Ons. Se requiere un método de pago válido antes de crear recursos"
+  },
+  {
+   "vendor": "Cloudflare R2",
+   "quota": "Free tier every month: 10 GB-month storage, 1 million Class A requests, 10 million Class B requests, free egress. Payment details must be added to activate R2; overage is billed",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 5,
+   "url": "https://dash.cloudflare.com/sign-up",
+   "source_url": "https://developers.cloudflare.com/r2/pricing/",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-28",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-28; claim link goes to official site.",
+   "description_zh": "每月免费层：10 GB-month 存储、100 万 Class A 请求、1000 万 Class B 请求、出站流量免费。开通 R2 须绑支付方式，超额扣费",
+   "description_zh_tw": "每月免費層：10 GB-month 儲存、100 萬 Class A 請求、1000 萬 Class B 請求、出站流量免費。開通 R2 須綁支付方式，超額扣費",
+   "description_es": "Nivel gratis mensual: 10 GB-mes de almacenamiento, 1 millón de solicitudes Clase A, 10 millones Clase B, salida gratis. Hay que añadir datos de pago para activar R2; el exceso se cobra"
+  },
+  {
+   "vendor": "Upstash Redis",
+   "quota": "Free plan: 1 database, 250 MB data, 500K commands/month, 10 GB bandwidth/month, up to 10,000 commands/sec. No credit card required; note adding a payment method upgrades free resources to pay-as-you-go and the free quota no longer applies",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 5,
+   "url": "https://upstash.com/docs/common/account/createaccount",
+   "source_url": "https://upstash.com/pricing/redis",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-28",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-28; claim link goes to official site.",
+   "description_zh": "免费版：1 个数据库、250 MB 数据、每月 50 万 commands、10 GB 带宽、最高 1 万 commands/秒。免绑卡；注意绑支付方式会把免费资源升级为按量付费、免费额度不再保留",
+   "description_zh_tw": "免費版：1 個資料庫、250 MB 資料、每月 50 萬 commands、10 GB 頻寬、最高 1 萬 commands/秒。免綁卡；注意綁支付方式會把免費資源升級為按量付費、免費額度不再保留",
+   "description_es": "Plan gratis: 1 base de datos, 250 MB, 500K comandos/mes, 10 GB de ancho de banda/mes, hasta 10.000 comandos/seg. Sin tarjeta; ojo: añadir un método de pago convierte los recursos gratis en pago por uso y la cuota gratis deja de aplicar"
+  },
+  {
+   "vendor": "WorkOS",
+   "quota": "User management (AuthKit) free up to 1,000,000 monthly active users, plus first 1,000 Radar checks free; all products free in staging. No credit card needed until you move to production, so not counted as no-card. Enterprise SSO/directory sync are paid per connection",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 15,
+   "url": "https://dashboard.workos.com/",
+   "source_url": "https://workos.com/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-28",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-28; claim link goes to official site.",
+   "description_zh": "用户管理（AuthKit）免费至 100 万月活用户，Radar 前 1000 次检查免费；所有产品 staging 环境免费。进 production 前无需绑卡，故不计免卡。企业 SSO/目录同步按 connection 付费",
+   "description_zh_tw": "使用者管理（AuthKit）免費至 100 萬月活使用者，Radar 前 1000 次檢查免費；所有產品 staging 環境免費。進 production 前無需綁卡，故不計免卡。企業 SSO/目錄同步按 connection 付費",
+   "description_es": "Gestión de usuarios (AuthKit) gratis hasta 1.000.000 de usuarios activos mensuales, más las primeras 1.000 comprobaciones de Radar gratis; todo gratis en staging. Sin tarjeta hasta pasar a producción, por eso no cuenta como sin tarjeta. SSO empresarial y sincronización de directorio se pagan por conexión"
+  },
+  {
+   "vendor": "Kinde",
+   "quota": "Free plan $0 forever: 10,500 monthly active users included, 5 organizations, 2 environments, 10 feature flags, 1 enterprise SSO connection. No credit card required",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 10,
+   "url": "https://app.kinde.com/register",
+   "source_url": "https://www.kinde.com/pricing/",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-28",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-28; claim link goes to official site.",
+   "description_zh": "免费版 $0 永久：含 10,500 月活用户、5 个 organizations、2 个环境、10 个 feature flags、1 个企业 SSO 连接。免绑卡",
+   "description_zh_tw": "免費版 $0 永久：含 10,500 月活使用者、5 個 organizations、2 個環境、10 個 feature flags、1 個企業 SSO 連線。免綁卡",
+   "description_es": "Plan gratis $0 para siempre: 10.500 usuarios activos mensuales incluidos, 5 organizaciones, 2 entornos, 10 feature flags, 1 conexión SSO empresarial. Sin tarjeta"
+  },
+  {
+   "vendor": "Nomic Atlas",
+   "quota": "Free Starter plan: 1 public dataset, file uploads (CSV/JSON etc.), Hugging Face connector, and 3 queries with the advanced assistant (cadence not stated on official pricing page). Card requirement not stated, so not counted as no-card",
+   "category": "permanent_free",
+   "categories": [
+    "embedding",
+    "infra"
+   ],
+   "est_value_usd": 3,
+   "url": "https://atlas.nomic.ai/",
+   "source_url": "https://atlas.nomic.ai/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Public dataset on free plan",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-28",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-28; claim link goes to official site.",
+   "description_zh": "免费 Starter 版：1 个公开 dataset、文件上传（CSV/JSON 等）、Hugging Face 连接器、3 次高级助手查询（官网定价页未写周期）。绑卡未明示，不计免卡",
+   "description_zh_tw": "免費 Starter 版：1 個公開 dataset、檔案上傳（CSV/JSON 等）、Hugging Face 聯結器、3 次高階助手查詢（官網定價頁未寫週期）。綁卡未明示，不計免卡",
+   "description_es": "Plan Starter gratis: 1 dataset público, subida de archivos (CSV/JSON), conector de Hugging Face y 3 consultas con el asistente avanzado (cadencia no indicada en la página oficial). Tarjeta no indicada"
+  },
+  {
+   "vendor": "Massive (Polygon.io)",
+   "quota": "Stocks Basic free plan: 5 API calls/minute, end-of-day data, 2 years of history, reference data, corporate actions, technical indicators and minute aggregates. No credit card; individual plans are for personal, non-professional use only",
+   "category": "permanent_free",
+   "categories": [
+    "search",
+    "text",
+    "infra"
+   ],
+   "est_value_usd": 5,
+   "url": "https://massive.com/dashboard",
+   "source_url": "https://massive.com/stocks",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Personal, non-professional use only",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-28",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-28; claim link goes to official site.",
+   "description_zh": "Stocks Basic 免费版：每分钟 5 次 API 调用、日终数据、2 年历史、参考数据、公司行动、技术指标与分钟聚合。免绑卡；个人计划仅限个人非专业用途",
+   "description_zh_tw": "Stocks Basic 免費版：每分鐘 5 次 API 呼叫、日終資料、2 年曆史、參考資料、公司行動、技術指標與分鐘聚合。免綁卡；個人計劃僅限個人非專業用途",
+   "description_es": "Plan Stocks Basic gratis: 5 llamadas API/minuto, datos de fin de día, 2 años de histórico, datos de referencia, acciones corporativas, indicadores técnicos y agregados por minuto. Sin tarjeta; planes individuales solo para uso personal no profesional"
+  },
+  {
+   "vendor": "Mapbox",
+   "quota": "Monthly free tiers after adding a payment method: 50,000 web map loads, 25,000 mobile MAU, 100,000 requests each for Directions/Matrix/Isochrone and more. Without a card, quick sign-up only gets much smaller trial limits (e.g. 5,000 web loads/month)",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 15,
+   "url": "https://account.mapbox.com/auth/signup/",
+   "source_url": "https://www.mapbox.com/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Full free tiers require a payment method; no-card trial limits are far smaller",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-28",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-28; claim link goes to official site.",
+   "description_zh": "绑支付方式后每月免费层：5 万 web 地图加载、2.5 万移动 MAU、Directions/Matrix/Isochrone 各 10 万请求等。无卡快速注册只有小得多的试用限额（如 web 加载 5000/月）",
+   "description_zh_tw": "綁支付方式後每月免費層：5 萬 web 地圖載入、2.5 萬移動 MAU、Directions/Matrix/Isochrone 各 10 萬請求等。無卡快速註冊只有小得多的試用限額（如 web 載入 5000/月）",
+   "description_es": "Niveles gratis mensuales tras añadir un método de pago: 50.000 cargas de mapa web, 25.000 MAU móviles, 100.000 solicitudes de Directions/Matrix/Isochrone y más. Sin tarjeta, el registro rápido solo da límites de prueba mucho menores (p. ej. 5.000 cargas web/mes)"
   }
  ]
 }
