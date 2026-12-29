@@ -3108,11 +3108,281 @@
    "date": "2026-12-28",
    "type": "expired",
    "vendor": "Inception Labs (Mercury)",
-   "summary_en": "Ended 2026-12-28: the Mercury API shut down on Dec 28, 2026 and data became inaccessible after that date; the former 100M free tokens can no longer be used",
-   "summary_zh": "已于 2026-12-28 结束：Mercury API 于 2026-12-28 关停，之后数据不可访问，原 1 亿免费 tokens 无法再使用",
-   "summary_zh_tw": "已於 2026-12-28 結束：Mercury API 於 2026-12-28 關停，之後資料不可訪問，原 1 億免費 tokens 無法再使用",
-   "summary_es": "Terminado el 2026-12-28: la API Mercury cerró el 28 dic 2026 y los datos dejaron de ser accesibles; los anteriores 100M tokens gratis ya no se pueden usar",
+   "summary_en": "Ended 2026-12-28: the Mercury API shut down on Dec 28, 2026 — a service shutdown, not a claim deadline — and data became inaccessible after that date; the former 100M free tokens can no longer be used",
+   "summary_zh": "已于 2026-12-28 结束：Mercury API 于 2026-12-28 关停，这是服务关停、不是领取截止，之后数据不可访问，原 1 亿免费 tokens 无法再使用",
+   "summary_zh_tw": "已於 2026-12-28 結束：Mercury API 於 2026-12-28 關停，這是服務關停、不是領取截止，之後資料不可訪問，原 1 億免費 tokens 無法再使用",
+   "summary_es": "Terminado el 2026-12-28: la API Mercury cerró el 28 dic 2026 — cierre del servicio, no una fecha límite de reclamo — y los datos dejaron de ser accesibles; los anteriores 100M tokens gratis ya no se pueden usar",
    "source_url": "https://www.inceptionlabs.ai/blog/mercury-2-10x-free-tokens"
+  },
+  {
+   "date": "2026-12-28",
+   "type": "added",
+   "vendor": "Devsky",
+   "summary_en": "One free small VM per account and per IP: 4 vCPU / 8 GB RAM / 30 GB SSD, Debian 13 in Paris with root, SSH and web terminal, free 24/7 while it runs. Catches: a free VM idle for 30 minutes is removed automatically unless the account has a subscription or paid VM, the free VM cannot start from a VPN/proxy/datacenter IP, and capacity is not guaranteed without a paid subscription. Card requirement for the free VM is not stated on the official pricing page, so not counted as no-card",
+   "summary_zh": "每账号每 IP 一台免费小 VM：4 vCPU / 8 GB 内存 / 30 GB SSD，巴黎 Debian 13，root+SSH+网页终端，运行期间 24/7 免费。注意：免费 VM 闲置 30 分钟自动删除（有订阅或付费 VM 的账号除外），不能从 VPN/代理/机房 IP 启动，无付费订阅不保证有容量。官网定价页未明示免费 VM 是否绑卡，不计免卡",
+   "summary_zh_tw": "每賬號每 IP 一臺免費小 VM：4 vCPU / 8 GB 記憶體 / 30 GB SSD，巴黎 Debian 13，root+SSH+網頁終端，執行期間 24/7 免費。注意：免費 VM 閒置 30 分鐘自動刪除（有訂閱或付費 VM 的賬號除外），不能從 VPN/代理/機房 IP 啟動，無付費訂閱不保證有容量。官網定價頁未明示免費 VM 是否綁卡，不計免卡",
+   "summary_es": "Una VM pequeña gratis por cuenta e IP: 4 vCPU / 8 GB RAM / 30 GB SSD, Debian 13 en París con root, SSH y terminal web, gratis 24/7 mientras corre. Ojo: una VM gratis inactiva 30 minutos se elimina automáticamente salvo que la cuenta tenga suscripción o VM de pago, no puede arrancar desde IP de VPN/proxy/datacenter y la capacidad no está garantizada sin suscripción de pago. Tarjeta no indicada en la página oficial",
+   "source_url": "https://devsky.cloud/pricing"
+  },
+  {
+   "date": "2026-12-28",
+   "type": "added",
+   "vendor": "Apple Creator Studio",
+   "summary_en": "New subscribers get 1 month free of the pro creative bundle (Final Cut Pro, Logic Pro, Pixelmator Pro, Motion, Compressor, MainStage, plus premium Keynote/Pages/Numbers/Freeform features) on Mac/iPad; buying a new Mac or qualifying iPad extends the free trial to 3 months. After the trial it auto-renews at $12.99/month or $129/year (students/educators $2.99/month) until cancelled, so cancel before the trial ends if you do not want to pay",
+   "summary_zh": "新订阅用户免费 1 个月专业创作套装（Final Cut Pro、Logic Pro、Pixelmator Pro、Motion、Compressor、MainStage，另含 Keynote/Pages/Numbers/Freeform 高级功能），Mac/iPad 可用；买新 Mac 或符合条件的 iPad 免费期延至 3 个月。试用后自动续费 $12.99/月或 $129/年（学生/教师 $2.99/月），不想付费须在试用结束前取消",
+   "summary_zh_tw": "新訂閱使用者免費 1 個月專業創作套裝（Final Cut Pro、Logic Pro、Pixelmator Pro、Motion、Compressor、MainStage，另含 Keynote/Pages/Numbers/Freeform 高階功能），Mac/iPad 可用；買新 Mac 或符合條件的 iPad 免費期延至 3 個月。試用後自動續費 $12.99/月或 $129/年（學生/教師 $2.99/月），不想付費須在試用結束前取消",
+   "summary_es": "Nuevos suscriptores: 1 mes gratis del paquete creativo profesional (Final Cut Pro, Logic Pro, Pixelmator Pro, Motion, Compressor, MainStage y funciones premium de Keynote/Pages/Numbers/Freeform) en Mac/iPad; con un Mac nuevo o iPad elegible, 3 meses gratis. Después se renueva automáticamente a $12.99/mes o $129/año (estudiantes $2.99/mes); cancela antes de que acabe la prueba si no quieres pagar",
+   "source_url": "https://creatorstudio.apple.com/info/try/"
+  },
+  {
+   "date": "2026-12-28",
+   "type": "added",
+   "vendor": "Cloudflare Browser Run",
+   "summary_en": "Workers Free plan includes 10 minutes of hosted browser time per day (3 concurrent browsers), including the /crawl endpoint: up to 5 crawl jobs per day, max 100 pages per crawl, returning HTML/Markdown/JSON for feeding docs or sites to an AI. Over the daily limit it returns 429 until the next UTC day. Card requirement is not stated on the official limits page, so not counted as no-card",
+   "summary_zh": "Workers Free 计划每天含 10 分钟托管浏览器时间（3 个并发浏览器），含 /crawl 接口：每天最多 5 个抓取任务、单次最多 100 页，返回 HTML/Markdown/JSON，可把文档或整站喂给 AI。超日限额返回 429，次日 UTC 重置。官网限额页未明示绑卡，不计免卡",
+   "summary_zh_tw": "Workers Free 計劃每天含 10 分鐘託管瀏覽器時間（3 個併發瀏覽器），含 /crawl 介面：每天最多 5 個抓取任務、單次最多 100 頁，返回 HTML/Markdown/JSON，可把文件或整站餵給 AI。超日限額返回 429，次日 UTC 重置。官網限額頁未明示綁卡，不計免卡",
+   "summary_es": "El plan Workers Free incluye 10 minutos diarios de navegador alojado (3 concurrentes), con el endpoint /crawl: hasta 5 trabajos de rastreo al día, máx. 100 páginas por trabajo, en HTML/Markdown/JSON para alimentar una IA. Al superar el límite devuelve 429 hasta el día siguiente UTC. Tarjeta no indicada en la página oficial",
+   "source_url": "https://developers.cloudflare.com/browser-run/limits/"
+  },
+  {
+   "date": "2026-12-28",
+   "type": "added",
+   "vendor": "Gemini Certified University Student",
+   "summary_en": "Free Google certification exam for college/university students: registration is free of charge, multiple-choice exam (2 hours once launched, register again after 8 days if you miss the 14-day window), focused on Gemini's free features, no Gemini Pro subscription needed. Passing earns a digital certificate and badge valid for 3 years",
+   "summary_zh": "Google 免费大学生认证考试：报名免费，选择题考试（启动后 2 小时完成，14 天内未考需等 8 天重新报名），考 Gemini 免费功能，无需 Gemini Pro 订阅。通过得电子证书+数字徽章，有效期 3 年；考试语言 13 种，不含中文",
+   "summary_zh_tw": "Google 免費大學生認證考試：報名免費，選擇題考試（啟動後 2 小時完成，14 天內未考需等 8 天重新報名），考 Gemini 免費功能，無需 Gemini Pro 訂閱。透過得電子證書+數字徽章，有效期 3 年；考試語言 13 種，不含中文",
+   "summary_es": "Examen de certificación gratuito de Google para estudiantes universitarios: inscripción sin costo, examen de opción múltiple (2 horas al iniciarlo; si pierdes la ventana de 14 días, espera 8 días para reinscribirte), centrado en las funciones gratuitas de Gemini, sin necesidad de Gemini Pro. Al aprobar: certificado digital e insignia válidos por 3 años",
+   "source_url": "https://support.google.com/googleforeducation/answer/16561655"
+  },
+  {
+   "date": "2026-12-28",
+   "type": "changed",
+   "vendor": "Fireworks AI",
+   "summary_en": "$1 free credits for new accounts (per official blog; not on current pricing page). Plus: free fine-tuning (serverless LoRA training) on GLM-5.3-Flash and Inkling 2 Small through Jan 7, 2027, using Training SDK 1.2.44; serving the trained adapter is billed at normal per-token prices",
+   "summary_zh": "$1 新账号免费额度（官网博客口径，现行定价页未列）。另：GLM-5.3-Flash 与 Inkling 2 Small 免费微调（Serverless LoRA 训练）至 2027-01-07，需 Training SDK 1.2.44；训练好的模型调用按正常 token 价格收费",
+   "summary_zh_tw": "$1 新賬號免費額度（官網部落格口徑，現行定價頁未列）。另：GLM-5.3-Flash 與 Inkling 2 Small 免費微調（Serverless LoRA 訓練）至 2027-01-07，需 Training SDK 1.2.44；訓練好的模型呼叫按正常 token 價格收費",
+   "summary_es": "$1 de crédito gratis para cuentas nuevas (según el blog oficial; no figura en la página de precios actual). Además: ajuste fino gratis (entrenamiento LoRA serverless) de GLM-5.3-Flash e Inkling 2 Small hasta el 7 de enero de 2027, con Training SDK 1.2.44; servir el adaptador entrenado se cobra al precio normal por token",
+   "source_url": "https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free"
+  },
+  {
+   "date": "2026-12-28",
+   "type": "changed",
+   "vendor": "GitHub Student Developer Pack",
+   "summary_en": "Free GitHub Pro + Copilot Student + $100 Azure + partner bundle for verified students, including three separate free 1-year domains: Name.com (25+ extensions incl. .dev/.app/.live/.studio), Namecheap .me + 1-year SSL, and one standard .TECH domain. First year free; renewals are paid, check the renewal price before claiming",
+   "summary_zh": "验证学生免费 GitHub Pro + Copilot Student + $100 Azure + 合作伙伴礼包，含三个可分别领取的免费 1 年域名：Name.com（25+ 后缀，含 .dev/.app/.live/.studio）、Namecheap .me + 1 年 SSL、一个标准 .TECH 域名。首年免费，续费收费，领取前看清续费价",
+   "summary_zh_tw": "驗證學生免費 GitHub Pro + Copilot Student + $100 Azure + 合作夥伴禮包，含三個可分別領取的免費 1 年域名：Name.com（25+ 字尾，含 .dev/.app/.live/.studio）、Namecheap .me + 1 年 SSL、一個標準 .TECH 域名。首年免費，續費收費，領取前看清續費價",
+   "summary_es": "GitHub Pro gratis + Copilot Student + $100 en Azure + paquete de socios para estudiantes verificados, incluidos tres dominios gratis de 1 año por separado: Name.com (más de 25 extensiones, incl. .dev/.app/.live/.studio), Namecheap .me + SSL de 1 año y un dominio .TECH estándar. Primer año gratis; la renovación es de pago",
+   "source_url": "https://education.github.com/pack"
+  },
+  {
+   "date": "2026-12-28",
+   "type": "added",
+   "vendor": "Sybil",
+   "summary_en": "All open models free in chat and via API until Jan 1, 2027 9:00 AM Pacific, incl. DeepSeek V4.1 Flash, GLM 5.3 Flash, gpt-oss 120B, OpenAI-compatible endpoint api.hub.sybil.com/v1; no free plan after that (paid plan or credits). Account + API key required; card requirement not stated on official pricing page, so not counted as no-card. Free-period requests may be stored — keep sensitive content out; rate limits unpublished. Short-lived, not counted in monthly estimate",
+   "summary_zh": "全部开放模型聊天+API 免费至 2027-01-01 09:00 太平洋时间（北京时间 01-02 01:00），含 DeepSeek V4.1 Flash、GLM 5.3 Flash、gpt-oss 120B 等，OpenAI 兼容接口 api.hub.sybil.com/v1；之后无免费计划，须付费套餐或买 credits。须注册账号拿 API key，官网未明示绑卡、不计免卡；免费期请求可能被存储，敏感内容别发；速率限制未公布。期限短，不计入每月估值",
+   "summary_zh_tw": "全部開放模型聊天+API 免費至 2027-01-01 09:00 太平洋時間（北京時間 01-02 01:00），含 DeepSeek V4.1 Flash、GLM 5.3 Flash、gpt-oss 120B 等，OpenAI 相容介面 api.hub.sybil.com/v1；之後無免費計劃，須付費套餐或買 credits。須註冊賬號拿 API key，官網未明示綁卡、不計免卡；免費期請求可能被儲存，敏感內容別發；速率限制未公佈。期限短，不計入每月估值",
+   "summary_es": "Todos los modelos abiertos gratis en chat y API hasta el 1 de enero de 2027 a las 9:00 PT, incluidos DeepSeek V4.1 Flash, GLM 5.3 Flash y gpt-oss 120B, con API compatible con OpenAI en api.hub.sybil.com/v1; después no hay plan gratuito. Requiere cuenta y clave API; tarjeta no indicada en la página oficial. Las solicitudes del periodo gratuito pueden almacenarse: no envíes datos sensibles. Límites de velocidad no publicados",
+   "source_url": "https://sybil.com/pricing"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "added",
+   "vendor": "Vercel Hobby",
+   "summary_en": "Free Hobby plan: 100 GB Fast Data Transfer, 10 GB Fast Origin Transfer, 1M CDN requests, 1M Function Invocations, 4h Active CPU, 360 GB-hrs Provisioned Memory, 5K Image Transformations and 50K Web Analytics events per month, 1 developer seat. Overages cannot be bought on Hobby; most limits reset after 30 days and the team can be paused. Card requirement not stated on official pricing page, so not counted as no-card",
+   "summary_zh": "免费 Hobby 版：每月 100 GB Fast Data Transfer、10 GB Fast Origin Transfer、100 万 CDN requests、100 万 Function Invocations、4 小时 Active CPU、360 GB-hrs Provisioned Memory、5000 次 Image Transformations、5 万 Web Analytics events，1 个开发者席位。Hobby 超限不能买量，多数限额 30 天后恢复，team 可能被 pause。官网定价页未明示绑卡，不计免卡",
+   "summary_zh_tw": "免費 Hobby 版：每月 100 GB Fast Data Transfer、10 GB Fast Origin Transfer、100 萬 CDN requests、100 萬 Function Invocations、4 小時 Active CPU、360 GB-hrs Provisioned Memory、5000 次 Image Transformations、5 萬 Web Analytics events，1 個開發者席位。Hobby 超限不能買量，多數限額 30 天後恢復，team 可能被 pause。官網定價頁未明示綁卡，不計免卡",
+   "summary_es": "Plan Hobby gratis: 100 GB de Fast Data Transfer, 10 GB de Fast Origin Transfer, 1M solicitudes CDN, 1M invocaciones de funciones, 4h de CPU activa, 360 GB-h de memoria, 5K transformaciones de imagen y 50K eventos de Web Analytics al mes, 1 asiento. En Hobby no se puede comprar exceso; la mayoría de límites se reinician a los 30 días. Tarjeta no indicada en la página oficial",
+   "source_url": "https://vercel.com/pricing"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "added",
+   "vendor": "Contentful",
+   "summary_en": "Free plan $0 forever: 10 users, 2 roles, 2 locales, 100K API calls/month, 50 GB CDN bandwidth/month, 1 Starter Space (25 content types, 2 environments, 10,000 records). Hard caps, no overage billing; positioned for learning/exploring. No credit card required",
+   "summary_zh": "免费版 $0 永久：10 用户、2 roles、2 locales、每月 10 万 API calls、50 GB CDN 带宽、1 个 Starter Space（25 content types、2 environments、1 万 records）。硬上限、无超额扣费，定位学习探索。免绑卡",
+   "summary_zh_tw": "免費版 $0 永久：10 使用者、2 roles、2 locales、每月 10 萬 API calls、50 GB CDN 頻寬、1 個 Starter Space（25 content types、2 environments、1 萬 records）。硬上限、無超額扣費，定位學習探索。免綁卡",
+   "summary_es": "Plan gratis $0 para siempre: 10 usuarios, 2 roles, 2 locales, 100K llamadas API/mes, 50 GB de CDN/mes, 1 Starter Space (25 tipos de contenido, 2 entornos, 10.000 registros). Límites duros sin cobro por exceso. Sin tarjeta",
+   "source_url": "https://www.contentful.com/pricing/"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "added",
+   "vendor": "Storyblok",
+   "summary_en": "Free Starter plan: 1 space, 1 seat, 100 GB traffic, 100k API requests and 25k AI credits per month, 2 locales, 20,000 stories, 2,000 assets; new spaces also get a 45-day Growth Plus trial. Positioned for testing/personal projects. Starter is always free and needs no credit card",
+   "summary_zh": "免费 Starter 版：1 space、1 席位、每月 100 GB 流量、10 万 API requests、2.5 万 AI credits，2 locales、2 万 stories、2000 assets；新 space 另有 45 天 Growth Plus 试用。定位测试/个人项目。Starter 永久免费、免绑卡",
+   "summary_zh_tw": "免費 Starter 版：1 space、1 席位、每月 100 GB 流量、10 萬 API requests、2.5 萬 AI credits，2 locales、2 萬 stories、2000 assets；新 space 另有 45 天 Growth Plus 試用。定位測試/個人專案。Starter 永久免費、免綁卡",
+   "summary_es": "Plan Starter gratis: 1 space, 1 asiento, 100 GB de tráfico, 100k solicitudes API y 25k créditos IA al mes, 2 locales, 20.000 stories, 2.000 assets; los spaces nuevos tienen 45 días de prueba Growth Plus. Starter es gratis para siempre y sin tarjeta",
+   "source_url": "https://www.storyblok.com/pricing"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "added",
+   "vendor": "Hygraph",
+   "summary_en": "Free Hobby plan $0 always (hard limit): 3 seats, 2 locales, 2 standard roles, 1,000 entries, 500,000 API calls, 100 GB asset traffic, 20 models, 10 components, 1 environment, unlimited asset storage, 50 MB/asset. Overages are blocked until the next billing period. No credit card required",
+   "summary_zh": "免费 Hobby 版 $0 永久（硬上限）：3 席位、2 locales、2 standard roles、1000 entries、50 万 API calls、100 GB asset 流量、20 models、10 components、1 environment、asset 存储无限、单文件 50 MB。超限阻断到下个计费周期。免绑卡",
+   "summary_zh_tw": "免費 Hobby 版 $0 永久（硬上限）：3 席位、2 locales、2 standard roles、1000 entries、50 萬 API calls、100 GB asset 流量、20 models、10 components、1 environment、asset 儲存無限、單檔案 50 MB。超限阻斷到下個計費週期。免綁卡",
+   "summary_es": "Plan Hobby gratis $0 siempre (límite duro): 3 asientos, 2 locales, 2 roles estándar, 1.000 entries, 500.000 llamadas API, 100 GB de tráfico de assets, 20 modelos, 10 componentes, 1 entorno, almacenamiento ilimitado, 50 MB/asset. Sin tarjeta",
+   "source_url": "https://hygraph.com/pricing"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "added",
+   "vendor": "Stytch",
+   "summary_en": "Pay-as-you-go with an always-free tier: 10,000 MAU/AI agents, unlimited organizations, 5 SSO/SCIM connections, 1,000 M2M tokens and 10,000 fingerprints per month at $0 base. This is not a hard-cap free plan: usage beyond the free tier is billed per unit. Card requirement not stated on official pricing page, so not counted as no-card",
+   "summary_zh": "按量付费带永久免费档：每月 1 万 MAU/AI agents、无限 organizations、5 个 SSO/SCIM connections、1000 M2M tokens、1 万 fingerprints，基础费 $0。注意这不是硬上限免费版，超出免费档按量扣费。官网定价页未明示绑卡，不计免卡",
+   "summary_zh_tw": "按量付費帶永久免費檔：每月 1 萬 MAU/AI agents、無限 organizations、5 個 SSO/SCIM connections、1000 M2M tokens、1 萬 fingerprints，基礎費 $0。注意這不是硬上限免費版，超出免費檔按量扣費。官網定價頁未明示綁卡，不計免卡",
+   "summary_es": "Pago por uso con nivel siempre gratis: 10.000 MAU/agentes IA, organizaciones ilimitadas, 5 conexiones SSO/SCIM, 1.000 tokens M2M y 10.000 fingerprints al mes con base $0. No es un plan gratis con tope duro: el exceso se factura por unidad. Tarjeta no indicada en la página oficial",
+   "source_url": "https://stytch.com/pricing"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "added",
+   "vendor": "Descope",
+   "summary_en": "Free Forever plan: 7,500 MAU, 10 monthly active tenants, 3 SSO connections, 1 federated app (OIDC), 5 test users, 10,000 M2M exchanges, 2,000 MACs and 2,000 MATKs per month. No overages; exceeding limits requires an upgrade (warning + grace period). Card requirement not stated on official pricing page, so not counted as no-card",
+   "summary_zh": "Free Forever 版：每月 7500 MAU、10 个 monthly active tenants、3 个 SSO connections、1 个 federated app (OIDC)、5 test users、1 万 M2M exchanges、2000 MACs、2000 MATKs。无超额扣费，超限须升级（有警告+宽限期）。官网定价页未明示绑卡，不计免卡",
+   "summary_zh_tw": "Free Forever 版：每月 7500 MAU、10 個 monthly active tenants、3 個 SSO connections、1 個 federated app (OIDC)、5 test users、1 萬 M2M exchanges、2000 MACs、2000 MATKs。無超額扣費，超限須升級（有警告+寬限期）。官網定價頁未明示綁卡，不計免卡",
+   "summary_es": "Plan Free Forever: 7.500 MAU, 10 tenants activos mensuales, 3 conexiones SSO, 1 app federada (OIDC), 5 usuarios de prueba, 10.000 intercambios M2M, 2.000 MACs y 2.000 MATKs al mes. Sin cobro por exceso; superar límites exige actualizar. Tarjeta no indicada en la página oficial",
+   "source_url": "https://www.descope.com/pricing"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "added",
+   "vendor": "Contentsquare (Hotjar)",
+   "summary_en": "Hotjar has merged into Contentsquare; new users sign up on Contentsquare. Free plan: 200,000 sessions/month, heatmaps, session replay, surveys (100 responses/month), error/performance monitoring, funnels, 10+ integrations and 300 MCP tool calls/month; new accounts also get a 15-day Growth trial that falls back to Free. No credit card required",
+   "summary_zh": "Hotjar 已并入 Contentsquare，新用户在 Contentsquare 注册。免费版：每月 20 万 sessions、heatmaps、session replay、surveys（100 responses/月）、错误/性能监控、funnels、10+ 集成、300 次 MCP tool calls/月；新账号另有 15 天 Growth 试用，到期自动回 Free。免绑卡",
+   "summary_zh_tw": "Hotjar 已併入 Contentsquare，新使用者在 Contentsquare 註冊。免費版：每月 20 萬 sessions、heatmaps、session replay、surveys（100 responses/月）、錯誤/效能監控、funnels、10+ 整合、300 次 MCP tool calls/月；新賬號另有 15 天 Growth 試用，到期自動回 Free。免綁卡",
+   "summary_es": "Hotjar se integró en Contentsquare; los usuarios nuevos se registran en Contentsquare. Plan gratis: 200.000 sesiones/mes, mapas de calor, replay de sesiones, encuestas (100 respuestas/mes), monitoreo de errores/rendimiento, funnels, 10+ integraciones y 300 llamadas MCP/mes; 15 días de prueba Growth que vuelve a Free. Sin tarjeta",
+   "source_url": "https://contentsquare.com/hotjar/free-mcp/"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "added",
+   "vendor": "Statsig",
+   "summary_en": "Developer tier (automatic on signup): 2M metered events/month free, core product analytics, 1-year analytics data retention. Beyond 2M events you are prompted to add a card and move to Pro; staying on Developer keeps gates/configs running but Metric Lift calculations stop. Card requirement not stated on official pricing page, so not counted as no-card",
+   "summary_zh": "Developer 档（注册自动进入）：每月 200 万 metered events 免费、核心产品分析、1 年分析数据保留。超 200 万会提示绑卡升 Pro；留在 Developer 则 gate/config 继续、Metric Lift 计算停止。官网定价页未明示绑卡，不计免卡",
+   "summary_zh_tw": "Developer 檔（註冊自動進入）：每月 200 萬 metered events 免費、核心產品分析、1 年分析資料保留。超 200 萬會提示綁卡升 Pro；留在 Developer 則 gate/config 繼續、Metric Lift 計算停止。官網定價頁未明示綁卡，不計免卡",
+   "summary_es": "Nivel Developer (automático al registrarse): 2M eventos medidos/mes gratis, analítica de producto básica, retención de 1 año. Más allá de 2M se pide tarjeta para pasar a Pro; en Developer los gates/configs siguen pero Metric Lift se detiene. Tarjeta no indicada en la página oficial",
+   "source_url": "https://www.statsig.com/pricing"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "added",
+   "vendor": "ConfigCat",
+   "summary_en": "Forever Free plan: 10 feature flags, 2 environments, 2 products, 5M config JSON downloads and 20 GB network traffic per month, unlimited seats/MAUs/flag reads, 99% SLA, 7-day audit log. No card required",
+   "summary_zh": "Forever Free 版：10 feature flags、2 environments、2 products、每月 500 万 config JSON 下载、20 GB 网络流量，无限 seats/MAUs/flag reads，99% SLA、audit log 7 天。免绑卡",
+   "summary_zh_tw": "Forever Free 版：10 feature flags、2 environments、2 products、每月 500 萬 config JSON 下載、20 GB 網路流量，無限 seats/MAUs/flag reads，99% SLA、audit log 7 天。免綁卡",
+   "summary_es": "Plan Forever Free: 10 feature flags, 2 entornos, 2 productos, 5M descargas de config JSON y 20 GB de tráfico al mes, asientos/MAU/lecturas ilimitados, SLA 99%, audit log de 7 días. Sin tarjeta",
+   "source_url": "https://configcat.com/pricing/"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "added",
+   "vendor": "RudderStack",
+   "summary_en": "Free (Core) plan $0 free forever: 250K events/month, 10 team members, 16+ SDK sources, 200+ cloud destinations, 10 Reverse ETL connections, 5 transformations, warehouse sync every 3 hours, 1 tracking plan. Processing stops after a second consecutive overage. Card requirement not stated on official pricing page, so not counted as no-card",
+   "summary_zh": "Free (Core) 版 $0 永久：每月 25 万 events、10 名团队成员、16+ SDK sources、200+ cloud destinations、10 个 Reverse ETL connections、5 transformations、warehouse sync 每 3 小时、1 tracking plan。连续第二次超量后停止处理。官网定价页未明示绑卡，不计免卡",
+   "summary_zh_tw": "Free (Core) 版 $0 永久：每月 25 萬 events、10 名團隊成員、16+ SDK sources、200+ cloud destinations、10 個 Reverse ETL connections、5 transformations、warehouse sync 每 3 小時、1 tracking plan。連續第二次超量後停止處理。官網定價頁未明示綁卡，不計免卡",
+   "summary_es": "Plan Free (Core) $0 para siempre: 250K eventos/mes, 10 miembros, 16+ fuentes SDK, 200+ destinos cloud, 10 conexiones Reverse ETL, 5 transformaciones, sync de warehouse cada 3 horas, 1 tracking plan. Tarjeta no indicada en la página oficial",
+   "source_url": "https://www.rudderstack.com/pricing/"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "added",
+   "vendor": "Rev AI",
+   "summary_en": "New accounts come preloaded with 300 minutes (5 hours) of free transcription, one-time; after that it is pay-as-you-go (Reverb English $0.20/hour). Expiry of the free minutes is not stated on the official page. Card requirement not stated, so not counted as no-card",
+   "summary_zh": "新账号预装 300 分钟（5 小时）免费转写，一次性；用完后按量付费（Reverb 英文 $0.20/小时）。免费分钟过期时间官网未明示。绑卡未明示，不计免卡",
+   "summary_zh_tw": "新賬號預裝 300 分鐘（5 小時）免費轉寫，一次性；用完後按量付費（Reverb 英文 $0.20/小時）。免費分鐘過期時間官網未明示。綁卡未明示，不計免卡",
+   "summary_es": "Las cuentas nuevas incluyen 300 minutos (5 horas) de transcripción gratis, una sola vez; después es pago por uso (Reverb inglés $0,20/hora). La caducidad no se indica en la página oficial. Tarjeta no indicada",
+   "source_url": "https://www.rev.com/resources/how-to-set-up-the-rev-ai-api"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "added",
+   "vendor": "Qodo",
+   "summary_en": "14-day free trial with unlimited reviews and credits (docs cap: 100 code reviews/day/workspace, resets 00:00 UTC). No permanent free tier: reviews pause when the trial ends. No credit card required; installing needs repo admin access. Qualified open source projects can apply for free access",
+   "summary_zh": "14 天免费试用，unlimited reviews and credits（docs 上限：每 workspace 每天 100 次 code reviews，00:00 UTC 重置）。无永久免费版，试用结束 reviews 暂停。免绑卡；安装须 repo Admin 权限。合格开源项目可申请免费",
+   "summary_zh_tw": "14 天免費試用，unlimited reviews and credits（docs 上限：每 workspace 每天 100 次 code reviews，00:00 UTC 重置）。無永久免費版，試用結束 reviews 暫停。免綁卡；安裝須 repo Admin 許可權。合格開源專案可申請免費",
+   "summary_es": "Prueba gratis de 14 días con reviews y créditos ilimitados (tope en docs: 100 code reviews/día/workspace, reinicio 00:00 UTC). Sin nivel gratis permanente: al terminar la prueba las reviews se pausan. Sin tarjeta; instalar requiere acceso admin al repo. Proyectos open source cualificados pueden solicitar acceso gratis",
+   "source_url": "https://www.qodo.ai/pricing/"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "added",
+   "vendor": "CodeRabbit",
+   "summary_en": "Free plan $0: unlimited public + private repositories, PR summaries, and 3 VS Code/CLI reviews per developer per hour (rolling), max 150 files per review. Private-repo PRs get summaries only, not full reviews; public/open-source repos get free full reviews (rate limit varies by project popularity). No credit card required",
+   "summary_zh": "免费版 $0：无限 public+private 仓库、PR summaries、VS Code/CLI reviews 每开发者每小时 3 次（rolling），单次 review 上限 150 files。私有仓 PR 只有 summary、无完整 review；public/开源仓免费完整 review（限速随项目热度变）。免绑卡",
+   "summary_zh_tw": "免費版 $0：無限 public+private 倉庫、PR summaries、VS Code/CLI reviews 每開發者每小時 3 次（rolling），單次 review 上限 150 files。私有倉 PR 只有 summary、無完整 review；public/開源倉免費完整 review（限速隨專案熱度變）。免綁卡",
+   "summary_es": "Plan gratis $0: repositorios públicos y privados ilimitados, resúmenes de PR y 3 reviews de VS Code/CLI por desarrollador por hora (rolling), máximo 150 archivos por review. Los PR privados solo reciben resumen; los repos públicos/open source tienen reviews completas gratis. Sin tarjeta",
+   "source_url": "https://docs.coderabbit.ai/management/plans"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "added",
+   "vendor": "OpenWeather",
+   "summary_en": "Free plan: 60 calls/minute and 1,000,000 calls/month, including Current Weather, 5-day/3-hour Forecast, Air Pollution (AQI) and Geocoding. Careful: the separate One Call subscription (1,000 calls/day free, then paid) requires a card per the official table — do not confuse it with the Free plan. Card requirement for the Free plan is not stated, so not counted as no-card",
+   "summary_zh": "免费版：每分钟 60 calls、每月 100 万 calls，含 Current Weather、5 天/3 小时 Forecast、Air Pollution (AQI)、Geocoding。注意：单独的 One Call 订阅（每天 1000 calls 免费、超出付费）官网表明确要绑卡，别和 Free plan 混。Free plan 绑卡未明示，不计免卡",
+   "summary_zh_tw": "免費版：每分鐘 60 calls、每月 100 萬 calls，含 Current Weather、5 天/3 小時 Forecast、Air Pollution (AQI)、Geocoding。注意：單獨的 One Call 訂閱（每天 1000 calls 免費、超出付費）官網表明確要綁卡，別和 Free plan 混。Free plan 綁卡未明示，不計免卡",
+   "summary_es": "Plan gratis: 60 llamadas/minuto y 1.000.000 llamadas/mes, con Current Weather, pronóstico 5 días/3 horas, Air Pollution (AQI) y Geocoding. Ojo: la suscripción One Call aparte (1.000 llamadas/día gratis, luego de pago) requiere tarjeta según la tabla oficial. Tarjeta del plan gratis no indicada",
+   "source_url": "https://openweathermap.org/api/accuweather-openweather-migration"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "added",
+   "vendor": "WeatherAPI.com",
+   "summary_en": "Free plan: 100,000 calls/month, 10 requests/second, 3-day forecast, past-day history, realtime/search/astronomy/IP lookup and weather maps. Commercial use allowed (backlink appreciated); new accounts start with a 7-day Business trial then fall back to Free. No card needed",
+   "summary_zh": "免费版：每月 10 万 calls、每秒 10 requests、3 天预报、过去一天历史、realtime/search/astronomy/IP lookup、weather maps。允许商用（希望回链）；新账号先 7 天 Business 试用后自动落 Free。免绑卡",
+   "summary_zh_tw": "免費版：每月 10 萬 calls、每秒 10 requests、3 天預報、過去一天曆史、realtime/search/astronomy/IP lookup、weather maps。允許商用（希望回鏈）；新賬號先 7 天 Business 試用後自動落 Free。免綁卡",
+   "summary_es": "Plan gratis: 100.000 llamadas/mes, 10 solicitudes/segundo, pronóstico de 3 días, histórico del día anterior, realtime/search/astronomy/IP lookup y mapas. Uso comercial permitido; las cuentas nuevas empiezan con 7 días de prueba Business y luego pasan a Free. Sin tarjeta",
+   "source_url": "https://www.weatherapi.com/pricing"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "added",
+   "vendor": "Geoapify",
+   "summary_en": "Free plan: 3,000 credits/day (about 90,000/month, shared across all APIs; geocoding/autocomplete 1 credit per call, map tiles 0.25 credit), up to 5 requests/second. Commercial/production use allowed with attribution; all free projects on one account share the quota. No credit card required",
+   "summary_zh": "免费版：每天 3000 credits（约 9 万/月，全 API 共享；geocoding/autocomplete 每次 1 credit，map tile 0.25 credit），最高每秒 5 requests。允许商用/生产，须 attribution；同账号所有 free projects 共享额度。免绑卡",
+   "summary_zh_tw": "免費版：每天 3000 credits（約 9 萬/月，全 API 共享；geocoding/autocomplete 每次 1 credit，map tile 0.25 credit），最高每秒 5 requests。允許商用/生產，須 attribution；同賬號所有 free projects 共享額度。免綁卡",
+   "summary_es": "Plan gratis: 3.000 créditos/día (unos 90.000/mes, compartidos entre todas las API; geocoding/autocomplete 1 crédito por llamada, tiles 0,25), hasta 5 solicitudes/segundo. Uso comercial permitido con atribución. Sin tarjeta",
+   "source_url": "https://www.geoapify.com/free-maps-api/"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "added",
+   "vendor": "LocationIQ",
+   "summary_en": "Free plan: 5,000 requests/day, 2 requests/second, 60 requests/minute; Geocoding + Routing + Street & Static Maps, 2 access tokens, 48-hour cache limit on free accounts. Limited commercial use: commercial use must show a prominent 'Search by LocationIQ.com' backlink. Card requirement not stated on official pricing page, so not counted as no-card",
+   "summary_zh": "免费版：每天 5000 requests、每秒 2 requests、每分钟 60 requests；Geocoding+Routing+Street & Static Maps，2 access tokens，免费账号缓存上限 48 小时。有限商用：商用须加显著回链「Search by LocationIQ.com」。官网定价页未明示绑卡，不计免卡",
+   "summary_zh_tw": "免費版：每天 5000 requests、每秒 2 requests、每分鐘 60 requests；Geocoding+Routing+Street & Static Maps，2 access tokens，免費賬號快取上限 48 小時。有限商用：商用須加顯著回鏈「Search by LocationIQ.com」。官網定價頁未明示綁卡，不計免卡",
+   "summary_es": "Plan gratis: 5.000 solicitudes/día, 2/segundo, 60/minuto; Geocoding + Routing + Street & Static Maps, 2 tokens, caché máxima de 48 horas. Uso comercial limitado: exige enlace visible «Search by LocationIQ.com». Tarjeta no indicada en la página oficial",
+   "source_url": "https://www.locationiq.com/pricing"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "added",
+   "vendor": "Finnhub",
+   "summary_en": "Free plan $0/month: 60 API calls/minute (monthly total not stated), US coverage, Websocket 50 symbols, Company News 1 year, EPS Surprises 4 quarters, Earnings Calendar 1 month (US). OHLC/tick/standardized financials are not in the free plan. Personal use only; commercial use needs written approval. Card requirement not stated, so not counted as no-card",
+   "summary_zh": "免费版 $0/月：每分钟 60 API calls（月总量未明示）、US coverage、Websocket 50 symbols、Company News 1 年、EPS Surprises 4 个季度、Earnings Calendar 1 个月（US）。OHLC/tick/标准化财报不在免费内。仅限个人用途，商用须书面批准。绑卡未明示，不计免卡",
+   "summary_zh_tw": "免費版 $0/月：每分鐘 60 API calls（月總量未明示）、US coverage、Websocket 50 symbols、Company News 1 年、EPS Surprises 4 個季度、Earnings Calendar 1 個月（US）。OHLC/tick/標準化財報不在免費內。僅限個人用途，商用須書面批準。綁卡未明示，不計免卡",
+   "summary_es": "Plan gratis $0/mes: 60 llamadas API/minuto (total mensual no indicado), cobertura US, Websocket 50 símbolos, Company News 1 año, EPS Surprises 4 trimestres, Earnings Calendar 1 mes (US). Solo uso personal; el uso comercial necesita aprobación escrita. Tarjeta no indicada",
+   "source_url": "https://finnhub.io/pricing"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "added",
+   "vendor": "ClickHouse Cloud",
+   "summary_en": "$300 credits for 30 days, one-time trial (not a permanent free tier); Basic/Scale/Enterprise can all start a free trial, metered by compute + storage. Card requirement not stated on official pricing page, so not counted as no-card. Monthly estimate amortizes the one-time credit",
+   "summary_zh": "$300 credits / 30 天，一次性试用（不是永久免费层）；Basic/Scale/Enterprise 均可 start free trial，按 compute+storage 计量。官网定价页未明示绑卡，不计免卡。月估值已把一次性赠金摊算",
+   "summary_zh_tw": "$300 credits / 30 天，一次性試用（不是永久免費層）；Basic/Scale/Enterprise 均可 start free trial，按 compute+storage 計量。官網定價頁未明示綁卡，不計免卡。月估值已把一次性贈金攤算",
+   "summary_es": "$300 de créditos por 30 días, prueba única (no es nivel gratis permanente); Basic/Scale/Enterprise pueden iniciar prueba, medido por cómputo + almacenamiento. Tarjeta no indicada en la página oficial. La estimación mensual amortiza el crédito único",
+   "source_url": "https://clickhouse.com/pricing"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "added",
+   "vendor": "Airtable",
+   "summary_en": "Free plan: 1,000 records/base, 1 GB attachments/base, 1,000 API calls/workspace/month, 100 automation runs/workspace/month, 75 automations/base, 2-week revision history and 500 AI credits/editor/month; 5 editors/creators, 50 commenters, unlimited read-only. First workspace auto-starts a 14-day Team trial, then falls back to Free; adding a payment method during the trial auto-upgrades and charges. Card requirement not stated, so not counted as no-card",
+   "summary_zh": "免费版：每 base 1000 records、1 GB attachments、每 workspace 每月 1000 API calls、100 automation runs、每 base 75 automations、2 周 revision history、每 editor 每月 500 AI credits；5 editors/creators、50 commenters、只读不限。首个 workspace 自动 14 天 Team 试用后落 Free；试用期绑支付方式会自动升级扣费。绑卡未明示，不计免卡",
+   "summary_zh_tw": "免費版：每 base 1000 records、1 GB attachments、每 workspace 每月 1000 API calls、100 automation runs、每 base 75 automations、2 周 revision history、每 editor 每月 500 AI credits；5 editors/creators、50 commenters、只讀不限。首個 workspace 自動 14 天 Team 試用後落 Free；試用期綁支付方式會自動升級扣費。綁卡未明示，不計免卡",
+   "summary_es": "Plan gratis: 1.000 registros/base, 1 GB de adjuntos/base, 1.000 llamadas API/workspace/mes, 100 ejecuciones de automatización/workspace/mes, 75 automatizaciones/base, historial de 2 semanas y 500 créditos IA/editor/mes; 5 editores, 50 comentaristas. El primer workspace inicia 14 días de prueba Team y luego pasa a Free; añadir pago en la prueba actualiza y cobra. Tarjeta no indicada",
+   "source_url": "https://support.airtable.com/articles/2277136852-airtable-plans-overview"
   }
  ]
 }
