@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "note": "Verified 2026-12-13/14 against official vendor pages where possible. est_value_usd = estimated monthly-equivalent value for gamification/display only; one-time grants amortized. Barriers/region as stated on official pages; 'not stated' does not guarantee worldwide availability.",
  "offers": [
   {
@@ -210,7 +210,7 @@
   },
   {
    "vendor": "Google Gemini",
-   "quota": "Free tier via AI Studio incl. Gemini 4 Hydrogen, 3.8/3.6 Flash and 3.5 Flash-Lite (Carbon/Neon/Argon not free); per-model limits in console. Plus the new Gemini agent rolling out free from 2026-12-14 to eligible users in the US, Canada, Australia and South Korea",
+   "quota": "Free tier via AI Studio incl. Gemini Helium, 4 Hydrogen, 3.8/3.6 Flash, 3.5/3.1 Flash-Lite and Gemma 4 (Carbon/Neon/Argon not free); per-model daily limits are account/project-dependent — check AI Studio rate-limit page. Officially published free limits: Gemini Decision 1/2 each 10,000 req/day, 200 RPM, 50K TPM (Decisions API); Gemini Transcribe 1 300 req/day, 30 RPM, 100K TPM. Plus the new Gemini agent rolling out free from 2026-12-14 to eligible users in the US, Canada, Australia and South Korea",
    "category": "permanent_free",
    "categories": [
     "text",
@@ -225,7 +225,7 @@
    ],
    "est_value_usd": 40,
    "url": "https://aistudio.google.com/apikey",
-   "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+   "source_url": "https://aistudio.google.com/docs/rate-limits",
    "barriers": {
     "card_required": false,
     "application_required": false,
@@ -235,7 +235,7 @@
    "card_required": false,
    "verify": "pricing_page",
    "status": "active",
-   "verified_date": "2026-12-16",
+   "verified_date": "2026-12-29",
    "affiliate_url": null,
    "affiliate_program": "none_found",
    "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
@@ -247,9 +247,10 @@
     "source_url": "https://ai.google.dev/gemini-api/docs/openai",
     "verified_date": "2026-12-15"
    },
-   "description_zh": "AI Studio 免费额度，含 Gemini 4 Hydrogen、3.8/3.6 Flash、3.5 Flash-Lite（Carbon/Neon/Argon 不免费）；各模型限额见控制台。另：新 Gemini agent 自 2026-12-14 起向美国、加拿大、澳大利亚、韩国符合条件的用户免费推出",
-   "description_zh_tw": "AI Studio 免費額度，含 Gemini 4 Hydrogen、3.8/3.6 Flash、3.5 Flash-Lite（Carbon/Neon/Argon 不免費）；各模型限額見主控台。另：新 Gemini agent 自 2026-12-14 起向美國、加拿大、澳洲、韓國符合條件的用戶免費推出",
-   "description_es": "Nivel gratuito mediante AI Studio incl. Gemini 4 Hydrogen, 3.8/3.6 Flash y 3.5 Flash-Lite (Carbon/Neon/Argon no son gratuitos); límites por modelo en la consola. Además del nuevo agente Gemini que se lanzará gratis a partir del 2026-12-14 para usuarios elegibles en EE. UU., Canadá, Australia y Corea del Sur"
+   "description_zh": "AI Studio 免费额度，含 Gemini Helium、4 Hydrogen、3.8/3.6 Flash、3.5/3.1 Flash-Lite 与 Gemma 4（Carbon/Neon/Argon 不免费）；各模型每日限额因账号/项目而异，以 AI Studio 限额页为准。官方公布免费限额：Decision 1/2 各 10,000 次/天、200 RPM、50K TPM（Decisions API）；Transcribe 1 为 300 次/天、30 RPM、100K TPM。另：新 Gemini agent 自 2026-12-14 起向美国、加拿大、澳大利亚、韩国符合条件的用户免费推出",
+   "description_zh_tw": "AI Studio 免費額度，含 Gemini Helium、4 Hydrogen、3.8/3.6 Flash、3.5/3.1 Flash-Lite 與 Gemma 4（Carbon/Neon/Argon 不免費）；各模型每日限額因帳號/專案而異，以 AI Studio 限額頁為準。官方公布免費限額：Decision 1/2 各 10,000 次/天、200 RPM、50K TPM（Decisions API）；Transcribe 1 為 300 次/天、30 RPM、100K TPM。另：新 Gemini agent 自 2026-12-14 起向美國、加拿大、澳洲、韓國符合條件的用戶免費推出",
+   "description_es": "Nivel gratuito mediante AI Studio incl. Gemini Helium, 4 Hydrogen, 3.8/3.6 Flash, 3.5/3.1 Flash-Lite y Gemma 4 (Carbon/Neon/Argon no son gratuitos); los límites diarios por modelo dependen de la cuenta/proyecto: consulta la página de límites de AI Studio. Límites gratuitos oficiales: Decision 1/2, 10.000 solicitudes/día cada uno, 200 RPM, 50K TPM (Decisions API); Transcribe 1, 300 solicitudes/día, 30 RPM, 100K TPM. Además del nuevo agente Gemini gratuito desde el 2026-12-14 para usuarios elegibles en EE. UU., Canadá, Australia y Corea del Sur",
+   "summary_es": "Nivel gratuito mediante AI Studio incl. Gemini Helium, 4 Hydrogen, 3.8/3.6 Flash, 3.5/3.1 Flash-Lite y Gemma 4 (Carbon/Neon/Argon no son gratuitos); los límites diarios por modelo dependen de la cuenta/proyecto: consulta la página de límites de AI Studio. Límites gratuitos oficiales: Decision 1/2, 10.000 solicitudes/día cada uno, 200 RPM, 50K TPM (Decisions API); Transcribe 1, 300 solicitudes/día, 30 RPM, 100K TPM. Además del nuevo agente Gemini gratuito desde el 2026-12-14 para usuarios elegibles en EE. UU., Canadá, Australia y Corea del Sur"
   },
   {
    "vendor": "Mistral",
@@ -847,7 +848,7 @@
    "card_required": false,
    "verify": "pricing_page",
    "status": "active",
-   "verified_date": "2026-12-28",
+   "verified_date": "2026-12-29",
    "affiliate_url": null,
    "affiliate_program": "none_found",
    "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
@@ -1006,7 +1007,7 @@
    "card_required": false,
    "verify": "pricing_page",
    "status": "active",
-   "verified_date": "2026-12-22",
+   "verified_date": "2026-12-29",
    "affiliate_url": null,
    "affiliate_program": "none_found",
    "commission_note": "No public affiliate/referral program found as of 2026-12-13; claim link goes to official site.",
@@ -2514,7 +2515,7 @@
    "card_required": true,
    "verify": "official_page",
    "status": "active",
-   "verified_date": "2026-12-22",
+   "verified_date": "2026-12-29",
    "affiliate_url": null,
    "affiliate_program": "none_found",
    "commission_note": "No public affiliate/referral program found as of 2026-12-16; claim link goes to official site.",
@@ -2771,7 +2772,7 @@
   },
   {
    "vendor": "Keenable",
-   "quota": "100,000 free search/fetch API requests per month with an API key (10 req/sec), no card required; keyless calls also free within per-IP limits. Official list value $400/mo — estimate capped conservatively here",
+   "quota": "100,000 free search/fetch API requests per month with an API key (10 req/sec), official list value $400/mo — estimate capped conservatively here. Catch: privacy/disposable email domains get only 1,000 requests until a card is saved (official pricing docs); some users report regular Gmail also landing at 1,000, so full quota is not guaranteed by email alone. Keyless calls free within per-IP limits",
    "category": "renewable_credits",
    "categories": [
     "search"
@@ -2788,13 +2789,13 @@
    "card_required": false,
    "verify": "pricing_page",
    "status": "active",
-   "verified_date": "2026-12-16",
+   "verified_date": "2026-12-29",
    "affiliate_url": null,
    "affiliate_program": "none_found",
    "commission_note": "No public affiliate/referral program found as of 2026-12-16; claim link goes to official site.",
-   "description_zh": "使用 API 密钥每月 100,000 次免费搜索/抓取 API 请求（10 次/秒），无需绑卡；无密钥调用在每 IP 限额内也免费。官网标价价值 $400/月——此处估值保守封顶",
-   "description_zh_tw": "使用 API 金鑰每月 100,000 次免費搜尋/擷取 API 請求（10 次/秒），無需綁卡；無金鑰呼叫在每 IP 限額內也免費。官網標價價值 $400/月——此處估值保守封頂",
-   "description_es": "100.000 solicitudes de API de búsqueda/recuperación gratuitas por mes con una clave de API (10 req/s), no se requiere tarjeta; las llamadas sin clave también son gratuitas dentro de los límites por IP. Valor de lista oficial de $400/mes — estimación limitada de forma conservadora aquí"
+   "description_zh": "凭 API key 每月 100,000 次免费搜索/抓取请求（10 次/秒），官网标价 $400/月，此处估值保守封顶。坑：隐私/一次性邮箱域名只给 1,000 次，绑卡后才解锁满额（官网定价文档）；也有用户实测普通 Gmail 只拿到 1,000 次，满额不保证。无 key 调用在每 IP 限额内免费",
+   "description_zh_tw": "憑 API key 每月 100,000 次免費搜尋/抓取請求（10 次/秒），官網標價 $400/月，此處估值保守封頂。坑：隱私/一次性信箱網域只給 1,000 次，綁卡後才解鎖滿額（官網定價文件）；也有用戶實測普通 Gmail 只拿到 1,000 次，滿額不保證。無 key 呼叫在每 IP 限額內免費",
+   "description_es": "100.000 solicitudes gratuitas de búsqueda/obtención por mes con clave API (10 req/s), valor oficial $400/mes, estimación conservadora. Ojo: dominios de correo privado/desechable solo reciben 1.000 solicitudes hasta guardar una tarjeta (docs oficiales); algunos usuarios reportan que Gmail también queda en 1.000, cuota completa no garantizada. Sin clave, gratis dentro de límites por IP"
   },
   {
    "vendor": "Tencent Cloud TokenHub",
@@ -2822,7 +2823,7 @@
    "card_required": true,
    "verify": "official_page",
    "status": "active",
-   "verified_date": "2026-12-22",
+   "verified_date": "2026-12-29",
    "affiliate_url": null,
    "affiliate_program": "none_found",
    "commission_note": "No public affiliate/referral program found as of 2026-12-17; claim link goes to official site.",
@@ -3085,7 +3086,7 @@
    "card_required": false,
    "verify": "official_page",
    "status": "active",
-   "verified_date": "2026-12-22",
+   "verified_date": "2026-12-29",
    "affiliate_url": null,
    "affiliate_program": "none_found",
    "commission_note": "No public affiliate/referral program found as of 2026-12-17; claim link goes to official site.",
@@ -3870,7 +3871,7 @@
    "card_required": false,
    "verify": "official_page",
    "status": "active",
-   "verified_date": "2026-12-22",
+   "verified_date": "2026-12-29",
    "affiliate_url": null,
    "affiliate_program": "none_found",
    "commission_note": "No public affiliate/referral program found as of 2026-12-18; claim link goes to official site.",
@@ -4375,7 +4376,7 @@
    "card_required": false,
    "verify": "official_page",
    "status": "active",
-   "verified_date": "2026-12-22",
+   "verified_date": "2026-12-29",
    "affiliate_url": null,
    "affiliate_program": "none_found",
    "commission_note": "No public affiliate/referral program found as of 2026-12-19; claim link goes to official site.",
@@ -6328,7 +6329,7 @@
    "card_required": false,
    "verify": "official_page",
    "status": "active",
-   "verified_date": "2026-12-22",
+   "verified_date": "2026-12-29",
    "affiliate_url": null,
    "affiliate_program": "none_found",
    "commission_note": "No public affiliate/referral program found as of 2026-12-22; claim link goes to official site.",
@@ -9699,7 +9700,7 @@
    "card_required": true,
    "verify": "official_page",
    "status": "active",
-   "verified_date": "2026-12-28",
+   "verified_date": "2026-12-29",
    "claim_deadline": "2027-01-01",
    "deadline_scope": "offer",
    "affiliate_url": null,
@@ -10015,7 +10016,7 @@
     "coding"
    ],
    "est_value_usd": 15,
-   "url": "https://app.qodo.ai/signin",
+   "url": "https://app.qodo.ai/",
    "source_url": "https://www.qodo.ai/pricing/",
    "barriers": {
     "card_required": false,
@@ -10252,6 +10253,806 @@
    "description_zh": "免费版：每 base 1000 records、1 GB attachments、每 workspace 每月 1000 API calls、100 automation runs、每 base 75 automations、2 周 revision history、每 editor 每月 500 AI credits；5 editors/creators、50 commenters、只读不限。首个 workspace 自动 14 天 Team 试用后落 Free；试用期绑支付方式会自动升级扣费。绑卡未明示，不计免卡",
    "description_zh_tw": "免費版：每 base 1000 records、1 GB attachments、每 workspace 每月 1000 API calls、100 automation runs、每 base 75 automations、2 周 revision history、每 editor 每月 500 AI credits；5 editors/creators、50 commenters、只讀不限。首個 workspace 自動 14 天 Team 試用後落 Free；試用期綁支付方式會自動升級扣費。綁卡未明示，不計免卡",
    "description_es": "Plan gratis: 1.000 registros/base, 1 GB de adjuntos/base, 1.000 llamadas API/workspace/mes, 100 ejecuciones de automatización/workspace/mes, 75 automatizaciones/base, historial de 2 semanas y 500 créditos IA/editor/mes; 5 editores, 50 comentaristas. El primer workspace inicia 14 días de prueba Team y luego pasa a Free; añadir pago en la prueba actualiza y cobra. Tarjeta no indicada"
+  },
+  {
+   "vendor": "Logto",
+   "quota": "Free plan $0/mo, no credit card required: up to 50,000 MAU and 50K access tokens per month, 3 applications, 1 machine-to-machine app, 3 social connectors, 1 custom domain, audit logs (3-day retention) and user management. No passkey sign-in, MFA, RBAC/organizations or API resources on Free; Pro starts at $24/mo",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 15,
+   "url": "https://cloud.logto.io/",
+   "source_url": "https://logto.io/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-29",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-29; claim link goes to official site.",
+   "description_zh": "免费版 $0/月，免绑卡：每月最高 5 万 MAU、5 万 access tokens，3 个 applications、1 个 machine-to-machine app、3 个 social connectors、1 个 custom domain，含 audit logs（保留 3 天）和 user management。Free 无 passkey 登录、MFA、RBAC/organizations、API resources；Pro $24/月起",
+   "description_zh_tw": "免費版 $0/月，免綁卡：每月最高 5 萬 MAU、5 萬 access tokens，3 個 applications、1 個 machine-to-machine app、3 個 social connectors、1 個 custom domain，含 audit logs（保留 3 天）和 user management。Free 無 passkey 登入、MFA、RBAC/organizations、API resources；Pro $24/月起",
+   "description_es": "Plan gratis $0/mes, sin tarjeta: hasta 50.000 MAU y 50K tokens de acceso al mes, 3 aplicaciones, 1 app machine-to-machine, 3 conectores sociales, 1 dominio personalizado, audit logs (3 días) y gestión de usuarios. Sin passkey, MFA, RBAC/organizaciones ni API resources en Free; Pro desde $24/mes"
+  },
+  {
+   "vendor": "Letta",
+   "quota": "Free plan $0/month: up to 3 stateful agents with memory, 5 MiB storage per memory repository. No model usage included — bring your own API keys or an external coding plan (ChatGPT/Codex, Kimi, Z.AI), or purchase credits (1,000 credits = $1; cloud sandbox runtime has no free allowance). Card requirement not stated on official pricing page, so not counted as no-card",
+   "category": "permanent_free",
+   "categories": [
+    "infra",
+    "coding"
+   ],
+   "est_value_usd": 5,
+   "url": "https://chat.letta.com/",
+   "source_url": "https://docs.letta.com/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-29",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-29; claim link goes to official site.",
+   "description_zh": "免费版 $0/月：最高 3 个带记忆的 stateful agents，每 memory repository 5 MiB 存储。不含模型用量——自带 API key 或外部 coding plan（ChatGPT/Codex、Kimi、Z.AI），或购买 credits（1000 credits = $1；cloud sandbox runtime 无免费额度）。官网定价页未明示绑卡，不计免卡",
+   "description_zh_tw": "免費版 $0/月：最高 3 個帶記憶的 stateful agents，每 memory repository 5 MiB 儲存。不含模型用量——自帶 API key 或外部 coding plan（ChatGPT/Codex、Kimi、Z.AI），或購買 credits（1000 credits = $1；cloud sandbox runtime 無免費額度）。官網定價頁未明示綁卡，不計免卡",
+   "description_es": "Plan gratis $0/mes: hasta 3 agentes con estado y memoria, 5 MiB por repositorio de memoria. Sin uso de modelos incluido: trae tus propias claves API o un plan externo (ChatGPT/Codex, Kimi, Z.AI), o compra créditos (1.000 créditos = $1; el runtime sandbox no tiene cuota gratis). Tarjeta no indicada en la página oficial"
+  },
+  {
+   "vendor": "V-Ray for Blender Community Edition",
+   "quota": "Free Community Edition license for Blender, renewable every 90 days at no cost via my.chaos.com: for learning, teaching, content and personal or small-scale freelance projects, with 14,000+ free 3D assets. Limits vs paid: max 2K square (2560x2560) resolution, 8-bit output, no AI-powered tools, no batch/distributed rendering, no cloud collaboration, community support only. Fill the form with a Chaos account; license activates instantly. Card requirement not stated on official page, so not counted as no-card",
+   "category": "renewable_credits",
+   "categories": [
+    "image",
+    "video"
+   ],
+   "est_value_usd": 5,
+   "url": "https://www.chaos.com/vray/blender/community",
+   "source_url": "https://www.chaos.com/vray/blender/community",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Solo creators / small-scale projects; teams and large productions need paid plans",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-29",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-29; claim link goes to official site.",
+   "description_zh": "Blender 免费 Community Edition 许可证，每 90 天可在 my.chaos.com 免费续期：面向学习、教学、做内容和个人/小规模自由职业项目，含 14,000+ 免费 3D assets。相比付费版限制：最高 2K 方形（2560x2560）分辨率、8-bit 输出、无 AI-powered tools、无 batch/distributed rendering、无 cloud collaboration、仅社区支持。用 Chaos 账号填表，许可证即时激活。官网未明示绑卡，不计免卡",
+   "description_zh_tw": "Blender 免費 Community Edition 許可證，每 90 天可在 my.chaos.com 免費續期：面向學習、教學、做內容和個人/小規模自由職業專案，含 14,000+ 免費 3D assets。相比付費版限制：最高 2K 方形（2560x2560）解析度、8-bit 輸出、無 AI-powered tools、無 batch/distributed rendering、無 cloud collaboration、僅社群支援。用 Chaos 賬號填表，許可證即時啟用。官網未明示綁卡，不計免卡",
+   "description_es": "Licencia Community Edition gratis para Blender, renovable cada 90 días sin costo en my.chaos.com: para aprender, enseñar, crear contenido y proyectos personales o freelance pequeños, con más de 14.000 assets 3D gratis. Límites vs pago: máximo 2K cuadrado (2560x2560), salida 8-bit, sin herramientas IA, sin render batch/distribuido, sin colaboración cloud, solo soporte comunitario. Completa el formulario con una cuenta Chaos; la licencia se activa al instante. Tarjeta no indicada en la página oficial"
+  },
+  {
+   "vendor": "Databricks Trial",
+   "quota": "Databricks Trial for work: full platform access for four weeks for business evaluation, up to $400 in credits; no credit card required to start (official FAQ). Work email recommended for full trial benefits; after the trial you pay by credit card, Marketplace or contract. Separate Free Edition exists for personal/non-commercial learning: one serverless workspace, daily usage limits, no expiration, and Databricks reserves the right to train on your data",
+   "category": "one_time_trial",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 25,
+   "url": "https://www.databricks.com/try-databricks",
+   "source_url": "https://www.databricks.com/try-databricks",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Work email recommended for full trial benefits",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-29",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-29; claim link goes to official site.",
+   "description_zh": "Databricks Trial（工作用）：完整平台 4 周商业评估，最高 $400 credits；官网 FAQ 明示开始试用免绑卡。建议用工作邮箱拿完整试用权益；试用后以信用卡、Marketplace 或合同付费。另有个人/非商用学习的 Free Edition：1 个 serverless workspace、每日用量上限、不过期，但 Databricks 保留用你的数据训练的权利",
+   "description_zh_tw": "Databricks Trial（工作用）：完整平臺 4 周商業評估，最高 $400 credits；官網 FAQ 明示開始試用免綁卡。建議用工作郵箱拿完整試用權益；試用後以信用卡、Marketplace 或合同付費。另有個人/非商用學習的 Free Edition：1 個 serverless workspace、每日用量上限、不過期，但 Databricks 保留用你的資料訓練的權利",
+   "description_es": "Prueba de Databricks para trabajo: acceso completo a la plataforma por cuatro semanas para evaluación comercial, hasta $400 en créditos; sin tarjeta para empezar (FAQ oficial). Se recomienda email laboral para todos los beneficios; después se paga con tarjeta, Marketplace o contrato. Existe una Free Edition personal/no comercial: un workspace serverless, límites diarios, sin caducidad, y Databricks se reserva entrenar con tus datos"
+  },
+  {
+   "vendor": "Activepieces",
+   "quota": "Free plan $0, free forever, no card: 1,000 credits a month (fresh every month, no rollover), unlimited flows, up to 5 users, chat-to-automation, Flows/Agents/Tables, MCPs and API access. A run costs 1 credit; AI steps cost extra based on the model call. Runs past the monthly quota do not go through until credits refresh; bring-your-own AI keys is a Plus ($20/mo) feature",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 7,
+   "url": "https://cloud.activepieces.com/",
+   "source_url": "https://www.activepieces.com/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-29",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-29; claim link goes to official site.",
+   "description_zh": "免费版 $0，永久免费、免绑卡：每月 1,000 credits（每月刷新、不累积），unlimited flows、最多 5 users、chat-to-automation、Flows/Agents/Tables、MCPs 和 API access。每次 run 扣 1 credit，AI steps 按模型调用另扣。超月额度后 run 不执行、等下月刷新；自带 AI key 是 Plus（$20/月）功能",
+   "description_zh_tw": "免費版 $0，永久免費、免綁卡：每月 1,000 credits（每月重新整理、不累積），unlimited flows、最多 5 users、chat-to-automation、Flows/Agents/Tables、MCPs 和 API access。每次 run 扣 1 credit，AI steps 按模型呼叫另扣。超月額度後 run 不執行、等下月重新整理；自帶 AI key 是 Plus（$20/月）功能",
+   "description_es": "Plan gratis $0, gratis para siempre, sin tarjeta: 1.000 créditos al mes (se renuevan cada mes, sin acumular), flows ilimitados, hasta 5 usuarios, chat-to-automation, Flows/Agents/Tables, MCPs y acceso API. Cada run cuesta 1 crédito; los pasos IA cuestan extra según la llamada al modelo. Al agotar la cuota mensual los runs no se ejecutan hasta la renovación; usar tus propias claves IA es función Plus ($20/mes)"
+  },
+  {
+   "vendor": "Pinecone Starter",
+   "quota": "Starter plan free: vector/document indexes up to 2 GB storage, 5 indexes, 100 namespaces per index, up to 2M write units and 1M read units a month, 1 GB egress a month, integrated embedding 5M tokens a month per listed model, reranking 500 requests a month, Assistant 1 GB storage with 500K input / 300K output tokens a month. AWS us-east-1 only, 1 project, up to 2 users; usage past monthly allowances is blocked rather than billed until reset or upgrade. Card requirement not stated on official pricing page, so not counted as no-card",
+   "category": "permanent_free",
+   "categories": [
+    "infra",
+    "embedding"
+   ],
+   "est_value_usd": 10,
+   "url": "https://app.pinecone.io/",
+   "source_url": "https://www.pinecone.io/pricing/",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "AWS us-east-1 only on Starter",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-29",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-29; claim link goes to official site.",
+   "description_zh": "Starter 免费版：vector/document indexes 最高 2 GB 存储、5 indexes、每 index 100 namespaces、每月最高 2M write units 和 1M read units、1 GB egress，integrated embedding 每列出模型 5M tokens/月，reranking 500 requests/月，Assistant 1 GB 存储含 500K input / 300K output tokens/月。仅 AWS us-east-1、1 project、最多 2 users；超月额度是拦截不计费，等重置或升级。官网定价页未明示绑卡，不计免卡",
+   "description_zh_tw": "Starter 免費版：vector/document indexes 最高 2 GB 儲存、5 indexes、每 index 100 namespaces、每月最高 2M write units 和 1M read units、1 GB egress，integrated embedding 每列出模型 5M tokens/月，reranking 500 requests/月，Assistant 1 GB 儲存含 500K input / 300K output tokens/月。僅 AWS us-east-1、1 project、最多 2 users；超月額度是攔截不計費，等重置或升級。官網定價頁未明示綁卡，不計免卡",
+   "description_es": "Plan Starter gratis: índices vector/document hasta 2 GB de almacenamiento, 5 índices, 100 namespaces por índice, hasta 2M write units y 1M read units al mes, 1 GB de egress al mes, embedding integrado 5M tokens al mes por modelo listado, reranking 500 requests al mes, Assistant 1 GB con 500K tokens de entrada / 300K de salida al mes. Solo AWS us-east-1, 1 proyecto, hasta 2 usuarios; al superar la cuota mensual se bloquea en vez de facturar, hasta el reinicio o upgrade. Tarjeta no indicada en la página oficial"
+  },
+  {
+   "vendor": "Mem0",
+   "quota": "Free plan, no credit card required (official FAQ): unlimited end users; first 30 days 10,000 memory adds and 1,000 retrievals a month with model calls on Mem0; with your own LLM key 50,000 adds and 10,000 retrievals a month. Usage past your limits is usage-based billing with a monthly cap you set. Graph memory, user profiles, Dream consolidation, advanced analytics and SSO are Custom-plan only",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 10,
+   "url": "https://app.mem0.ai/",
+   "source_url": "https://mem0.ai/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-29",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-29; claim link goes to official site.",
+   "description_zh": "免费版，官网 FAQ 明示免绑卡：unlimited end users；前 30 天每月 10,000 memory adds 和 1,000 retrievals，模型调用由 Mem0 承担；自带 LLM key 后每月 50,000 adds 和 10,000 retrievals。超限后按量计费、月上限自己设。Graph memory、user profiles、Dream consolidation、advanced analytics、SSO 仅 Custom 版",
+   "description_zh_tw": "免費版，官網 FAQ 明示免綁卡：unlimited end users；前 30 天每月 10,000 memory adds 和 1,000 retrievals，模型呼叫由 Mem0 承擔；自帶 LLM key 後每月 50,000 adds 和 10,000 retrievals。超限後按量計費、月上限自己設。Graph memory、user profiles、Dream consolidation、advanced analytics、SSO 僅 Custom 版",
+   "description_es": "Plan gratis, sin tarjeta según el FAQ oficial: end users ilimitados; primeros 30 días 10.000 memory adds y 1.000 retrievals al mes con las llamadas al modelo a cargo de Mem0; con tu propia clave LLM, 50.000 adds y 10.000 retrievals al mes. El exceso se factura por uso con un tope mensual que fijas tú. Graph memory, perfiles de usuario, Dream, analytics avanzados y SSO solo en plan Custom"
+  },
+  {
+   "vendor": "Cognee Cloud",
+   "quota": "$10 of free starting credit on every new workspace, no card required, granted once: covers about 100M tokens at $0.10 per 1M tokens processed; first workspace free with unlimited users and API access, each additional workspace $5/month. Ingestion typically costs about 2.5x the input tokens; there is no monthly token allowance, and after the credit you pay only for tokens used from prepaid credit",
+   "category": "one_time_trial",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 10,
+   "url": "https://platform.cognee.ai/",
+   "source_url": "https://docs.cognee.ai/cognee-cloud/functionality/account-and-billing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-29",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-29; claim link goes to official site.",
+   "description_zh": "每个新 workspace 送 $10 免费起始额度，免绑卡、只发一次：按 $0.10/1M tokens 约覆盖 100M tokens；第一个 workspace 免费、unlimited users、含 API access，额外 workspace $5/月。Ingestion 通常约耗输入的 2.5 倍 tokens；没有每月 token 额度，额度用完后只按实际用量从预付额度扣",
+   "description_zh_tw": "每個新 workspace 送 $10 免費起始額度，免綁卡、只發一次：按 $0.10/1M tokens 約覆蓋 100M tokens；第一個 workspace 免費、unlimited users、含 API access，額外 workspace $5/月。Ingestion 通常約耗輸入的 2.5 倍 tokens；沒有每月 token 額度，額度用完後只按實際用量從預付額度扣",
+   "description_es": "$10 de crédito inicial gratis en cada workspace nuevo, sin tarjeta, una sola vez: cubre unos 100M tokens a $0.10 por 1M tokens procesados; primer workspace gratis con usuarios ilimitados y acceso API, cada workspace adicional $5/mes. La ingesta suele costar unas 2,5× los tokens de entrada; no hay cuota mensual de tokens y tras el crédito pagas solo por uso desde crédito prepago"
+  },
+  {
+   "vendor": "GitHub Actions",
+   "quota": "Standard GitHub-hosted runners are free and unlimited in public repositories (Linux/Windows/macOS standard runners; larger runners are never free). Private repositories on GitHub Free include $12/month of included compute usage (about 2,000 standard Linux minutes at $0.006/min) plus 500 MB storage, resetting each billing cycle; usage past the allowance is billed or blocked without a payment method. Card requirement not stated on official billing docs, so not counted as no-card",
+   "category": "permanent_free",
+   "categories": [
+    "infra",
+    "coding"
+   ],
+   "est_value_usd": 12,
+   "url": "https://github.com/features/actions",
+   "source_url": "https://github.com/resources/insights/2026-pricing-changes-for-github-actions",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Public repositories for unlimited standard runners; private repos draw on included usage",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-29",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-29; claim link goes to official site.",
+   "description_zh": "公开仓库用 standard GitHub-hosted runners 免费不限量（Linux/Windows/macOS 标准机型；larger runners 永不免费）。私有仓库 GitHub Free 每月含 $12 included compute usage（按 Linux $0.006/分钟约 2,000 分钟）加 500 MB 存储，按账单周期重置；超额计费、无支付方式则拦截。官网 billing 文档未明示绑卡，不计免卡",
+   "description_zh_tw": "公開倉庫用 standard GitHub-hosted runners 免費不限量（Linux/Windows/macOS 標準機型；larger runners 永不免費）。私有倉庫 GitHub Free 每月含 $12 included compute usage（按 Linux $0.006/分鐘約 2,000 分鐘）加 500 MB 儲存，按賬單週期重置；超額計費、無支付方式則攔截。官網 billing 文件未明示綁卡，不計免卡",
+   "description_es": "Los runners estándar de GitHub son gratis e ilimitados en repositorios públicos (Linux/Windows/macOS estándar; los larger runners nunca son gratis). En repos privados, GitHub Free incluye $12/mes de uso de cómputo (unos 2.000 minutos Linux estándar a $0.006/min) más 500 MB de almacenamiento, con reinicio por ciclo; el exceso se factura o se bloquea sin método de pago. Tarjeta no indicada en los docs oficiales de billing"
+  },
+  {
+   "vendor": "Lovable",
+   "quota": "Free plan: 5 daily build credits capped at 30 per calendar month (reset 00:00 UTC, no rollover), plus daily chat allowance, 20 monthly Cloud credits, 4 monthly AI credits, 1 connector credit and 10 weekly simulator credits. Free cannot edit/download code, use a custom domain or remove the badge, and publishing is invite-only (up to 10 people per project). Card requirement not stated on official docs, so not counted as no-card",
+   "category": "renewable_credits",
+   "categories": [
+    "coding"
+   ],
+   "est_value_usd": 7,
+   "url": "https://lovable.dev/signup",
+   "source_url": "https://docs.lovable.dev/introduction/subscription-plans",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-30",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-30; claim link goes to official site.",
+   "description_zh": "免费版：每天 5 build credits、每月上限 30（00:00 UTC 重置、不累积），另有每日 chat 额度、每月 20 Cloud credits、4 AI credits、1 connector credit、每周 10 simulator credits。免费版不能编辑/下载代码、不能自定义域名、不能去徽章，发布仅限受邀者（每项目最多 10 人）。官网文档未明示绑卡，不计免卡",
+   "description_zh_tw": "免費版：每天 5 build credits、每月上限 30（00:00 UTC 重置、不累積），另有每日 chat 額度、每月 20 Cloud credits、4 AI credits、1 connector credit、每週 10 simulator credits。免費版不能編輯/下載程式碼、不能自定義域名、不能去徽章，釋出僅限受邀者（每專案最多 10 人）。官網文件未明示綁卡，不計免卡",
+   "description_es": "Plan gratis: 5 créditos de build diarios con tope de 30 al mes (reinicio 00:00 UTC, sin acumular), chat diario, 20 créditos Cloud/mes, 4 créditos IA/mes, 1 de conector y 10 de simulador por semana. Gratis no permite editar/descargar código, dominio propio ni quitar la insignia; publicar solo por invitación (hasta 10 personas). Tarjeta no indicada en los docs oficiales"
+  },
+  {
+   "vendor": "Bolt.new",
+   "quota": "Free plan, no credit card required (official page): up to 300K tokens/day and 1 million tokens/month, daily reset 00:00 UTC and monthly reset on the 1st, no rollover. Hosting on bolt.host included (up to 10 GB bandwidth and 333,333 requests/month). Made in Bolt badge, no custom domain, up to 3 collaborators",
+   "category": "renewable_credits",
+   "categories": [
+    "coding",
+    "infra"
+   ],
+   "est_value_usd": 2.5,
+   "url": "https://bolt.new",
+   "source_url": "https://support.bolt.new/account/tokens",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-30",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-30; claim link goes to official site.",
+   "description_zh": "免费版，官网明示免绑卡：每天最高 300K tokens、每月 100 万 tokens，每日 00:00 UTC 重置、每月 1 日重置、不累积。含 bolt.host 托管（最高 10 GB 带宽、每月 333,333 requests）。带 Made in Bolt 徽章、不能自定义域名、最多 3 名协作者",
+   "description_zh_tw": "免費版，官網明示免綁卡：每天最高 300K tokens、每月 100 萬 tokens，每日 00:00 UTC 重置、每月 1 日重置、不累積。含 bolt.host 託管（最高 10 GB 頻寬、每月 333,333 requests）。帶 Made in Bolt 徽章、不能自定義域名、最多 3 名協作者",
+   "description_es": "Plan gratis, sin tarjeta según la página oficial: hasta 300K tokens/día y 1 millón/mes, reinicio diario 00:00 UTC y mensual el día 1, sin acumular. Incluye hosting en bolt.host (10 GB de ancho de banda y 333.333 solicitudes/mes). Con insignia, sin dominio propio, hasta 3 colaboradores"
+  },
+  {
+   "vendor": "v0 by Vercel",
+   "quota": "New Free users get $5 in credits once (does not renew — do not read this as $5/month); existing Free users keep a $5 monthly allowance. Free daily message limit is 7 messages. The one-time $5 is per user in each personal or team account; Free cannot buy extra credits and has no team features. Card requirement not stated on official pricing docs, so not counted as no-card",
+   "category": "one_time_trial",
+   "categories": [
+    "coding"
+   ],
+   "est_value_usd": 0.4,
+   "url": "https://v0.app",
+   "source_url": "https://v0.app/docs/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-30",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-30; claim link goes to official site.",
+   "description_zh": "新 Free 用户一次性送 $5 credits（不续发，别看成每月 $5）；老 Free 用户保留每月 $5 额度。免费版每天限 7 条消息。一次性 $5 按个人/团队账号每用户一份；免费版不能另购 credits、无团队功能。官网定价文档未明示绑卡，不计免卡",
+   "description_zh_tw": "新 Free 使用者一次性送 $5 credits（不續發，別看成每月 $5）；老 Free 使用者保留每月 $5 額度。免費版每天限 7 條訊息。一次性 $5 按個人/團隊賬號每使用者一份；免費版不能另購 credits、無團隊功能。官網定價文件未明示綁卡，不計免卡",
+   "description_es": "Usuarios Free nuevos reciben $5 en créditos una sola vez (no se renueva, no es $5/mes); los antiguos mantienen $5/mes. Límite gratuito: 7 mensajes/día. Los $5 son por usuario en cada cuenta personal o de equipo; Free no puede comprar más créditos ni usar funciones de equipo. Tarjeta no indicada en los docs oficiales"
+  },
+  {
+   "vendor": "Tripo AI",
+   "quota": "Free plan $0/month: 200 credits a month (about 13 models), shared across Studio and MCP. 1 concurrent task, standard queue, models are public and free outputs are non-commercial use only, with limited storage, exports and history. Card requirement not stated on official pricing page, so not counted as no-card",
+   "category": "renewable_credits",
+   "categories": [
+    "image",
+    "video"
+   ],
+   "est_value_usd": 2,
+   "url": "https://studio.tripo3d.ai",
+   "source_url": "https://www.tripo3d.ai/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-30",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-30; claim link goes to official site.",
+   "description_zh": "免费版 $0/月：每月 200 credits（约 13 个模型），Studio 与 MCP 共用。1 个并发任务、标准队列，模型公开、免费产出仅限非商用，存储/导出/历史受限。官网定价页未明示绑卡，不计免卡",
+   "description_zh_tw": "免費版 $0/月：每月 200 credits（約 13 個模型），Studio 與 MCP 共用。1 個併發任務、標準佇列，模型公開、免費產出僅限非商用，儲存/匯出/歷史受限。官網定價頁未明示綁卡，不計免卡",
+   "description_es": "Plan gratis $0/mes: 200 créditos al mes (unos 13 modelos), compartidos entre Studio y MCP. 1 tarea concurrente, cola estándar, modelos públicos y resultados solo para uso no comercial, con almacenamiento/exportación limitados. Tarjeta no indicada en la página oficial"
+  },
+  {
+   "vendor": "Dify Cloud",
+   "quota": "Sandbox plan free: 500 app runs a month per workspace, 1 team member, up to 5 apps, 50 knowledge documents, 50 MB vector storage and 30-day logs. The 200 AI credits and 1,000 trigger events are one-time totals, not monthly — bring your own API key after they run out. Card requirement not stated on official pricing page, so not counted as no-card",
+   "category": "permanent_free",
+   "categories": [
+    "text",
+    "infra",
+    "coding"
+   ],
+   "est_value_usd": 0,
+   "url": "https://cloud.dify.ai/",
+   "source_url": "https://dify.ai/pricing/dify-cloud",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-30",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-30; claim link goes to official site.",
+   "description_zh": "Sandbox 免费版：每 workspace 每月 500 app runs、1 名成员、最多 5 apps、50 个知识库文档、50 MB 向量存储、30 天日志。200 AI credits 与 1,000 trigger events 是一次性总量、不是每月发，用完自带 API key。官网定价页未明示绑卡，不计免卡",
+   "description_zh_tw": "Sandbox 免費版：每 workspace 每月 500 app runs、1 名成員、最多 5 apps、50 個知識庫文件、50 MB 向量儲存、30 天日誌。200 AI credits 與 1,000 trigger events 是一次性總量、不是每月發，用完自帶 API key。官網定價頁未明示綁卡，不計免卡",
+   "description_es": "Plan Sandbox gratis: 500 ejecuciones de apps al mes por workspace, 1 miembro, hasta 5 apps, 50 documentos, 50 MB de vectores y logs de 30 días. Los 200 créditos IA y 1.000 eventos trigger son totales únicos, no mensuales; después usa tu propia clave API. Tarjeta no indicada en la página oficial"
+  },
+  {
+   "vendor": "Braintrust",
+   "quota": "Starter plan $0/month, no credit card required (official FAQ): 10 Braintrust credits a month (1 credit = $1 of usage, resets monthly, no rollover), 1 GB processed data a month, 10K scores a month, unlimited users, projects, playgrounds, experiments and datasets, with 14-day data retention",
+   "category": "renewable_credits",
+   "categories": [
+    "infra",
+    "text"
+   ],
+   "est_value_usd": 10,
+   "url": "https://www.braintrust.dev/signup",
+   "source_url": "https://www.braintrust.dev/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-30",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-30; claim link goes to official site.",
+   "description_zh": "Starter 版 $0/月，官网 FAQ 明示免绑卡：每月 10 Braintrust credits（1 credit = $1 用量，每月重置、不累积）、每月 1 GB 处理数据、10K scores，users/projects/playgrounds/experiments/datasets 不限，数据保留 14 天",
+   "description_zh_tw": "Starter 版 $0/月，官網 FAQ 明示免綁卡：每月 10 Braintrust credits（1 credit = $1 用量，每月重置、不累積）、每月 1 GB 處理資料、10K scores，users/projects/playgrounds/experiments/datasets 不限，資料保留 14 天",
+   "description_es": "Plan Starter $0/mes, sin tarjeta según el FAQ oficial: 10 créditos Braintrust al mes (1 crédito = $1, reinicio mensual, sin acumular), 1 GB de datos procesados/mes, 10K scores/mes, usuarios/proyectos/playgrounds/experimentos/datasets ilimitados, retención de 14 días"
+  },
+  {
+   "vendor": "Mux",
+   "quota": "Free plan, no credit card required (official pricing page): 100K free delivery minutes a month and 100K free Mux Robots units a month, up to 10 videos stored, on-demand videos only (no live on the free structure)",
+   "category": "renewable_credits",
+   "categories": [
+    "video",
+    "infra"
+   ],
+   "est_value_usd": 20,
+   "url": "https://dashboard.mux.com/signup?type=video",
+   "source_url": "https://www.mux.com/pricing",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-30",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-30; claim link goes to official site.",
+   "description_zh": "免费版，官网定价页明示免绑卡：每月 100K 免费 delivery minutes 和 100K Mux Robots units，最多存 10 个视频，仅限点播（免费结构不含直播）",
+   "description_zh_tw": "免費版，官網定價頁明示免綁卡：每月 100K 免費 delivery minutes 和 100K Mux Robots units，最多存 10 個影片，僅限點播（免費結構不含直播）",
+   "description_es": "Plan gratis, sin tarjeta según la página oficial: 100K minutos de entrega gratis al mes y 100K unidades Mux Robots/mes, hasta 10 vídeos almacenados, solo vídeo bajo demanda (sin directo en el plan gratis)"
+  },
+  {
+   "vendor": "Neo4j AuraDB Free",
+   "quota": "Free forever, no credit card required (official product page): graph database instance capped at 200k nodes / 400k relationships, limited memory and CPU, single-zone, no backups or SLA, auto-pause and resume; Graph Analytics 2GB, 1 session, 4h max. One free instance per account",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 10,
+   "url": "https://console.neo4j.com",
+   "source_url": "https://neo4j.com/pricing/",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-30",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-30; claim link goes to official site.",
+   "description_zh": "永久免费，官网产品页明示免绑卡：图数据库实例上限 200k nodes / 400k relationships，内存与 CPU 受限、单可用区、无备份无 SLA、闲置自动暂停可恢复；Graph Analytics 2GB、1 session、最长 4 小时。每账号 1 个免费实例",
+   "description_zh_tw": "永久免費，官網產品頁明示免綁卡：圖資料庫例項上限 200k nodes / 400k relationships，記憶體與 CPU 受限、單可用區、無備份無 SLA、閒置自動暫停可恢復；Graph Analytics 2GB、1 session、最長 4 小時。每賬號 1 個免費例項",
+   "description_es": "Gratis para siempre, sin tarjeta según la página oficial: instancia de grafo hasta 200k nodos / 400k relaciones, memoria y CPU limitadas, una zona, sin copias ni SLA, pausa automática; Graph Analytics 2GB, 1 sesión, máx. 4h. Una instancia gratis por cuenta"
+  },
+  {
+   "vendor": "Aiven Free Tier",
+   "quota": "Always-free tier, no credit card and no time limit (official page): PostgreSQL with 1 dedicated VM, 1 CPU, 1GB RAM, 1GB storage, single-node, max_connections 20, backups and networking included, PostGIS/pgvector extensions; powers off after inactivity (restartable), no VPC or region choice, documentation-only support. Free tier also covers OpenSearch and Valkey per official docs; separate from Aiven for Startups",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 5,
+   "url": "https://console.aiven.io/signup?campaign=postgresql_free_tier",
+   "source_url": "https://aiven.io/free-postgresql-database",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-30",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-30; claim link goes to official site.",
+   "description_zh": "永久免费层，官网明示免绑卡、无时间限制：PostgreSQL 1 台专用 VM、1 CPU、1GB RAM、1GB 存储、单节点、max_connections 20，含备份与网络、PostGIS/pgvector 扩展；闲置自动关机（可重启）、不能选 VPC/区域、仅文档支持。官网文档称免费层还含 OpenSearch 与 Valkey；与 Aiven for Startups 分开",
+   "description_zh_tw": "永久免費層，官網明示免綁卡、無時間限制：PostgreSQL 1 臺專用 VM、1 CPU、1GB RAM、1GB 儲存、單節點、max_connections 20，含備份與網路、PostGIS/pgvector 擴充套件；閒置自動關機（可重啟）、不能選 VPC/區域、僅文件支援。官網文件稱免費層還含 OpenSearch 與 Valkey；與 Aiven for Startups 分開",
+   "description_es": "Nivel siempre gratis, sin tarjeta y sin límite de tiempo según la página oficial: PostgreSQL con 1 VM dedicada, 1 CPU, 1GB RAM, 1GB de almacenamiento, nodo único, max_connections 20, copias y red incluidas, extensiones PostGIS/pgvector; se apaga por inactividad (reiniciable), sin elección de VPC/región, soporte solo documentación. También cubre OpenSearch y Valkey; distinto de Aiven for Startups"
+  },
+  {
+   "vendor": "Trigger.dev Cloud Free",
+   "quota": "Free plan: $5 of usage credits every month (ongoing, not a trial), 20 concurrent runs; tasks stop when the monthly credits are exhausted. Compute is billed per second plus $0.000025 per run. Card requirement not stated on official pricing page, so not counted as no-card",
+   "category": "renewable_credits",
+   "categories": [
+    "infra",
+    "coding"
+   ],
+   "est_value_usd": 5,
+   "url": "https://cloud.trigger.dev",
+   "source_url": "https://trigger.dev/pricing",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-30",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-30; claim link goes to official site.",
+   "description_zh": "免费版：每月 $5 usage credits（持续发放、不是试用），20 并发 runs；月额度用完任务停止。算力按秒计费另加每 run $0.000025。官网定价页未明示绑卡，不计免卡",
+   "description_zh_tw": "免費版：每月 $5 usage credits（持續發放、不是試用），20 併發 runs；月額度用完任務停止。算力按秒計費另加每 run $0.000025。官網定價頁未明示綁卡，不計免卡",
+   "description_es": "Plan gratis: $5 de créditos de uso cada mes (continuo, no prueba), 20 ejecuciones concurrentes; al agotar los créditos las tareas se detienen. Cómputo por segundo más $0.000025 por ejecución. Tarjeta no indicada en la página oficial"
+  },
+  {
+   "vendor": "CircleCI Free",
+   "quota": "Free plan, no credit card required (official pricing page): 30,000 free credits a month (expire monthly, no rollover; about 3,000 Linux Medium minutes at 10 credits/min per official example), 5 active users a month, 30x concurrency (1 macOS), 2GB storage, 1GB network. Open-source public builds can get up to 400,000 credits a month for Linux/Arm/Docker",
+   "category": "renewable_credits",
+   "categories": [
+    "infra",
+    "coding"
+   ],
+   "est_value_usd": 18,
+   "url": "https://circleci.com/signup/",
+   "source_url": "https://circleci.com/pricing/",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-30",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-30; claim link goes to official site.",
+   "description_zh": "免费版，官网定价页明示免绑卡：每月 30,000 free credits（按月过期、不累积；按官网示例 Linux Medium 10 credits/分钟约 3,000 分钟），每月 5 名活跃用户、30x 并发（macOS 1）、2GB 存储、1GB 网络。开源公开构建 Linux/Arm/Docker 最高每月 400,000 credits",
+   "description_zh_tw": "免費版，官網定價頁明示免綁卡：每月 30,000 free credits（按月過期、不累積；按官網示例 Linux Medium 10 credits/分鐘約 3,000 分鐘），每月 5 名活躍使用者、30x 併發（macOS 1）、2GB 儲存、1GB 網路。開源公開構建 Linux/Arm/Docker 最高每月 400,000 credits",
+   "description_es": "Plan gratis, sin tarjeta según la página oficial: 30.000 créditos gratis al mes (caducan cada mes, sin acumular; unos 3.000 minutos Linux Medium a 10 créditos/min), 5 usuarios activos/mes, concurrencia 30x (1 macOS), 2GB de almacenamiento, 1GB de red. Proyectos open source públicos hasta 400.000 créditos/mes en Linux/Arm/Docker"
+  },
+  {
+   "vendor": "Cloudflare Zero Trust Free",
+   "quota": "Free plan $0 for up to 50 users (the 51st is blocked): ZTNA/Access, Secure Web Gateway, Tunnel and device client; logs up to 24h, up to 2 read-only CASB integrations, limited DLP profiles, up to 3 DNS locations, community support. Pitfall: official docs say payment details are still required at onboarding even on Free (you will not be charged), so this is not counted as no-card",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 50,
+   "url": "https://dash.cloudflare.com",
+   "source_url": "https://www.cloudflare.com/plans/zero-trust-services/",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-30",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-30; claim link goes to official site.",
+   "description_zh": "免费版 $0、最多 50 users（第 51 个被拦）：ZTNA/Access、Secure Web Gateway、Tunnel 与设备客户端；日志最长 24 小时、最多 2 个只读 CASB 集成、DLP profiles 受限、最多 3 个 DNS locations、社区支持。坑：官网文档说 Free 开通时仍要填支付方式（不会扣费），所以不计免卡",
+   "description_zh_tw": "免費版 $0、最多 50 users（第 51 個被攔）：ZTNA/Access、Secure Web Gateway、Tunnel 與裝置客戶端；日誌最長 24 小時、最多 2 個只讀 CASB 整合、DLP profiles 受限、最多 3 個 DNS locations、社群支援。坑：官網文件說 Free 開通時仍要填支付方式（不會扣費），所以不計免卡",
+   "description_es": "Plan gratis $0 hasta 50 usuarios (el 51 se bloquea): ZTNA/Access, Secure Web Gateway, Tunnel y cliente de dispositivo; logs hasta 24h, hasta 2 integraciones CASB de solo lectura, perfiles DLP limitados, hasta 3 ubicaciones DNS, soporte comunitario. Ojo: los docs oficiales exigen datos de pago al activar incluso en Free (sin cargo), así que no cuenta como sin tarjeta"
+  },
+  {
+   "vendor": "BigQuery Sandbox",
+   "quota": "Sandbox is free with no credit card and no billing account (official docs): 1 TiB of processed query data a month (same as the free tier) plus lifetime 10 GiB storage that is not refunded on deletion; tables, views and partitions expire after 60 days; no DML, streaming, continuous queries or Data Transfer Service. Any Google account; separate from Google Cloud Free Trial",
+   "category": "permanent_free",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 6,
+   "url": "https://console.cloud.google.com/bigquery",
+   "source_url": "https://docs.cloud.google.com/bigquery/docs/sandbox",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Any Google account",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-30",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-30; claim link goes to official site.",
+   "description_zh": "Sandbox 免费，官网文档明示免绑卡、无需 billing account：每月 1 TiB 查询处理量（与免费层相同）加终身 10 GiB 存储（删除不退还）；tables/views/partitions 60 天过期；不支持 DML、streaming、continuous queries 与 Data Transfer Service。任意 Google 账号可用；与 Google Cloud Free Trial 分开",
+   "description_zh_tw": "Sandbox 免費，官網文件明示免綁卡、無需 billing account：每月 1 TiB 查詢處理量（與免費層相同）加終身 10 GiB 儲存（刪除不退還）；tables/views/partitions 60 天過期；不支援 DML、streaming、continuous queries 與 Data Transfer Service。任意 Google 賬號可用；與 Google Cloud Free Trial 分開",
+   "description_es": "Sandbox gratis sin tarjeta ni cuenta de facturación según los docs oficiales: 1 TiB de datos de consulta procesados al mes (igual que el nivel gratuito) más 10 GiB de almacenamiento de por vida no reembolsables al borrar; tablas/vistas/particiones caducan a los 60 días; sin DML, streaming, consultas continuas ni Data Transfer Service. Cualquier cuenta Google; distinto de Google Cloud Free Trial"
+  },
+  {
+   "vendor": "IPinfo Lite",
+   "quota": "Lite API free forever, no credit card required (official page): unlimited API requests with country/continent and ASN name/domain only (7 fields), daily refresh, IPv4 and IPv6, database download in CSV/MMDB/JSON/Parquet. CC BY-SA 4.0 with attribution required; no city or privacy data (paid Core)",
+   "category": "permanent_free",
+   "categories": [
+    "search",
+    "infra"
+   ],
+   "est_value_usd": 10,
+   "url": "https://ipinfo.io/signup",
+   "source_url": "https://ipinfo.io/lite",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-30",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-30; claim link goes to official site.",
+   "description_zh": "Lite API 永久免费，官网明示免绑卡：API 请求不限量，但只有 country/continent 与 ASN name/domain（7 个字段），每日刷新，支持 IPv4 与 IPv6，数据库可下载 CSV/MMDB/JSON/Parquet。CC BY-SA 4.0 须署名；无 city/privacy 数据（付费 Core 才有）",
+   "description_zh_tw": "Lite API 永久免費，官網明示免綁卡：API 請求不限量，但只有 country/continent 與 ASN name/domain（7 個欄位），每日重新整理，支援 IPv4 與 IPv6，資料庫可下載 CSV/MMDB/JSON/Parquet。CC BY-SA 4.0 須署名；無 city/privacy 資料（付費 Core 才有）",
+   "description_es": "API Lite gratis para siempre, sin tarjeta según la página oficial: solicitudes ilimitadas solo con país/continente y nombre/dominio ASN (7 campos), actualización diaria, IPv4 e IPv6, descarga CSV/MMDB/JSON/Parquet. CC BY-SA 4.0 con atribución; sin datos de ciudad ni privacidad (plan Core de pago)"
+  },
+  {
+   "vendor": "SonarQube Cloud Free",
+   "quota": "Free plan, no credit card required (official pricing page): private projects up to 50k lines of code, up to 5 users, main-branch and PR-to-main analysis, 30+ languages; unlimited scanning of public/open-source repositories. Sign in via GitHub, GitLab, Bitbucket or Azure DevOps; region (EU/US/AU) is fixed at signup",
+   "category": "permanent_free",
+   "categories": [
+    "coding",
+    "infra"
+   ],
+   "est_value_usd": 17,
+   "url": "https://sonarcloud.io/sessions/new",
+   "source_url": "https://www.sonarsource.com/products/sonarqube/cloud/new-pricing-plans-old/",
+   "barriers": {
+    "card_required": false,
+    "application_required": false,
+    "region": "EU/US/AU region fixed at signup",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-30",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-30; claim link goes to official site.",
+   "description_zh": "免费版，官网定价页明示免绑卡：私有项目最高 50k lines of code、最多 5 users、main-branch 与 PR-to-main 分析、30+ 语言；公开/开源仓库扫描不限量。用 GitHub/GitLab/Bitbucket/Azure DevOps 登录；区域（EU/US/AU）注册时定死",
+   "description_zh_tw": "免費版，官網定價頁明示免綁卡：私有專案最高 50k lines of code、最多 5 users、main-branch 與 PR-to-main 分析、30+ 語言；公開/開源倉庫掃描不限量。用 GitHub/GitLab/Bitbucket/Azure DevOps 登入；區域（EU/US/AU）註冊時定死",
+   "description_es": "Plan gratis, sin tarjeta según la página oficial: proyectos privados hasta 50k líneas de código, hasta 5 usuarios, análisis de rama principal y PR a main, 30+ lenguajes; escaneo ilimitado de repos públicos/open source. Acceso con GitHub/GitLab/Bitbucket/Azure DevOps; región (EU/US/AU) fija al registrarse"
+  },
+  {
+   "vendor": "Confluent Cloud Free Trial",
+   "quota": "$400 USD credit for new accounts, ending after 30 days or when the credit is used, whichever comes first; full Confluent Cloud access (Kafka, connectors, ksqlDB/Flink, Schema Registry). Pitfall: official billing FAQ says a payment method is required to create any resources, is not charged until the trial ends, and cannot be removed during the trial",
+   "category": "one_time_trial",
+   "categories": [
+    "infra"
+   ],
+   "est_value_usd": 33,
+   "url": "https://www.confluent.io/confluent-cloud/tryfree/",
+   "source_url": "https://docs.confluent.io/cloud/current/billing/billing-faq.html",
+   "barriers": {
+    "card_required": true,
+    "application_required": false,
+    "region": "Not stated on official page",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-30",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-30; claim link goes to official site.",
+   "description_zh": "新账号 $400 USD credit，30 天或额度用完先到为准；可使用完整 Confluent Cloud（Kafka、connectors、ksqlDB/Flink、Schema Registry）。坑：官网 billing FAQ 说创建任何资源都必须绑支付方式，试用结束前不扣费、试用期内不能移除支付方式",
+   "description_zh_tw": "新賬號 $400 USD credit，30 天或額度用完先到為準；可使用完整 Confluent Cloud（Kafka、connectors、ksqlDB/Flink、Schema Registry）。坑：官網 billing FAQ 說建立任何資源都必須綁支付方式，試用結束前不扣費、試用期內不能移除支付方式",
+   "description_es": "$400 USD de crédito para cuentas nuevas, hasta 30 días o agotar el crédito, lo primero que ocurra; acceso completo a Confluent Cloud (Kafka, conectores, ksqlDB/Flink, Schema Registry). Ojo: el FAQ oficial de facturación exige método de pago para crear recursos, sin cargo hasta que acabe la prueba y sin poder retirarlo durante la prueba"
+  },
+  {
+   "vendor": "Autodesk Education",
+   "quota": "Free 1-year single-user access to Education Community software (AutoCAD, Revit, Fusion, Maya, 3ds Max, Inventor, Civil 3D and more) with paid-version features, renewable annually while eligible, install on up to 3 devices. Students and educators at qualified institutions only, SheerID verification, educational non-commercial use only. Card requirement not stated on official page, so not counted as no-card",
+   "category": "startup_program",
+   "categories": [
+    "image",
+    "video"
+   ],
+   "est_value_usd": 50,
+   "url": "https://www.autodesk.com/education/edu-software/overview-ew-educontrol",
+   "source_url": "https://www.autodesk.com/education/edu-software/overview-ew-educontrol",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "Students/educators at qualified institutions; SheerID verification",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-30",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-30; claim link goes to official site.",
+   "description_zh": "免费 1 年单用户使用 Education Community 软件（AutoCAD、Revit、Fusion、Maya、3ds Max、Inventor、Civil 3D 等），功能同付费版，符合资格可每年续期，最多装 3 台设备。仅限合格院校学生/教师，SheerID 验证，仅限教育非商用。官网未明示绑卡，不计免卡",
+   "description_zh_tw": "免費 1 年單使用者使用 Education Community 軟體（AutoCAD、Revit、Fusion、Maya、3ds Max、Inventor、Civil 3D 等），功能同付費版，符合資格可每年續期，最多裝 3 臺裝置。僅限合格院校學生/教師，SheerID 驗證，僅限教育非商用。官網未明示綁卡，不計免卡",
+   "description_es": "Acceso gratuito de 1 año para un usuario al software de Education Community (AutoCAD, Revit, Fusion, Maya, 3ds Max, Inventor, Civil 3D y más) con funciones de pago, renovable cada año si sigues elegible, hasta 3 dispositivos. Solo estudiantes y docentes de instituciones cualificadas, verificación SheerID, uso educativo no comercial. Tarjeta no indicada en la página oficial"
+  },
+  {
+   "vendor": "Canva for Education",
+   "quota": "100% free for K-12: all premium Canva Pro features plus education templates and LMS integration, no trial or paywall, with an official commitment to stay free for K-12. K-12 educators and their students (students by teacher invite only) and qualified districts; not for college/university students. Teacher verification by school email or document. Card requirement not stated on official page, so not counted as no-card",
+   "category": "startup_program",
+   "categories": [
+    "image",
+    "video"
+   ],
+   "est_value_usd": 15,
+   "url": "https://www.canva.com/education/teachers/",
+   "source_url": "https://www.canva.com/education/teachers/",
+   "barriers": {
+    "card_required": true,
+    "application_required": true,
+    "region": "K-12 educators/students and qualified districts only; not college students",
+    "company_required": false
+   },
+   "card_required": true,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-30",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-30; claim link goes to official site.",
+   "description_zh": "K-12 完全免费：全部 Canva Pro 高级功能加教育模板与 LMS 集成，无试用无付费墙，官网承诺对 K-12 保持免费。限 K-12 教师及其学生（学生只能教师邀请）与合格学区；大学生不符合。教师用学校邮箱或文件验证。官网未明示绑卡，不计免卡",
+   "description_zh_tw": "K-12 完全免費：全部 Canva Pro 高階功能加教育模板與 LMS 整合，無試用無付費牆，官網承諾對 K-12 保持免費。限 K-12 教師及其學生（學生只能教師邀請）與合格學區；大學生不符合。教師用學校郵箱或檔案驗證。官網未明示綁卡，不計免卡",
+   "description_es": "100% gratis para K-12: todas las funciones premium de Canva Pro, plantillas educativas e integración LMS, sin prueba ni muros de pago, con compromiso oficial de seguir gratis para K-12. Docentes K-12 y sus alumnos (solo por invitación del docente) y distritos cualificados; no para universitarios. Verificación docente por correo escolar o documento. Tarjeta no indicada en la página oficial"
+  },
+  {
+   "vendor": "DataCamp via GitHub Student Pack",
+   "quota": "GitHub Student Developer Pack holders get 3 months of DataCamp subscription at no charge, once per user; access ends after 3 months and progress is saved. Official page states explicitly: you will not be charged and you do not need to provide a credit card. Not for existing DataCamp subscribers; link GitHub and DataCamp accounts",
+   "category": "startup_program",
+   "categories": [
+    "coding"
+   ],
+   "est_value_usd": 15,
+   "url": "https://www.datacamp.com/github-students",
+   "source_url": "https://www.datacamp.com/github-students",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "GitHub Student Developer Pack holders; once per user",
+    "company_required": false
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-30",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-30; claim link goes to official site.",
+   "description_zh": "GitHub Student Developer Pack 持有人免费领 3 个月 DataCamp 订阅，每用户一次；3 个月后访问结束、进度保留。官网明示：不会扣费、不用提供信用卡。现有 DataCamp 订阅者不符合；需绑定 GitHub 与 DataCamp 账号",
+   "description_zh_tw": "GitHub Student Developer Pack 持有人免費領 3 個月 DataCamp 訂閱，每使用者一次；3 個月後訪問結束、進度保留。官網明示：不會扣費、不用提供信用卡。現有 DataCamp 訂閱者不符合；需繫結 GitHub 與 DataCamp 賬號",
+   "description_es": "Titulares del GitHub Student Developer Pack: 3 meses de DataCamp sin cargo, una vez por usuario; el acceso termina a los 3 meses y el progreso se guarda. La página oficial dice explícitamente que no se cobra ni se pide tarjeta. No para suscriptores actuales de DataCamp; vincula las cuentas de GitHub y DataCamp"
+  },
+  {
+   "vendor": "monday.com for Startups",
+   "quota": "Qualifying startups get 6 months of total platform access free (vendor-valued up to $15,000 of savings in year 1), including Sidekick AI, AI agents, monday vibe, AI Notetaker and MCP; decisions typically within 48h. Official page states no credit card required to apply, but does not publish the qualifying criteria — eligibility is unpublished, so approval is not guaranteed",
+   "category": "startup_program",
+   "categories": [
+    "infra",
+    "text"
+   ],
+   "est_value_usd": 50,
+   "url": "https://monday.com/gp/startups-partners",
+   "source_url": "https://monday.com/gp/startups-partners",
+   "barriers": {
+    "card_required": false,
+    "application_required": true,
+    "region": "Qualifying startups; criteria not published on official page",
+    "company_required": true
+   },
+   "card_required": false,
+   "verify": "official_page",
+   "status": "active",
+   "verified_date": "2026-12-30",
+   "affiliate_url": null,
+   "affiliate_program": "none_found",
+   "commission_note": "No public affiliate/referral program found as of 2026-12-30; claim link goes to official site.",
+   "description_zh": "符合条件的创业公司免费 6 个月全平台访问（厂商口径首年最高省 $15,000），含 Sidekick AI、AI agents、monday vibe、AI Notetaker 与 MCP；通常 48 小时内出决定。官网明示申请免绑卡，但没公布资格标准——资格未公开，通过不保证",
+   "description_zh_tw": "符合條件的創業公司免費 6 個月全平臺訪問（廠商口徑首年最高省 $15,000），含 Sidekick AI、AI agents、monday vibe、AI Notetaker 與 MCP；通常 48 小時內出決定。官網明示申請免綁卡，但沒公佈資格標準——資格未公開，透過不保證",
+   "description_es": "Startups cualificadas: 6 meses de acceso total gratis (ahorro de hasta $15.000 el primer año según el proveedor), con Sidekick AI, agentes IA, monday vibe, AI Notetaker y MCP; decisión normalmente en 48h. La página oficial dice que no se requiere tarjeta para aplicar, pero no publica los criterios: la elegibilidad no está publicada y la aprobación no está garantizada"
   }
  ]
 }
