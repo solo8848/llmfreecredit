@@ -4015,6 +4015,46 @@
    "summary_zh_tw": "永久免費版 0 歐元，官網明示免綁卡：每月下載 3 首、單曲最長 3 分鐘、MP3/MIDI 格式。坑：僅限非商業用途，版權歸 AIVA、不能變現、必須署名。AI 作曲工具",
    "summary_es": "Plan gratuito permanente a 0 EUR sin tarjeta según la página oficial: 3 descargas al mes, pistas de hasta 3 minutos en MP3 y MIDI. Solo uso no comercial, derechos de autor de AIVA, sin monetización y con atribución obligatoria",
    "source_url": "https://www.aiva.ai"
+  },
+  {
+   "date": "2026-12-31",
+   "type": "added",
+   "vendor": "Vosko AI",
+   "summary_en": "120 free credits on signup with no credit card required (official homepage), covering about 2 minutes of AI video dubbing/translation into 94 languages with voice preservation, background-audio separation and optional lip sync (lip sync costs an extra 180 credits per minute per language). One-time trial balance, not a monthly refill; uploaded media is auto-deleted after 7 days, so download exports promptly",
+   "summary_zh": "注册送 120 free credits，官网明示免绑卡，约够 2 分钟 AI 视频配音/翻译（94 种语言，保留原声与背景音，可选口型同步，口型同步另加 180 credits/分钟/语言）。一次性试用额度，不是每月刷新；上传素材 7 天后自动删除，导出要及时下载",
+   "summary_zh_tw": "註冊送 120 free credits，官網明示免綁卡，約夠 2 分鐘 AI 影片配音/翻譯（94 種語言，保留原聲與背景音，可選口型同步，口型同步另加 180 credits/分鐘/語言）。一次性試用額度，不是每月重新整理；上傳素材 7 天後自動刪除，匯出要及時下載",
+   "summary_es": "120 créditos gratis al registrarte sin tarjeta según la página oficial, unos 2 minutos de doblaje/traducción de video con IA a 94 idiomas conservando la voz y el audio de fondo; lip sync opcional cuesta 180 créditos extra por minuto e idioma. Saldo único de prueba, no se renueva cada mes; el material subido se borra a los 7 días",
+   "source_url": "https://vosko.ai/"
+  },
+  {
+   "date": "2026-12-31",
+   "type": "added",
+   "vendor": "Dreamina",
+   "summary_en": "Free daily credits for AI image/video generation: US free accounts receive 120 credits per day (Seedance 2.0 video, Seedream 5.0 Lite and Nano Banana images), daily allowances vary in other regions, and credit cost varies by model/settings so 120 credits is not a fixed number of clips. Paid plans add watermark-free downloads, so expect a watermark on free exports. Card requirement not stated on the official page checked, so not counted as no-card",
+   "summary_zh": "AI 生图/生视频每日免费 credits：美国免费账号每天 120 credits（Seedance 2.0 视频、Seedream 5.0 Lite 与 Nano Banana 图片），其他地区每日量不同；每种模型/设置扣费不同，120 credits 不等于固定条数。去水印下载是付费版权益，免费导出预期带水印。官网核查页未明示免绑卡，不计免卡",
+   "summary_zh_tw": "AI 生圖/生影片每日免費 credits：美國免費賬號每天 120 credits（Seedance 2.0 影片、Seedream 5.0 Lite 與 Nano Banana 圖片），其他地區每日量不同；每種模型/設定扣費不同，120 credits 不等於固定條數。去水印下載是付費版權益，免費匯出預期帶水印。官網核查頁未明示免綁卡，不計免卡",
+   "summary_es": "Créditos diarios gratis para generar imagen/video con IA: cuentas gratuitas de EE. UU. reciben 120 créditos al día (video Seedance 2.0, imágenes Seedream 5.0 Lite y Nano Banana); en otras regiones la cantidad varía y el coste depende del modelo y los ajustes. Descargar sin marca de agua es de pago, espera marca en exportaciones gratis. Tarjeta no indicada en la página oficial revisada",
+   "source_url": "https://dreamina.capcut.com/ai-video/free-ai-video-credits-limits-exports"
+  },
+  {
+   "date": "2026-12-31",
+   "type": "added",
+   "vendor": "VMPal",
+   "summary_en": "Free for individuals, students, teachers and non-profits including commercial work (official blog, long-term commitment not a promotion): run macOS, Windows and Linux virtual machines with GPU acceleration plus built-in MCP/agent tools so coding agents get their own VM to build and test in. Teams/companies pay for VMPal Fleet ($6/device/month). Card requirement for the free individual app not stated on the official page, so not counted as no-card",
+   "summary_zh": "个人、学生、教师和非营利组织免费（含商业用途，官方博客称长期承诺非促销）：运行 macOS/Windows/Linux 虚拟机（GPU 加速），内置 MCP/agent 工具，可给编码 agent 一台独立虚拟机 build 和测试。团队/公司用 VMPal Fleet（$6/设备/月）。官网未明示个人免费版免绑卡，不计免卡",
+   "summary_zh_tw": "個人、學生、教師和非營利組織免費（含商業用途，官方部落格稱長期承諾非促銷）：執行 macOS/Windows/Linux 虛擬機器（GPU 加速），內建 MCP/agent 工具，可給編碼 agent 一臺獨立虛擬機器 build 和測試。團隊/公司用 VMPal Fleet（$6/裝置/月）。官網未明示個人免費版免綁卡，不計免卡",
+   "summary_es": "Gratis para particulares, estudiantes, docentes y organizaciones sin fines de lucro, incluido trabajo comercial (blog oficial: compromiso a largo plazo, no promoción): máquinas virtuales macOS, Windows y Linux con aceleración GPU y herramientas MCP para que agentes de código tengan su propia VM. Equipos/empresas pagan VMPal Fleet ($6/dispositivo/mes). Tarjeta no indicada para la app individual gratuita",
+   "source_url": "https://vmpal.com/blog/why-vmpal-is-free"
+  },
+  {
+   "date": "2026-12-31",
+   "type": "added",
+   "vendor": "ChatGPT Plus 1-Month Free Trial (selected accounts)",
+   "summary_en": "One free month of ChatGPT Plus (normally $20/month in the US) for selected accounts only — OpenAI decides eligibility, typically accounts that have never held Plus; there is no public end date and not every account sees it. Sign in on the web via the claim link and only confirm if the Plus card/checkout shows $0 due today (Claim free offer); if it shows the regular price, your account was not picked — do not pay. A payment method is required to start, it auto-renews at the standard Plus price after the free month, and cancelling a free promotion can end access immediately, so cancel at least 24 hours before renewal if you do not want to continue",
+   "summary_zh": "ChatGPT Plus 免费 1 个月（美国正常价 $20/月），仅限被 OpenAI 选中的账号，通常是从未订过 Plus 的账号；没有公开截止日期，不是每个账号都有。网页登录后点领取链接，只有 Plus 卡片/结账页显示今日应付 $0（Claim free offer）才确认；显示原价说明账号没被选中，不要付款。开通需绑支付方式，免费月后按 Plus 原价自动续费；取消免费促销可能立即结束权益，不想续费请至少提前 24 小时取消",
+   "summary_zh_tw": "ChatGPT Plus 免費 1 個月（美國正常價 $20/月），僅限被 OpenAI 選中的賬號，通常是從未訂過 Plus 的賬號；沒有公開截止日期，不是每個賬號都有。網頁登入後點領取連結，只有 Plus 卡片/結賬頁顯示今日應付 $0（Claim free offer）才確認；顯示原價說明賬號沒被選中，不要付款。開通需綁支付方式，免費月後按 Plus 原價自動續費；取消免費促銷可能立即結束權益，不想續費請至少提前 24 小時取消",
+   "summary_es": "Un mes gratis de ChatGPT Plus (normalmente $20/mes en EE. UU.) solo para cuentas seleccionadas por OpenAI, normalmente cuentas que nunca tuvieron Plus; sin fecha pública de fin y no todas las cuentas lo ven. Inicia sesión en la web desde el enlace y confirma solo si la tarjeta Plus/checkout muestra $0 hoy (Claim free offer); si muestra el precio normal, tu cuenta no fue elegida: no pagues. Requiere método de pago, se renueva automáticamente al precio estándar tras el mes gratis y cancelar una promoción gratuita puede terminar el acceso de inmediato; cancela al menos 24 horas antes de la renovación si no quieres continuar",
+   "source_url": "https://help.openai.com/en/articles/10492689-chatgpt-plus-promotions-and-referrals?silentLogin=done"
   }
  ]
 }

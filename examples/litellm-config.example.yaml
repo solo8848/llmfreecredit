@@ -1,0 +1,53 @@
+# LiteLLM router config: free-tier providers with 429/5xx fallbacks.
+#
+# 1. Claim free tiers and get your own keys:
+#    https://llmfreecredit.com/?utm_source=github&utm_medium=readme
+#    (or generate this chain at
+#     https://llmfreecredit.com/tools/fallback-config/?utm_source=github&utm_medium=readme)
+# 2. Replace each placeholder api_base / model with the OpenAI-compatible
+#    values from that provider's official docs.
+# 3. Export your keys — never hard-code or commit them:
+#      export PROVIDER_A_API_KEY=...   # your own key
+#      export PROVIDER_B_API_KEY=...
+#      export PROVIDER_C_API_KEY=...
+# 4. Run:  litellm --config examples/litellm-config.example.yaml
+#    Then call model "free-fallback" on the LiteLLM proxy; on 429/5xx it
+#    falls through to the next provider in the list below.
+#
+# Order = preference; put your most generous free tier first. Providers
+# whose key env var is unset will error when reached, so either set all
+# three keys or delete the entries you don't use.
+
+model_list:
+  - model_name: free-fallback
+    litellm_params:
+      model: openai/model-id-from-provider-docs   # placeholder — replace
+      api_base: https://provider-a.example.com/v1 # placeholder — replace
+      api_key: os.environ/PROVIDER_A_API_KEY
+
+  - model_name: free-fallback-b
+    litellm_params:
+      model: openai/model-id-from-provider-docs   # placeholder — replace
+      api_base: https://provider-b.example.com/v1 # placeholder — replace
+      api_key: os.environ/PROVIDER_B_API_KEY
+
+  - model_name: free-fallback-c
+    litellm_params:
+      model: openai/model-id-from-provider-docs   # placeholder — replace
+      api_base: https://provider-c.example.com/v1 # placeholder — replace
+      api_key: os.environ/PROVIDER_C_API_KEY
+
+router_settings:
+  # On rate-limit (429) or provider 5xx, retry the next model in line
+  # instead of failing the request.
+  fallbacks:
+    - free-fallback: ["free-fallback-b", "free-fallback-c"]
+  num_retries: 1
+  # Cool a rate-limited deployment down briefly instead of hammering it.
+  cooldown_time: 60
+  allowed_fails: 1
+
+litellm_settings:
+  # Surface provider errors in logs while you are wiring this up;
+  # turn off once the chain works.
+  set_verbose: false
