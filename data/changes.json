@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "note": "Provider change timeline. Daily ops appends verified added/changed/expired entries here (date, type, vendor, summary_en, summary_zh, summary_zh_tw, before/after + before_zh/after_zh + before_zh_tw/after_zh_tw, source_url). Chinese fields must be full translations, never English body with a Chinese prefix. Only facts verified against official vendor pages; before/after omitted when unknown.",
  "changes": [
   {
@@ -4055,6 +4055,276 @@
    "summary_zh_tw": "ChatGPT Plus 免費 1 個月（美國正常價 $20/月），僅限被 OpenAI 選中的賬號，通常是從未訂過 Plus 的賬號；沒有公開截止日期，不是每個賬號都有。網頁登入後點領取連結，只有 Plus 卡片/結賬頁顯示今日應付 $0（Claim free offer）才確認；顯示原價說明賬號沒被選中，不要付款。開通需綁支付方式，免費月後按 Plus 原價自動續費；取消免費促銷可能立即結束權益，不想續費請至少提前 24 小時取消",
    "summary_es": "Un mes gratis de ChatGPT Plus (normalmente $20/mes en EE. UU.) solo para cuentas seleccionadas por OpenAI, normalmente cuentas que nunca tuvieron Plus; sin fecha pública de fin y no todas las cuentas lo ven. Inicia sesión en la web desde el enlace y confirma solo si la tarjeta Plus/checkout muestra $0 hoy (Claim free offer); si muestra el precio normal, tu cuenta no fue elegida: no pagues. Requiere método de pago, se renueva automáticamente al precio estándar tras el mes gratis y cancelar una promoción gratuita puede terminar el acceso de inmediato; cancela al menos 24 horas antes de la renovación si no quieres continuar",
    "source_url": "https://help.openai.com/en/articles/10492689-chatgpt-plus-promotions-and-referrals?silentLogin=done"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "added",
+   "vendor": "Cloudflare Workers",
+   "summary_en": "Workers Free plan: 100,000 requests/day resetting at midnight UTC, 10 ms CPU time per request, up to 100 Workers, 50 subrequests per request, 128 MB memory (official limits page). Over the daily limit requests return Error 1027 instead of billing. Card requirement not stated on the limits page, so not counted as no-card. Edge/serverless compute, separate from Workers AI",
+   "summary_zh": "Workers Free 版：每天 100,000 次请求（UTC 午夜重置）、每请求 10 ms CPU、最多 100 个 Workers、每请求 50 次 subrequests、128 MB 内存（官网 limits 页）。超日额度返回 Error 1027 而不是扣费。官网未明示免绑卡，不计免卡。边缘/无服务器计算，与 Workers AI 是两回事",
+   "summary_zh_tw": "Workers Free 版：每天 100,000 次請求（UTC 午夜重置）、每請求 10 ms CPU、最多 100 個 Workers、每請求 50 次 subrequests、128 MB 記憶體（官網 limits 頁）。超日額度返回 Error 1027 而不是扣費。官網未明示免綁卡，不計免卡。邊緣/無伺服器計算，與 Workers AI 是兩回事",
+   "summary_es": "Plan Workers Free: 100.000 solicitudes/día con reinicio a medianoche UTC, 10 ms de CPU por solicitud, hasta 100 Workers, 50 sub-solicitudes por solicitud y 128 MB de memoria (página oficial de límites). Al superar el límite diario devuelve Error 1027 en vez de facturar. Tarjeta no indicada en la página oficial",
+   "source_url": "https://developers.cloudflare.com/workers/platform/limits/"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "added",
+   "vendor": "Docker Hub (Docker Personal)",
+   "summary_en": "Docker Personal is free with no credit card required (official page): unlimited public repositories, 1 private repository, 100 image pulls/hour when signed in (10/hour per IP signed out), plus Docker Desktop free for personal use, students/teachers, non-commercial open source, and small businesses under 250 employees AND under $10M revenue — bigger companies must pay. Pulls pause until the hour resets when the limit is hit",
+   "summary_zh": "Docker Personal 免费且官网明示免绑卡：无限公开仓库、1 个私有仓库、登录后 100 次 image pulls/小时（未登录 10 次/小时/IP）；Docker Desktop 对个人、学生/教师、非商业开源免费，小企业须同时满足 <250 员工且年收入 <$10M，超限公司必须付费。pull 达上限暂停到下一小时重置",
+   "summary_zh_tw": "Docker Personal 免費且官網明示免綁卡：無限公開倉庫、1 個私有倉庫、登入後 100 次 image pulls/小時（未登入 10 次/小時/IP）；Docker Desktop 對個人、學生/教師、非商業開源免費，小企業須同時滿足 <250 員工且年收入 <$10M，超限公司必須付費。pull 達上限暫停到下一小時重置",
+   "summary_es": "Docker Personal es gratis y sin tarjeta según la página oficial: repositorios públicos ilimitados, 1 repositorio privado, 100 pulls de imágenes/hora con sesión (10/hora por IP sin sesión) y Docker Desktop gratis para uso personal, estudiantes/docentes, código abierto no comercial y pymes de menos de 250 empleados Y menos de 10 M USD de ingresos; empresas mayores deben pagar",
+   "source_url": "https://www.docker.com/products/docker-hub/"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "added",
+   "vendor": "Hanko Cloud",
+   "summary_en": "Starter Free: 10,000 monthly active users and 2 projects, no credit card required (official pricing page), including passkeys, passwords, passwordless login, Social SSO, MFA, custom domain and admin dashboard. Team invites, webhooks, Admin API and custom SMTP are Pro ($29/month, then $0.01/MAU over 10,000). Identity/authentication as a service",
+   "summary_zh": "Starter Free：10,000 MAU、2 个 Projects，官网明示免绑卡，含 passkeys、密码、无密码登录、Social SSO、MFA、自定义域名和管理后台。团队邀请、webhooks、Admin API、自定义 SMTP 在 Pro 版（$29/月，超 10,000 MAU 后 $0.01/MAU）。身份认证服务",
+   "summary_zh_tw": "Starter Free：10,000 MAU、2 個 Projects，官網明示免綁卡，含 passkeys、密碼、無密碼登入、Social SSO、MFA、自定義域名和管理後臺。團隊邀請、webhooks、Admin API、自定義 SMTP 在 Pro 版（$29/月，超 10,000 MAU 後 $0.01/MAU）。身份認證服務",
+   "summary_es": "Starter Free: 10.000 usuarios activos mensuales y 2 proyectos, sin tarjeta según la página oficial, con passkeys, contraseñas, inicio sin contraseña, SSO social, MFA, dominio propio y panel de administración. Invitaciones de equipo, webhooks, Admin API y SMTP propio son Pro ($29/mes)",
+   "source_url": "https://www.hanko.io/pricing"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "added",
+   "vendor": "DevCycle",
+   "summary_en": "Free plan $0 with no credit card required (official pricing page): unlimited seats, up to 1,000 client-side MAUs, unlimited feature flags, environments and projects. Catch: the next tier, Business, jumps to about $500/month billed annually, so outgrowing Free is expensive. Feature-flag service",
+   "summary_zh": "免费版 $0，官网明示免绑卡：席位不限、最高 1,000 client-side MAU、feature flags/environments/projects 不限。坑：下一档 Business 直接跳到约 $500/月（年付），免费版不够用时升级很贵。Feature flag 服务",
+   "summary_zh_tw": "免費版 $0，官網明示免綁卡：席位不限、最高 1,000 client-side MAU、feature flags/environments/projects 不限。坑：下一檔 Business 直接跳到約 $500/月（年付），免費版不夠用時升級很貴。Feature flag 服務",
+   "summary_es": "Plan gratuito $0 sin tarjeta según la página oficial: asientos ilimitados, hasta 1.000 MAU del lado del cliente, feature flags, entornos y proyectos ilimitados. Ojo: el siguiente nivel, Business, salta a unos $500/mes con pago anual",
+   "source_url": "https://devcycle.com/pricing"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "added",
+   "vendor": "Netdata Cloud Community",
+   "summary_en": "Community plan is free for up to 5 active connected nodes with 1 custom dashboard per room (official pricing page); metrics are not billed by volume and data stays on your own infrastructure. Logs, traces, RUM and synthetic browser tests are not included; notifications limited to Discord, email and mobile app. Signup starts a 14-day Business trial — the permanent free tier is Community. Card requirement not stated, so not counted as no-card",
+   "summary_zh": "Community 版免费：最高 5 个活跃连接节点、每 room 1 个自定义 dashboard（官网定价页）；metrics 不按量计费、数据留在自有基础设施。不含日志、traces、RUM、合成浏览器测试；通知限 Discord/邮件/移动端。注册会先开 14 天 Business 试用，永久免费的是 Community。官网未明示免绑卡，不计免卡。服务器监控",
+   "summary_zh_tw": "Community 版免費：最高 5 個活躍連線節點、每 room 1 個自定義 dashboard（官網定價頁）；metrics 不按量計費、資料留在自有基礎設施。不含日誌、traces、RUM、合成瀏覽器測試；通知限 Discord/郵件/移動端。註冊會先開 14 天 Business 試用，永久免費的是 Community。官網未明示免綁卡，不計免卡。伺服器監控",
+   "summary_es": "El plan Community es gratis para hasta 5 nodos conectados activos con 1 dashboard personalizado por sala (página oficial); las métricas no se facturan por volumen y los datos quedan en tu infraestructura. Sin logs, trazas, RUM ni pruebas sintéticas de navegador. El registro inicia una prueba Business de 14 días; el nivel gratuito permanente es Community. Tarjeta no indicada",
+   "source_url": "https://www.netdata.cloud/pricing/"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "added",
+   "vendor": "Mailtrap Email API",
+   "summary_en": "Free plan $0/month: up to 4,000 emails/month shared between sending and receiving, 150 emails/day, 1 user, 1 domain, 3 days of email logs (official pricing page). No paid overage on Free — over the limit you must upgrade (Basic starts $15/month for 10,000). Do not confuse with the separate Email Sandbox free tier (50 test emails/month, testing only). Card requirement not stated, so not counted as no-card",
+   "summary_zh": "免费版 $0/月：每月最高 4,000 封邮件（发送与接收共享额度）、150 封/天、1 user、1 domain、3 天邮件日志（官网定价页）。免费版不能付费超额，超限须升级（Basic $15/月起含 10,000 封）。别与单独的 Email Sandbox 免费版混淆（50 封测试邮件/月，仅测试）。官网未明示免绑卡，不计免卡。邮件发送 API/SMTP",
+   "summary_zh_tw": "免費版 $0/月：每月最高 4,000 封郵件（傳送與接收共享額度）、150 封/天、1 user、1 domain、3 天郵件日誌（官網定價頁）。免費版不能付費超額，超限須升級（Basic $15/月起含 10,000 封）。別與單獨的 Email Sandbox 免費版混淆（50 封測試郵件/月，僅測試）。官網未明示免綁卡，不計免卡。郵件傳送 API/SMTP",
+   "summary_es": "Plan gratuito $0/mes: hasta 4.000 correos/mes compartidos entre envío y recepción, 150 correos/día, 1 usuario, 1 dominio y 3 días de logs (página oficial). Sin exceso pagado en Free: al superar el límite hay que subir de plan. No confundir con Email Sandbox gratuito (50 correos de prueba/mes). Tarjeta no indicada",
+   "source_url": "https://mailtrap.io/pricing/"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "added",
+   "vendor": "SMTP2GO",
+   "summary_en": "Free plan: 1,000 emails/month and 200/day, no credit card required and no time limit (official blog/support pages); 5 days reporting, up to 5 sender domains, 2 team members, 1 webhook. Catch: you must register with a working email on your own domain (Gmail/Yahoo etc. not accepted) and verify by SMS; unverified sender domains are capped at 25/hour; no overage, subaccounts or SMS on Free",
+   "summary_zh": "免费版：1,000 封/月、200 封/天，官网明示免绑卡、无时间限制；5 天 reporting、最多 5 个 sender domains、2 个 team members、1 个 webhook。坑：必须用自有域名的工作邮箱注册（不接受 Gmail/Yahoo 等公共邮箱）并短信验证；未验证 sender domain 限 25 封/小时；免费版无超额付费、无 subaccounts、无短信",
+   "summary_zh_tw": "免費版：1,000 封/月、200 封/天，官網明示免綁卡、無時間限制；5 天 reporting、最多 5 個 sender domains、2 個 team members、1 個 webhook。坑：必須用自有域名的工作郵箱註冊（不接受 Gmail/Yahoo 等公共郵箱）並簡訊驗證；未驗證 sender domain 限 25 封/小時；免費版無超額付費、無 subaccounts、無簡訊",
+   "summary_es": "Plan gratuito: 1.000 correos/mes y 200/día, sin tarjeta y sin límite de tiempo según las páginas oficiales; 5 días de informes, hasta 5 dominios remitentes, 2 miembros y 1 webhook. Ojo: exige correo laboral de tu propio dominio (no Gmail/Yahoo) y verificación por SMS",
+   "source_url": "https://support.smtp2go.com/hc/en-gb/articles/900002200943-Subscription-Plan-Differences-Explained"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "added",
+   "vendor": "Postmark",
+   "summary_en": "Free Developer plan: 100 emails/month, never expires (official pricing page: everyone starts on the free Developer plan). No overages allowed and there is no tier between 100 and 10,000 emails/month (Basic $15/month), so it suits low-volume transactional mail only. Volume counts sent plus received. Card requirement not stated, so not counted as no-card",
+   "summary_zh": "Free Developer 版：100 封/月，永不过期（官网定价页：所有人从免费 Developer 版开始）。不允许超额付费，且 100 与 10,000 封/月之间没有档位（Basic $15/月），只适合低量事务邮件。量按发送+接收计。官网未明示免绑卡，不计免卡",
+   "summary_zh_tw": "Free Developer 版：100 封/月，永不過期（官網定價頁：所有人從免費 Developer 版開始）。不允許超額付費，且 100 與 10,000 封/月之間沒有檔位（Basic $15/月），只適合低量事務郵件。量按傳送+接收計。官網未明示免綁卡，不計免卡",
+   "summary_es": "Plan Developer gratuito: 100 correos/mes, nunca caduca (página oficial). Sin exceso pagado y sin nivel entre 100 y 10.000 correos/mes (Basic $15/mes), solo para correo transaccional de bajo volumen. Tarjeta no indicada",
+   "source_url": "https://postmarkapp.com/pricing"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "added",
+   "vendor": "Twilio Trial",
+   "summary_en": "30-day free trial without a credit card (official docs, updated 2026-12-03) with per-product free units: 100 SMS, 100 WhatsApp messages, 75 voice minutes, 3,000 emails, 40 Verify verifications, 100 Lookup requests, 10,000 Video participant-minutes. Catch: trial can only message verified recipients (max 5), only in your registration country, and only with Twilio preset templates/examples — not production sending",
+   "summary_zh": "30 天免费试用，官网明示可无信用卡注册（文档 2026-12-03 更新），按产品给免费量：100 条 SMS、100 条 WhatsApp、75 分钟语音、3,000 封邮件、40 次 Verify、100 次 Lookup、10,000 Video participant-minutes。坑：只能发给已验证收件人（最多 5 个）、限注册国家、只能用 Twilio 预置模板/示例，不能当生产发送用",
+   "summary_zh_tw": "30 天免費試用，官網明示可無信用卡註冊（文件 2026-12-03 更新），按產品給免費量：100 條 SMS、100 條 WhatsApp、75 分鐘語音、3,000 封郵件、40 次 Verify、100 次 Lookup、10,000 Video participant-minutes。坑：只能發給已驗證收件人（最多 5 個）、限註冊國家、只能用 Twilio 預置模板/示例，不能當生產傳送用",
+   "summary_es": "Prueba gratuita de 30 días sin tarjeta según los docs oficiales, con unidades gratuitas por producto: 100 SMS, 100 mensajes de WhatsApp, 75 minutos de voz, 3.000 correos, 40 verificaciones Verify, 100 Lookup y 10.000 minutos-participante de Video. Solo a destinatarios verificados (máx. 5), solo en tu país de registro y solo con plantillas predefinidas",
+   "source_url": "https://www.twilio.com/docs/usage/trials"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "added",
+   "vendor": "Composio",
+   "summary_en": "Hobby plan $0, no credit card required (official pricing page): 100,000 tool calls/month and 50,000 trigger events/month for AI agents, plus Sandbox LLM 1M tokens/month; only 20,000 of the calls/month can use Composio-hosted apps, and Instant Tools are billed per tool against a small included balance. Hard-capped, no surprise bill. Note a new pricing page takes effect 2027-02-01 — recheck then",
+   "summary_zh": "Hobby 版 $0，官网明示免绑卡：每月 100,000 次工具调用 + 50,000 次触发事件（给 AI agent 调用外部工具用），另含 Sandbox LLM 1M tokens/月；其中每月只有 20,000 次可用 Composio 托管应用，Instant Tools 按工具单独计价。硬上限、不会意外扣费。注意 2027-02-01 有新定价生效，届时复核",
+   "summary_zh_tw": "Hobby 版 $0，官網明示免綁卡：每月 100,000 次工具呼叫 + 50,000 次觸發事件（給 AI agent 呼叫外部工具用），另含 Sandbox LLM 1M tokens/月；其中每月只有 20,000 次可用 Composio 託管應用，Instant Tools 按工具單獨計價。硬上限、不會意外扣費。注意 2027-02-01 有新定價生效，屆時複核",
+   "summary_es": "Plan Hobby $0 sin tarjeta según la página oficial: 100.000 llamadas a herramientas/mes y 50.000 eventos de activación/mes para agentes de IA, más Sandbox LLM con 1M de tokens/mes; solo 20.000 llamadas/mes pueden usar apps alojadas por Composio. Límite duro, sin factura sorpresa. Nueva tarifa desde el 2027-02-01",
+   "source_url": "https://composio.dev/pricing/platform"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "added",
+   "vendor": "Heroku for GitHub Students",
+   "summary_en": "GitHub Student Developer Pack students get Heroku platform credits of $13/month for 24 months ($312 total) for Dynos, Postgres and Key-Value Store, not third-party add-ons (official page). A valid credit/debit card must be on file and usage over $13/month is charged to it; unused credit does not roll over; personal accounts only, 18+, one 24-month run per person. Apply near the start of a month — credit counts from the 1st",
+   "summary_zh": "GitHub Student Developer Pack 学生获 Heroku 平台额度 $13/月 × 24 个月（共 $312），可用于 Dynos、Postgres、Key-Value Store，不含第三方 Add-ons（官网）。必须绑有效信用卡/借记卡，超 $13/月部分扣卡；未用完不结转；仅个人账户、18 岁以上、每人只能参加一次 24 个月。建议月初申请，额度从当月 1 日起算",
+   "summary_zh_tw": "GitHub Student Developer Pack 學生獲 Heroku 平臺額度 $13/月 × 24 個月（共 $312），可用於 Dynos、Postgres、Key-Value Store，不含第三方 Add-ons（官網）。必須綁有效信用卡/簽帳金融卡，超 $13/月部分扣卡；未用完不結轉；僅個人賬戶、18 歲以上、每人只能參加一次 24 個月。建議月初申請，額度從當月 1 日起算",
+   "summary_es": "Estudiantes del GitHub Student Developer Pack reciben créditos de plataforma Heroku de $13/mes durante 24 meses ($312 en total) para Dynos, Postgres y Key-Value Store, sin add-ons de terceros (página oficial). Exige tarjeta válida registrada y el exceso sobre $13/mes se cobra a la tarjeta; el crédito no usado no se acumula",
+   "source_url": "https://www.heroku.com/github-students"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "added",
+   "vendor": "Namecheap for Education (.me domain)",
+   "summary_en": "Free .me domain for students with a .edu email (or selected university emails in US/UK/Canada/Australia), plus a choice of GitHub Pages or Exposure hosting bundle (official blog); also listed in the GitHub Student Developer Pack with 1-year .me registration and 1-year SSL. Card requirement and renewal price not stated on the pages checked — confirm auto-renew at checkout before claiming",
+   "summary_zh": "有 .edu 邮箱的学生免费领 .me 域名，另可选 GitHub Pages 或 Exposure 托管包（官网博客）；GitHub Student Developer Pack 里也列了 .me 注册 1 年 + SSL 1 年。核查页未明示绑卡与续费价，领取前在结账页确认自动续费。资格限 .edu 或美/英/加/澳部分大学邮箱",
+   "summary_zh_tw": "有 .edu 郵箱的學生免費領 .me 域名，另可選 GitHub Pages 或 Exposure 託管包（官網部落格）；GitHub Student Developer Pack 裡也列了 .me 註冊 1 年 + SSL 1 年。核查頁未明示綁卡與續費價，領取前在結賬頁確認自動續費。資格限 .edu 或美/英/加/澳部分大學郵箱",
+   "summary_es": "Dominio .me gratuito para estudiantes con correo .edu (o correos universitarios seleccionados de EE. UU./Reino Unido/Canadá/Australia), con paquete de hosting GitHub Pages o Exposure (blog oficial); también en el GitHub Student Developer Pack con registro .me y SSL por 1 año. Tarjeta y precio de renovación no indicados en las páginas revisadas",
+   "source_url": "https://www.namecheap.com/blog/two-hundred-thousand-free-me-domains/"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "added",
+   "vendor": "Name.com Education Pack",
+   "summary_en": "GitHub Student Developer Pack verified students get one free year of domain registration at Name.com on standard TLDs such as .codes, .systems, .software, .engineer and .live (official blog/partner page), redeemed by signing in with GitHub. First year only; card requirement and renewal/auto-renew terms not stated on the pages checked — confirm at checkout",
+   "summary_zh": "GitHub Student Developer Pack 验证学生可在 Name.com 免费注册 1 年域名，可选 .codes、.systems、.software、.engineer、.live 等标准后缀（官网博客/合作页），用 GitHub 登录兑换。仅首年免费；核查页未明示绑卡与续费/自动续费，结账时确认",
+   "summary_zh_tw": "GitHub Student Developer Pack 驗證學生可在 Name.com 免費註冊 1 年域名，可選 .codes、.systems、.software、.engineer、.live 等標準字尾（官網部落格/合作頁），用 GitHub 登入兌換。僅首年免費；核查頁未明示綁卡與續費/自動續費，結賬時確認",
+   "summary_es": "Estudiantes verificados del GitHub Student Developer Pack obtienen un año gratis de registro de dominio en Name.com en TLD estándar como .codes, .systems, .software, .engineer y .live (blog oficial), canjeado iniciando sesión con GitHub. Solo el primer año; tarjeta y renovación no indicadas en las páginas revisadas",
+   "source_url": "https://www.name.com/blog/free-domain-name-guide"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "added",
+   "vendor": "Microsoft Office 365 A1 for Education",
+   "summary_en": "Students and educators with an eligible education email address can get Office 365 A1 for free (official page): web versions of Word, Excel, PowerPoint, OneNote and Outlook plus Teams; desktop apps usually need a school A3/A5 license. The institution must pass academic eligibility verification, and access ends after leaving the school (apps go read-only). Card requirement not stated, so not counted as no-card",
+   "summary_zh": "有合格教育邮箱的学生和教师可免费使用 Office 365 A1（官网）：网页版 Word/Excel/PowerPoint/OneNote/Outlook 加 Teams；桌面版通常需学校 A3/A5 授权。机构须通过学术资格验证，离校后失效（应用变只读）。官网未明示免绑卡，不计免卡",
+   "summary_zh_tw": "有合格教育郵箱的學生和教師可免費使用 Office 365 A1（官網）：網頁版 Word/Excel/PowerPoint/OneNote/Outlook 加 Teams；桌面版通常需學校 A3/A5 授權。機構須透過學術資格驗證，離校後失效（應用變只讀）。官網未明示免綁卡，不計免卡",
+   "summary_es": "Estudiantes y docentes con correo educativo elegible pueden obtener Office 365 A1 gratis (página oficial): versiones web de Word, Excel, PowerPoint, OneNote y Outlook más Teams; las apps de escritorio suelen requerir licencia A3/A5 de la institución. El acceso termina al dejar la escuela. Tarjeta no indicada",
+   "source_url": "https://www.microsoft.com/en-us/education/products/office"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "added",
+   "vendor": "Atlassian for Startups",
+   "summary_en": "Eligible startups get Atlassian Premium products (Jira, Confluence, Rovo AI) free for 12 months for up to 50 users (official page). Conditions apply — the page checked does not spell out funding-stage or new-customer thresholds, card terms, or what happens after month 12, so confirm in the program FAQ before counting on it",
+   "summary_zh": "符合条件的创业公司免费使用 Atlassian Premium 产品（Jira、Confluence、Rovo AI）12 个月，最多 50 users（官网）。附带条件——核查页未写明融资阶段/新客户门槛、绑卡与 12 个月后规则，领取前在计划 FAQ 确认",
+   "summary_zh_tw": "符合條件的創業公司免費使用 Atlassian Premium 產品（Jira、Confluence、Rovo AI）12 個月，最多 50 users（官網）。附帶條件——核查頁未寫明融資階段/新客戶門檻、綁卡與 12 個月後規則，領取前在計劃 FAQ 確認",
+   "summary_es": "Startups elegibles obtienen productos Premium de Atlassian (Jira, Confluence, Rovo AI) gratis 12 meses para hasta 50 usuarios (página oficial). Aplican condiciones: la página revisada no detalla etapa de financiación, tarjeta ni qué pasa tras el mes 12; confírmalo en el FAQ del programa",
+   "source_url": "https://www.atlassian.com/software/startups"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "added",
+   "vendor": "ClickUp for Startups",
+   "summary_en": "Qualifying startups receive $3,000 in ClickUp credit with an upgraded Enterprise workspace plus onboarding resources (official page). You must be affiliated with an approved funding partner (accelerator/incubator/VC), have raised at most Series B, be incorporated less than 5 years, and be new to ClickUp or on Free Forever — already-paying workspaces do not qualify. Credit expiry and card terms not stated on the page checked",
+   "summary_zh": "符合条件的创业公司获 $3,000 ClickUp credit + 升级 Enterprise workspace + onboarding 资源（官网）。须隶属批准的 funding partner（加速器/孵化器/VC）、融资不超过 Series B、成立 <5 年、新用户或 Free Forever 计划——已付费 workspace 不合格。核查页未写 credit 有效期与绑卡",
+   "summary_zh_tw": "符合條件的創業公司獲 $3,000 ClickUp credit + 升級 Enterprise workspace + onboarding 資源（官網）。須隸屬批準的 funding partner（加速器/孵化器/VC）、融資不超過 Series B、成立 <5 年、新使用者或 Free Forever 計劃——已付費 workspace 不合格。核查頁未寫 credit 有效期與綁卡",
+   "summary_es": "Startups que califiquen reciben $3.000 de crédito ClickUp con workspace Enterprise y recursos de onboarding (página oficial). Debes estar afiliado a un funding partner aprobado, haber levantado máximo Serie B, tener menos de 5 años y ser nuevo o estar en Free Forever. Caducidad del crédito y tarjeta no indicadas en la página revisada",
+   "source_url": "https://clickup.com/startup-program"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "added",
+   "vendor": "Linear for Startups",
+   "summary_en": "Startups affiliated with an official Linear partner (VCs/accelerators/communities listed on the page, e.g. a16z, Sequoia, Techstars, Stripe Atlas, Mercury, Ramp) receive free access to Linear Business plan (official page); only for non-paying users with fewer than 50 employees, redeemed by a workspace admin. The official page does not state the free duration or card terms, and access auto-renews at standard pricing unless changed/cancelled before it ends",
+   "summary_zh": "隶属官方 Linear partner（页内列 a16z、Sequoia、Techstars、Stripe Atlas、Mercury、Ramp 等 VC/加速器/社区）的创业公司免费使用 Linear Business 版（官网）；仅限非付费用户、员工 <50 人，由 workspace admin 兑换。官网未写免费时长与绑卡，免费期结束自动按标准价续费，须提前切换/取消",
+   "summary_zh_tw": "隸屬官方 Linear partner（頁內列 a16z、Sequoia、Techstars、Stripe Atlas、Mercury、Ramp 等 VC/加速器/社群）的創業公司免費使用 Linear Business 版（官網）；僅限非付費使用者、員工 <50 人，由 workspace admin 兌換。官網未寫免費時長與綁卡，免費期結束自動按標準價續費，須提前切換/取消",
+   "summary_es": "Startups afiliadas a un partner oficial de Linear (VC/aceleradoras/comunidades listadas, p. ej. a16z, Sequoia, Techstars, Stripe Atlas, Mercury, Ramp) reciben acceso gratuito al plan Business (página oficial); solo usuarios no pagantes con menos de 50 empleados. La página oficial no indica duración ni tarjeta, y se renueva al precio estándar si no se cambia o cancela antes",
+   "source_url": "https://linear.app/startups"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "added",
+   "vendor": "Fastly Fast Forward",
+   "summary_en": "Free Fastly services (CDN/edge) for eligible open-source projects and the nonprofits that support them (official page); no fixed credit amount or duration is published — it is reviewed per project and you apply by contacting the program, not self-serve signup. Card requirement not stated, so not counted as no-card",
+   "summary_zh": "为合格开源项目及支持它们的非营利组织提供免费 Fastly 服务（CDN/边缘，官网）；未公布固定额度与时长，按项目审核、需联系计划申请，不是自助注册即得。官网未明示免绑卡，不计免卡",
+   "summary_zh_tw": "為合格開源專案及支援它們的非營利組織提供免費 Fastly 服務（CDN/邊緣，官網）；未公佈固定額度與時長，按專案稽核、需聯絡計劃申請，不是自助註冊即得。官網未明示免綁卡，不計免卡",
+   "summary_es": "Servicios Fastly gratuitos (CDN/edge) para proyectos de código abierto elegibles y las organizaciones sin fines de lucro que los apoyan (página oficial); sin monto ni duración fijos publicados, se revisa por proyecto y se solicita al programa, no es registro autoservicio. Tarjeta no indicada",
+   "source_url": "https://www.fastly.com/fast-forward"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "expired",
+   "vendor": "Google AI Pro for Students",
+   "summary_en": "Claim window ended 2026-12-31; moved to the ended list. Was: Eligible US college students get 12 months of Google AI Pro free (normally $19.99/mo), redeem by Dec 31, 2026; payment method required at sign-up and it auto-renews unless cancelled",
+   "summary_zh": "领取窗口已于 2026-12-31 结束，移入已结束列表。原内容：符合条件的美国大学生可免费使用 12 个月 Google AI Pro（原价 $19.99/月），2026 年 12 月 31 日前兑换；注册需付款方式，未取消将自动续费",
+   "summary_zh_tw": "領取視窗已於 2026-12-31 結束，移入已結束列表。原內容：符合條件的美國大學生可免費使用 12 個月 Google AI Pro（原價 $19.99/月），2026 年 12 月 31 日前兌換；註冊需付款方式，未取消將自動續費",
+   "summary_es": "La ventana de canje terminó el 2026-12-31; pasa a la lista de terminadas. Era: Los estudiantes universitarios elegibles de EE. UU. obtienen 12 meses de Google AI Pro gratis (normalmente $19.99/mes), canjear antes del 31 de diciembre de 2026; se requiere método de pago al registrarse y se renueva automáticamente a menos que se cancele",
+   "source_url": "https://support.google.com/googleone/answer/17422238?hl=en"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "expired",
+   "vendor": "Tencent Cloud TokenHub",
+   "summary_en": "Claim window ended 2026-12-31; moved to the ended list. Was: One-time 1M free tokens per language model (plus 100 credits per Hy3D model), valid 1 year from claim; campaign ends Dec 31, 2026. Claiming freezes an account balance (USD 30 for Hunyuan language models, USD 10 for others) — balance required, not pure no-strings free",
+   "summary_zh": "领取窗口已于 2026-12-31 结束，移入已结束列表。原内容：每个语言模型一次性赠送 1M 免费 tokens（每个 Hy3D 模型另赠 100 积分），领取后 1 年有效；活动截至 2026 年 12 月 31 日。领取会冻结账户余额（混元语言模型 USD 30，其他 USD 10）——需有余额，并非完全无条件免费",
+   "summary_zh_tw": "領取視窗已於 2026-12-31 結束，移入已結束列表。原內容：每個語言模型一次性贈送 1M 免費 tokens（每個 Hy3D 模型另贈 100 積分），領取後 1 年有效；活動截至 2026 年 12 月 31 日。領取會凍結賬戶餘額（混元語言模型 USD 30，其他 USD 10）——需有餘額，並非完全無條件免費",
+   "summary_es": "La ventana de canje terminó el 2026-12-31; pasa a la lista de terminadas. Era: 1 millón de tokens gratis por única vez por modelo de lenguaje (más 100 créditos por modelo Hy3D), válido por 1 año desde su reclamo; la campaña finaliza el 31 de diciembre de 2026. Reclamarlos congela un saldo de cuenta (USD 30 para los modelos de lenguaje Hunyuan, USD 10 para otros); se requiere saldo, no es completamente gratis sin condiciones",
+   "source_url": "https://www.tencentcloud.com/ko/document/product/1300/80423"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "expired",
+   "vendor": "Qiniu Cloud Conatus Free",
+   "summary_en": "Claim window ended 2026-12-31; moved to the ended list. Was: 100M free tokens/day for real-name-verified accounts (model qiniu/conatus-free, 1M context, underlying model undisclosed), resets daily 00:00 Beijing, no rollover; campaign ends Dec 31, 2026 — short-lived, not counted in the monthly estimate",
+   "summary_zh": "领取窗口已于 2026-12-31 结束，移入已结束列表。原内容：实名认证账户每日 100M 免费 tokens（模型 qiniu/conatus-free，1M 上下文，底层模型未披露），每日北京时间 00:00 重置，不结转；活动截至 2026 年 12 月 31 日——期限较短，不计入每月估值",
+   "summary_zh_tw": "領取視窗已於 2026-12-31 結束，移入已結束列表。原內容：實名認證賬戶每日 100M 免費 tokens（模型 qiniu/conatus-free，1M 上下文，底層模型未披露），每日北京時間 00:00 重置，不結轉；活動截至 2026 年 12 月 31 日——期限較短，不計入每月估值",
+   "summary_es": "La ventana de canje terminó el 2026-12-31; pasa a la lista de terminadas. Era: 100 millones de tokens gratis al día para cuentas con verificación de identidad (modelo qiniu/conatus-free, contexto de 1M, modelo subyacente no revelado), se reinicia diariamente a las 00:00 de Pekín, no acumulable; la campaña finaliza el 31 de diciembre de 2026; de corta duración, no se cuenta en la estimación mensual",
+   "source_url": "https://news.qiniu.com/articles/qiniu-conatus-free-1b-tokens-quota-guide"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "expired",
+   "vendor": "SCNet MaaS (National Supercomputing Internet)",
+   "summary_en": "Claim window ended 2026-12-31; moved to the ended list. Was: New accounts: 10M free tokens (GLM-5.3-Flash), valid 30 days after claim, claim by 2026-12-31; one per account, first come first served; usage beyond the grant bills cash balance — disable after use",
+   "summary_zh": "领取窗口已于 2026-12-31 结束，移入已结束列表。原内容：新账户：10M 免费 tokens（GLM-5.3-Flash），领取后 30 天有效，2026-12-31 前领取；每账户一份，先到先得；超出赠额的用量从现金余额扣费——用后请禁用",
+   "summary_zh_tw": "領取視窗已於 2026-12-31 結束，移入已結束列表。原內容：新賬戶：10M 免費 tokens（GLM-5.3-Flash），領取後 30 天有效，2026-12-31 前領取；每賬戶一份，先到先得；超出贈額的用量從現金餘額扣費——用後請禁用",
+   "summary_es": "La ventana de canje terminó el 2026-12-31; pasa a la lista de terminadas. Era: Nuevas cuentas: 10M de tokens gratuitos (GLM-5.3-Flash), válidos 30 días tras su reclamo, reclamar antes del 2026-12-31; uno por cuenta, por orden de llegada; el uso que supere la subvención se cobra al saldo en efectivo — desactivar después de usar",
+   "source_url": "https://www.scnet.cn/home/subject/maas/index.html"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "expired",
+   "vendor": "HubSpot GTM Tech Stack 2026",
+   "summary_en": "Claim window ended 2026-12-31; moved to the ended list. Was: Venture-backed startups: claim before Dec 31, 2026 via form + join HubSpot for Startups — ElevenLabs Scale free 12 months, AWS $5,000 credits, Notion 6 months free, Higgsfield 1 month free and more discounts; no purchase or card required to qualify. ChatGPT Business is buy-one-get-one — a paid seat is required for that component",
+   "summary_zh": "领取窗口已于 2026-12-31 结束，移入已结束列表。原内容：VC 背书创业公司：2026-12-31 前通过表单领取并加入 HubSpot for Startups——ElevenLabs Scale 免费 12 个月、AWS $5,000 额度、Notion 免费 6 个月、Higgsfield 免费 1 个月及更多折扣；无需购买或绑卡即可符合资格。ChatGPT Business 为买一送一，该项需付费席位",
+   "summary_zh_tw": "領取視窗已於 2026-12-31 結束，移入已結束列表。原內容：VC 背書創業公司：2026-12-31 前透過表單領取並加入 HubSpot for Startups——ElevenLabs Scale 免費 12 個月、AWS $5,000 額度、Notion 免費 6 個月、Higgsfield 免費 1 個月及更多折扣；無需購買或綁卡即可符合資格。ChatGPT Business 為買一送一，該項需付費席位",
+   "summary_es": "La ventana de canje terminó el 2026-12-31; pasa a la lista de terminadas. Era: Startups respaldadas por capital riesgo: reclamar antes del 31 dic 2026 mediante formulario + unirse a HubSpot for Startups: ElevenLabs Scale gratis 12 meses, AWS $5,000 en créditos, Notion 6 meses gratis, Higgsfield 1 mes gratis y más descuentos; sin compra ni tarjeta para calificar. ChatGPT Business es 2x1: ese componente requiere un asiento de pago",
+   "source_url": "https://offers.hubspot.com/gtm-tech-stack-2026"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "expired",
+   "vendor": "AMD × ModelScope (MI300X 100h)",
+   "summary_en": "Claim window ended 2026-12-31; moved to the ended list. Was: AMD × ModelScope Developer Incentive 2.0: eligible new AMD Developer Program (ADP) registrants who link back to ModelScope get 100 hours of AMD GPU Notebook time (community test reports: MI300X-class, 192GB VRAM, 23 CPU cores, 200GB RAM, ROCm/PyTorch preinstalled; runs only while the instance is on). Claim window reported to close 2026-12-31 23:59 Beijing — the official event page confirms the 100h new-ADP benefit but the deadline/specs come from multiple ModelScope claim reports, so claim today and confirm on the event page. Requires ModelScope account + linked, real-name-verified China Alibaba Cloud account (desktop web) and ADP registration; existing ADP users do not get a second 100h. No card. Notebook only, no remote API calling",
+   "summary_zh": "领取窗口已于 2026-12-31 结束，移入已结束列表。原内容：AMD × 魔搭开发者激励计划 2.0：符合条件的 AMD 开发者计划（ADP）新注册用户关联魔搭后，获 100 小时 AMD GPU Notebook 时长（社区实测：MI300X 级、192GB 显存、23 核 CPU、200GB 内存，预装 ROCm/PyTorch；开机才计时）。领取窗口据多篇魔搭领取实录 2026-12-31 23:59 北京截止——官网活动页确认 100 小时新 ADP 权益，截止与规格来自实测帖，今天就领并以活动页为准。需魔搭账号 + 绑定已实名的中国站阿里云账号（桌面网页）并注册 ADP；已注册 ADP 不重复发。不绑卡。仅 Notebook，禁止远程调用",
+   "summary_zh_tw": "領取視窗已於 2026-12-31 結束，移入已結束列表。原內容：AMD × 魔搭開發者激勵計劃 2.0：符合條件的 AMD 開發者計劃（ADP）新註冊使用者關聯魔搭後，獲 100 小時 AMD GPU Notebook 時長（社群實測：MI300X 級、192GB 視訊記憶體、23 核 CPU、200GB 記憶體，預裝 ROCm/PyTorch；開機才計時）。領取視窗據多篇魔搭領取實錄 2026-12-31 23:59 北京截止——官網活動頁確認 100 小時新 ADP 權益，截止與規格來自實測帖，今天就領並以活動頁為準。需魔搭賬號 + 繫結已實名的中國站阿裡雲賬號（桌面網頁）並註冊 ADP；已註冊 ADP 不重複發。不綁卡。僅 Notebook，禁止遠端呼叫",
+   "summary_es": "La ventana de canje terminó el 2026-12-31; pasa a la lista de terminadas. Era: AMD × ModelScope Developer Incentive 2.0: los nuevos registrados elegibles en AMD Developer Program (ADP) que vinculen ModelScope reciben 100 horas de AMD GPU Notebook (informes de la comunidad: clase MI300X, 192GB VRAM, 23 núcleos CPU, 200GB RAM, ROCm/PyTorch preinstalado; solo cuenta con la instancia encendida). Ventana de reclamo hasta 2026-12-31 23:59 Pekín según varios informes en ModelScope; la página oficial confirma las 100h para nuevos ADP, reclama hoy y confirma allí. Requiere cuenta ModelScope + cuenta de Alibaba Cloud China vinculada y verificada con identidad real (web de escritorio) y registro ADP; usuarios ADP existentes no reciben otras 100h. Sin tarjeta. Solo Notebook, sin llamadas remotas",
+   "source_url": "https://modelscope.cn/events/247"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "updated",
+   "vendor": "SiliconFlow",
+   "summary_en": "Some small models remain free on SiliconFlow; the ¥16 real-name-verification voucher promo ended 2026-12-31 and is no longer claimable. Check the console for the current free-model list and rate limits before relying on it",
+   "summary_zh": "SiliconFlow 仍有部分小模型免费；¥16 实名认证券活动已于 2026-12-31 结束、不可再领。当前免费模型名单与限速以控制台为准，使用前先确认",
+   "summary_zh_tw": "SiliconFlow 仍有部分小模型免費；¥16 實名認證券活動已於 2026-12-31 結束、不可再領。當前免費模型名單與限速以控制檯為準，使用前先確認",
+   "summary_es": "Algunos modelos pequeños siguen gratis en SiliconFlow; el cupón de ¥16 por verificación de identidad terminó el 2026-12-31 y ya no se puede canjear. Revisa en la consola la lista actual de modelos gratuitos y límites",
+   "source_url": "https://www.siliconflow.cn/developer-talk/od7wj9rr23p95uhihmhrombp"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "updated",
+   "vendor": "Huawei Cloud CodeArts",
+   "summary_en": "Personal trial plan remains, but the new-user 300 credits, student 4,000 credits and 50-credits/day check-in promos ended 2026-12-31 (registration for them closed 2026-12-31 00:00 CST). What the trial plan includes now must be confirmed in the console before counting on any free amount",
+   "summary_zh": "个人试用版仍在，但新用户 300 credits、学生 4,000 credits、每日签到 50 credits 活动已于 2026-12-31 结束（2026-12-31 00:00 CST 截止注册）。试用版现在含多少免费量须在控制台确认后再算",
+   "summary_zh_tw": "個人試用版仍在，但新使用者 300 credits、學生 4,000 credits、每日簽到 50 credits 活動已於 2026-12-31 結束（2026-12-31 00:00 CST 截止註冊）。試用版現在含多少免費量須在控制檯確認後再算",
+   "summary_es": "El plan de prueba personal sigue, pero los 300 créditos de nuevo usuario, 4.000 de estudiante y 50/día por check-in terminaron el 2026-12-31. Confirma en la consola qué incluye ahora el plan de prueba antes de contar con monto alguno",
+   "source_url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "updated",
+   "vendor": "CockroachDB Cloud",
+   "summary_en": "New organizations get $400 in free credits to start, no credit card required, to be used within the first 30 days (official docs); only your first organization qualifies. Before the trial ends you must add a payment method or the cluster is throttled for a 30-day grace period then deleted. Warning: the old permanent Basic free tier is no longer available to new users (pre-2026-09-15 clusters only)",
+   "summary_zh": "新组织注册赠 $400 额度，官网明示免绑卡，须在首个 30 天内用完（官网文档）；仅第一个组织有资格。试用结束前须加付款方式，否则集群限速 30 天宽限期后删除。注意：旧的永久免费 Basic 新用户已不可用（仅 2026-09-15 前建的集群）",
+   "summary_zh_tw": "新組織註冊贈 $400 額度，官網明示免綁卡，須在首個 30 天內用完（官網文件）；僅第一個組織有資格。試用結束前須加付款方式，否則叢集限速 30 天寬限期後刪除。注意：舊的永久免費 Basic 新使用者已不可用（僅 2026-09-15 前建的叢集）",
+   "summary_es": "Las organizaciones nuevas reciben $400 de crédito gratuito sin tarjeta, a usar en los primeros 30 días (docs oficiales); solo califica tu primera organización. El antiguo nivel Basic gratuito permanente ya no está disponible para usuarios nuevos",
+   "source_url": "https://docs.cockroachlabs.com/docs/cockroachcloud/free-trial"
   }
  ]
 }

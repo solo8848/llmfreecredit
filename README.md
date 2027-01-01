@@ -5,13 +5,13 @@ Daily-verified directory of free AI API credits and LLM free tiers — every lis
 
 **Live site: [llmfreecredit.com](https://llmfreecredit.com/?utm_source=github&utm_medium=readme)** · [中文](https://llmfreecredit.com/zh/?utm_source=github&utm_medium=readme) · [繁體](https://llmfreecredit.com/zh-tw/?utm_source=github&utm_medium=readme) · [Español](https://llmfreecredit.com/es/?utm_source=github&utm_medium=readme)
 
-## Current figures (2026-12-31)
+## Current figures (2027-01-01)
 
-- **389** active listings, verified daily against official vendor pages
-- **298** daily-claimable offers (permanent free tiers, renewable credits, one-time trials), estimated **~$2,561.7/month** combined
-- **193** of the daily-claimable offers need **no credit card**
-- **91** startup/student programs, counted separately (application-based; not in the $/month figure)
-- **7** ended offers kept in the graveyard for the record, never silently deleted
+- **401** active listings, verified daily against official vendor pages
+- **304** daily-claimable offers (permanent free tiers, renewable credits, one-time trials), estimated **~$2,605.2/month** combined
+- **196** of the daily-claimable offers need **no credit card**
+- **97** startup/student programs, counted separately (application-based; not in the $/month figure)
+- **13** ended offers kept in the graveyard for the record, never silently deleted
 
 ## Top 15 no-card, daily-claimable offers
 
@@ -32,23 +32,15 @@ Ranked by estimated monthly-equivalent value (methodology below). Rows link to t
 | 11 | [Databricks Trial](https://llmfreecredit.com/?utm_source=github&utm_medium=readme#offer-databricks-trial) | One-time trial | ~$25/mo | Databricks Trial for work: full platform access for four weeks for business evaluation, up to $400 in credits; no credit card required to start (official FAQ)… | region: Work email recommended for full trial benefits | 2026-12-29 |
 | 12 | [NVIDIA NIM](https://llmfreecredit.com/?utm_source=github&utm_medium=readme#offer-nvidia-nim) | One-time trial | ~$25/mo | Free developer credits / trial access; amount in console | region: Global (not stated on official page) | 2026-12-13 |
 | 13 | [Arena](https://llmfreecredit.com/?utm_source=github&utm_medium=readme#offer-arena) | Permanent free | ~$20/mo | Free web chat with daily limits; no API | region: Global (not stated on official page) | 2026-12-13 |
-| 14 | [CockroachDB Cloud](https://llmfreecredit.com/?utm_source=github&utm_medium=readme#offer-cockroachdb-cloud) | One-time trial | ~$20/mo | $400 in free trial credits for a new organization's first account, no credit card required for the trial; Basic clusters also get $15/month free resource use… | region: Global (not stated on official page) | 2026-12-25 |
+| 14 | [CockroachDB Cloud](https://llmfreecredit.com/?utm_source=github&utm_medium=readme#offer-cockroachdb-cloud) | One-time trial | ~$20/mo | New organizations get $400 in free credits to start, no credit card required, to be used within the first 30 days (official docs); only your first organization… | region: Global (not stated on official page) | 2027-01-01 |
 | 15 | [ConfigCat](https://llmfreecredit.com/?utm_source=github&utm_medium=readme#offer-configcat) | Permanent free | ~$20/mo | Forever Free plan: 10 feature flags, 2 environments, 2 products, 5M config JSON downloads and 20 GB network traffic per month, unlimited seats/MAUs/flag reads… | region: Not stated on official page | 2026-12-29 |
 
-**[See the full list of 389 active offers →](https://llmfreecredit.com/?utm_source=github&utm_medium=readme)**
+**[See the full list of 401 active offers →](https://llmfreecredit.com/?utm_source=github&utm_medium=readme)**
 
-## Ending soon (claim deadline within 14 days of 2026-12-31)
+## Ending soon (claim deadline within 14 days of 2027-01-01)
 
 | Provider | Claim deadline | Scope | Type | Est. value | Barriers |
 | --- | --- | --- | --- | --- | --- |
-| [Google AI Pro for Students](https://llmfreecredit.com/?utm_source=github&utm_medium=readme#offer-google-ai-pro-for-students) | 2026-12-31 | Whole offer ends | Startup/student program | ~$50 once* | card required; application required; region: US college students only (AI Pro); other markets differ |
-| [HubSpot GTM Tech Stack 2026](https://llmfreecredit.com/?utm_source=github&utm_medium=readme#offer-hubspot-gtm-tech-stack-2026) | 2026-12-31 | Whole offer ends | Startup/student program | ~$100 once* | no card; application required; company required; region: Not stated on official page |
-| [Qiniu Cloud Conatus Free](https://llmfreecredit.com/?utm_source=github&utm_medium=readme#offer-qiniu-cloud-conatus-free) | 2026-12-31 | Whole offer ends | Renewable credits | not counted ($0 est.) | no card; application required; region: Mainland China (real-name verification required) |
-| [SCNet MaaS (National Supercomputing Internet)](https://llmfreecredit.com/?utm_source=github&utm_medium=readme#offer-scnet-maas-national-supercomputing-internet) | 2026-12-31 | Whole offer ends | One-time trial | ~$1/mo | no card; application required; region: China |
-| [SiliconFlow](https://llmfreecredit.com/providers/siliconflow/?utm_source=github&utm_medium=readme) | 2026-12-31 | One component only — Only the ¥16 voucher promo ends; some small models stay free | One-time trial | ~$5/mo | no card; application required; region: China (siliconflow.cn); $1 credit on international site |
-| [Tencent Cloud TokenHub](https://llmfreecredit.com/?utm_source=github&utm_medium=readme#offer-tencent-cloud-tokenhub) | 2026-12-31 | Whole offer ends | One-time trial | ~$2/mo | card required; region: China + international (official docs, both sites) |
-| [Huawei Cloud CodeArts](https://llmfreecredit.com/?utm_source=github&utm_medium=readme#offer-huawei-cloud-codearts) | 2026-12-31T00:00+08:00 | One component only — New-user/student credits end at this time; daily check-in runs to Dec 31 23:59 and the trial plan remains | One-time trial | not counted ($0 est.) | no card; region: Mainland China (Huawei Cloud China account); student pack needs student verification |
-| [AMD × ModelScope (MI300X 100h)](https://llmfreecredit.com/?utm_source=github&utm_medium=readme#offer-amd-modelscope-mi300x-100h) | 2026-12-31T23:59+08:00 | Whole offer ends | One-time trial | not counted ($0 est.) | no card; application required; region: China (real-name Alibaba Cloud account) |
 | [Sybil](https://llmfreecredit.com/?utm_source=github&utm_medium=readme#offer-sybil) | 2027-01-01 | Whole offer ends | One-time trial | not counted ($0 est.) | card required; region: Account + API key required; free-period requests may be stored |
 | [Fireworks AI](https://llmfreecredit.com/providers/fireworks-ai/?utm_source=github&utm_medium=readme) | 2027-01-07 | One component only — Only the free fine-tuning of GLM-5.3-Flash / Inkling 2 Small ends; the $1 credit stays | One-time trial | ~$1/mo | no card; region: Global (not stated on official page) |
 
