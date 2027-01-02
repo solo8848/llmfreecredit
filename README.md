@@ -5,13 +5,13 @@ Daily-verified directory of free AI API credits and LLM free tiers — every lis
 
 **Live site: [llmfreecredit.com](https://llmfreecredit.com/?utm_source=github&utm_medium=readme)** · [中文](https://llmfreecredit.com/zh/?utm_source=github&utm_medium=readme) · [繁體](https://llmfreecredit.com/zh-tw/?utm_source=github&utm_medium=readme) · [Español](https://llmfreecredit.com/es/?utm_source=github&utm_medium=readme)
 
-## Current figures (2027-01-01)
+## Current figures (2027-01-02)
 
-- **401** active listings, verified daily against official vendor pages
-- **304** daily-claimable offers (permanent free tiers, renewable credits, one-time trials), estimated **~$2,605.2/month** combined
-- **196** of the daily-claimable offers need **no credit card**
-- **97** startup/student programs, counted separately (application-based; not in the $/month figure)
-- **13** ended offers kept in the graveyard for the record, never silently deleted
+- **432** active listings, verified daily against official vendor pages
+- **332** daily-claimable offers (permanent free tiers, renewable credits, one-time trials), estimated **~$2,756.3/month** combined
+- **214** of the daily-claimable offers need **no credit card**
+- **100** startup/student programs, counted separately (application-based; not in the $/month figure)
+- **12** ended offers kept in the graveyard for the record, never silently deleted
 
 ## Top 15 no-card, daily-claimable offers
 
@@ -35,13 +35,12 @@ Ranked by estimated monthly-equivalent value (methodology below). Rows link to t
 | 14 | [CockroachDB Cloud](https://llmfreecredit.com/?utm_source=github&utm_medium=readme#offer-cockroachdb-cloud) | One-time trial | ~$20/mo | New organizations get $400 in free credits to start, no credit card required, to be used within the first 30 days (official docs); only your first organization… | region: Global (not stated on official page) | 2027-01-01 |
 | 15 | [ConfigCat](https://llmfreecredit.com/?utm_source=github&utm_medium=readme#offer-configcat) | Permanent free | ~$20/mo | Forever Free plan: 10 feature flags, 2 environments, 2 products, 5M config JSON downloads and 20 GB network traffic per month, unlimited seats/MAUs/flag reads… | region: Not stated on official page | 2026-12-29 |
 
-**[See the full list of 401 active offers →](https://llmfreecredit.com/?utm_source=github&utm_medium=readme)**
+**[See the full list of 432 active offers →](https://llmfreecredit.com/?utm_source=github&utm_medium=readme)**
 
-## Ending soon (claim deadline within 14 days of 2027-01-01)
+## Ending soon (claim deadline within 14 days of 2027-01-02)
 
 | Provider | Claim deadline | Scope | Type | Est. value | Barriers |
 | --- | --- | --- | --- | --- | --- |
-| [Sybil](https://llmfreecredit.com/?utm_source=github&utm_medium=readme#offer-sybil) | 2027-01-01 | Whole offer ends | One-time trial | not counted ($0 est.) | card required; region: Account + API key required; free-period requests may be stored |
 | [Fireworks AI](https://llmfreecredit.com/providers/fireworks-ai/?utm_source=github&utm_medium=readme) | 2027-01-07 | One component only — Only the free fine-tuning of GLM-5.3-Flash / Inkling 2 Small ends; the $1 credit stays | One-time trial | ~$1/mo | no card; region: Global (not stated on official page) |
 
 Note: \* Startup/student values are one-time, application-based achievement credits, excluded from the monthly total. More deadlines and the full graveyard: [Ending Soon](https://llmfreecredit.com/ending-soon/?utm_source=github&utm_medium=readme) · [change timeline](https://llmfreecredit.com/changes/?utm_source=github&utm_medium=readme)
