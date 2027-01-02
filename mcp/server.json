@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.llmfreecredit/free-ai-credits",
+  "title": "LLM Free Credit",
+  "description": "Search 388 verified free AI API credits, no-card tiers and ending-soon offers.",
+  "version": "1.0.0",
+  "websiteUrl": "https://llmfreecredit.com/mcp/",
+  "remotes": [{ "type": "streamable-http", "url": "https://api.llmfreecredit.com/mcp" }]
+}
